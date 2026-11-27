@@ -1,0 +1,27 @@
+--- a/licc-blueprint.html
++++ b/licc-blueprint.html
+@@ -513,6 +513,24 @@
+                 flex-direction: column;
+                 gap: var(--space-3);
+                 text-align: center;
++            }
++        }
++
++        @media screen and (max-width: 680px) {
++            .article-body table.c37 {
++                display: block;
++                max-width: 100%;
++                overflow-x: auto;
++                font-size: 14px;
++            }
++
++            .article-body table.c37 td { min-width: 8rem; }
++
++            .article-body > p.c16 > span.c53 {
++                display: block;
++                max-width: 100%;
++                overflow: hidden;
++                white-space: nowrap;
+             }
+         }
+ 
