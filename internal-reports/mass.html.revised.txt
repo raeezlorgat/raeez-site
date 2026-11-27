@@ -1,0 +1,37 @@
+Mass — Raeez Lorgat
+← Raeez Lorgat
+About
+Mass
+Writing
+Experience
+Beauty
+Mass
+A decentralized network of sovereign jurisdictions.
+Blockchains decentralized the ledger. Mass decentralizes the asset itself: programmable entities carry compliance, identity, and operational intelligence between competing sovereigns.
+Mass is an operating system for jurisdictions, with APIs for incorporation, compliance, and banking. Assets carry compliance themselves, removing banks as the bottleneck, and can route between jurisdictions as packets route between networks.
+$1B+
+asset volume (2025)
+4
+live jurisdictions
+27
+Dubai free zones (2026)
+The Cost of Crossing Jurisdictions
+Global compliance is exponentially expensive: each jurisdiction has its own rules, and every crossing requires lawyers, time, and trust. A company operating across five jurisdictions faces more than 5× the complexity: 5² or worse.
+Stripe showed me how far the problem extended beyond payment rails. The world's institutional infrastructure was designed for slow movement and local operation, conditions that no longer hold.
+Smart Assets
+The primitive is the Smart Asset: a programmable entity that embeds compliance, identity, and operational intelligence directly into the asset itself.
+Nick Szabo's smart contracts embedded the terms of an agreement directly into code—the contract executes itself. Smart Assets do the same for compliance: they embed the rules that jurisdictions traditionally impose from outside. A Smart Asset is a self-enforcing compliance contract that moves between jurisdictions. This makes the asset self-sovereign.
+Jurisdictions as Nodes
+Sovereign jurisdictions form the network's nodes: special economic zones, free zones, and nation-states, each with its own rules, advantages, and regulatory philosophy.
+Assets route between nodes based on their needs. A company might incorporate in one jurisdiction for liability protection, bank in another for capital access, and operate in a third for talent. The Smart Asset makes this composable.
+Currently live across the US, Cayman Islands, British Virgin Islands, and Próspera ZEDE in Honduras. In 2026, we're deploying across all 27 of Dubai's free zones through a partnership with the Dubai Free Zone Council.
+Value Before the Network
+Every network faces the cold start problem: why join before it has value? Mass gives each jurisdiction value on its own through incorporation, compliance, and banking APIs.
+The operating system improves each jurisdiction before it connects to others. Network effects then make participating jurisdictions dramatically better off together.
+From Local Rules to Global Compliance
+In the mathematics I study, local data determines global behavior through precise composition rules. Mass draws on that principle for institutional design: local compliance rules compose into global compliance through the Smart Asset primitive.
+Smart Assets →
+SEZ in a Box →
+Open Source SEZ Stack →
+mass.inc →
+raeez@momentum.inc
