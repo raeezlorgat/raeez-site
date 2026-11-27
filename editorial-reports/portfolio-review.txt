@@ -1,0 +1,44 @@
+
+--- programmable-institutions-portfolio.html: blocks 2:2 → 2:2 (replace)
+BEFORE: A comprehensive overview of all projects building the future of programmable economic infrastructure
+AFTER: All projects building programmable economic infrastructure
+
+--- programmable-institutions-portfolio.html: blocks 11:11 → 11:11 (replace)
+BEFORE: AI-powered platform providing five programmable primitives (Entities, Ownership, Financial Instruments, Identity, Consent) enabling Smart Assets to carry compliance across jurisdictions
+AFTER: AI-powered platform with five programmable primitives: Entities, Ownership, Financial Instruments, Identity, Consent. Smart Assets use them to carry compliance across jurisdictions
+
+--- programmable-institutions-portfolio.html: blocks 16:16 → 16:16 (replace)
+BEFORE: Assets embedding compliance, identity, and operational intelligence, enabling autonomous cross-jurisdictional operations
+AFTER: Assets that embed compliance, identity, and operational intelligence to operate autonomously across jurisdictions
+
+--- programmable-institutions-portfolio.html: blocks 18:18 → 18:18 (replace)
+BEFORE: Continuous compliance via attestation streams vs. episodic audits
+AFTER: Continuous compliance through attestation streams instead of episodic audits
+
+--- programmable-institutions-portfolio.html: blocks 28:28 → 28:28 (replace)
+BEFORE: Innovation: Solves whale dominance via provably fair randomness + liquidity fragmentation via dominant exchange model
+AFTER: Innovation: Solves whale dominance with provably fair randomness and liquidity fragmentation with a dominant exchange model
+
+--- programmable-institutions-portfolio.html: blocks 31:31 → 31:31 (replace)
+BEFORE: NASDAQ-listed Bitcoin treasury combining mining + Lombard staking yielding aggressive APY
+AFTER: NASDAQ-listed Bitcoin treasury earning high APY through mining and Lombard staking
+
+--- programmable-institutions-portfolio.html: blocks 45:45 → 45:45 (replace)
+BEFORE: Solves construction industry ontology problem via standardized modules
+AFTER: Solves the construction industry’s ontology problem through standardized modules
+
+--- programmable-institutions-portfolio.html: blocks 49:49 → 49:49 (replace)
+BEFORE: 37 years manufacturing excellence: 30-story buildings in 15 days
+AFTER: 37 years of manufacturing experience: 30-story buildings in 15 days
+
+--- programmable-institutions-portfolio.html: blocks 53:54 → 53:54 (replace)
+BEFORE: Developing Coordination Science as unified discipline
+BEFORE: Combines dynamical systems, network theory, mechanism design, statistical mechanics
+AFTER: Developing Coordination Science as a unified discipline
+AFTER: Combines dynamical systems, network theory, mechanism design, and statistical mechanics
+
+--- programmable-institutions-portfolio.html: blocks 65:66 → 65:66 (replace)
+BEFORE: Unlike traditional VC firms betting on individual companies, Momentum incubates entire ecosystems of interconnected companies spanning financial infrastructure, regulatory primitives, and jurisdictional services. Every portfolio company reinforces every other company, with $MASS token aligning incentives across the entire decentralized jurisdictional network.
+BEFORE: The flywheel: Mass provides infrastructure → portfolio companies adopt and validate it → success attracts jurisdictions → jurisdictions deploy Mass → more Smart Assets flow through network → ecosystem compounds.
+AFTER: Traditional VC firms invest in individual companies. Momentum incubates entire ecosystems of interconnected companies spanning financial infrastructure, regulatory primitives, and jurisdictional services. Every portfolio company reinforces every other company, with the $MASS token aligning incentives across the entire decentralized jurisdictional network.
+AFTER: Mass provides infrastructure that portfolio companies adopt and validate. Their success attracts jurisdictions that deploy Mass, bringing more Smart Assets into the network and compounding the ecosystem’s growth.
