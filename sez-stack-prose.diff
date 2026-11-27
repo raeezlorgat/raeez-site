@@ -1,0 +1,601 @@
+--- baseline prose
++++ revised prose
+@@ -2,3 +2,3 @@
+ 0001 [p] Machine-readable law enabling programmable jurisdictions
+-0002 [p] Version 0.4.38 — December 2025 momentum-sez/stack public github repository
++0002 [p] December 2025 momentum-sez/stack public github repository
+ 0003 [h1] TABLE OF CONTENTS
+@@ -259,3 +259,3 @@
+ 0258 [p] Appendix C: Version History 76
+-0259 [p] Momentum SEZ Stack — Technical Specification v0.4.38
++0259 [p] Momentum SEZ Stack — Technical Specification
+ 0260 [p] 
+@@ -266,3 +266,3 @@
+ 0265 [p] 
+-0266 [p] Version 0.4.38
++0266 [p] 
+ 0267 [p] December 2025Raeez Lorgat
+@@ -272,6 +272,6 @@
+ 0271 [h1] ABSTRACT
+-0272 [p] This technical monograph presents the Momentum Open Source SEZ Stack, a comprehensive framework for programmable jurisdictional infrastructure. The Stack provides a complete, modular, and version-controlled legal-regulatory-fiscal-technical architecture enabling corporations, Special Economic Zones, digital free zones, and programmable institutions to deploy sophisticated governance frameworks at software speed.
+-0273 [p] The specification encompasses six architectural layers spanning public law enabling authority, private law operating systems, regulatory supervision, financial infrastructure, cross-border corridors, and observability control planes. Each layer is implemented through independently versioned modules that can be composed into deployment profiles matching specific jurisdictional requirements.
+-0274 [p] Version 0.4.38 introduces cryptographically meaningful corridors through Verifiable Credential binding, commitment-aware activation semantics with role-based signature thresholds, comprehensive jurisdiction modules covering approximately 56 United States jurisdictions (50 states plus territories), all 28 Dubai free zones, all 5 Abu Dhabi economic zones, and established offshore centers including Próspera ZEDE, Cayman Islands, and British Virgin Islands.
+-0275 [p] The specification further incorporates civic governance structures drawn from competitive topology theory, including quadratic voting mechanisms, liquid democracy implementations, and distributed consensus frameworks. Network diffusion protocols enable experimental governance innovations to propagate across the deployed zone network as validation occurs at scale, creating a planetary-scale laboratory for jurisdictional experimentation.
++0272 [p] This monograph presents the Momentum Open Source SEZ Stack, a complete, modular, version-controlled framework for jurisdictional law, regulation, taxation, and technology. It enables corporations, Special Economic Zones, digital free zones, and programmable institutions to deploy governance frameworks at software speed.
++0273 [p] The specification covers six architectural layers: public law enabling authority, private law operating systems, regulatory supervision, financial infrastructure, cross-border corridors, and observability control planes. Independently versioned modules implement each layer and combine into deployment profiles for specific jurisdictional requirements.
++0274 [p] Version 0.4.38 introduces corridors bound by Verifiable Credentials and commitment-aware activation with role-based signature thresholds. Its jurisdiction modules cover approximately 56 United States jurisdictions (50 states plus territories), all 28 Dubai free zones, and all 5 Abu Dhabi economic zones. They also cover established offshore centers including Próspera ZEDE, Cayman Islands, and British Virgin Islands.
++0275 [p] The specification also incorporates civic governance structures drawn from competitive topology theory, including quadratic voting, liquid democracy, and distributed consensus. Network diffusion protocols let jurisdictions adopt governance innovations from other deployed zones as evidence accumulates across the network. This supports jurisdictional experimentation on a global scale.
+ 0276 [p] 
+@@ -280,71 +280,71 @@
+ 0279 [h1] PART I: THEORETICAL FOUNDATIONS
+-0280 [p] The emergence of cryptographic primitives across finance, compliance, and regulatory frontiers has converged with fundamental shifts in culture, law, and technology to create a novel class of programmable institutions. These entities operate across networks, continents, and markets, exhibiting properties and behaviors that existing legal and economic frameworks have not yet fully explored or accommodated. This section establishes the theoretical foundations upon which the Momentum SEZ Stack is constructed, providing the conceptual scaffolding necessary to understand both the problem being solved and the architectural choices that define the solution.
++0280 [p] Cryptographic primitives in finance, compliance, and regulation have combined with shifts in culture, law, and technology to create programmable institutions. These entities operate across networks, continents, and markets in ways that existing legal and economic frameworks have yet to fully explore or accommodate. The Stack's architecture responds to the institutional properties and infrastructure gaps examined below.
+ 0281 [h2] 1.1 The Programmable Institution Thesis
+-0282 [p] A programmable institution differs from a traditional institution in three fundamental ways that together represent a paradigm shift in how human coordination can be structured and sustained across time and space.
++0282 [p] Three properties distinguish programmable institutions from traditional institutions and change how people coordinate across time and space.
+ 0283 [h3] 1.1.1 Rules as Executable Code
+-0284 [p] First, a programmable institution expresses its rules as executable code rather than natural language documents. This transformation enables automated enforcement and dramatically reduces interpretive ambiguity. Where traditional institutions rely on courts, arbitrators, and administrative bodies to interpret and enforce rules after the fact, programmable institutions encode expectations directly into their operational logic. Compliance becomes a computational property rather than a post-hoc determination.
+-0285 [p] Consider the difference between a traditional corporate bylaws provision stating that "board meetings require a quorum of at least three directors" versus a smart contract that programmatically rejects any board action unless cryptographic signatures from at least three registered director keys are present. The natural language formulation requires interpretation, enforcement, and potentially litigation. The programmatic formulation is self-enforcing by construction.
+-0286 [p] This shift from natural language to executable code does not eliminate human judgment but rather relocates it. Human judgment occurs at the design phase when rules are specified, and at the interpretation phase when edge cases arise that the rules did not anticipate. But routine enforcement becomes automatic, consistent, and auditable in ways impossible with natural language rules.
++0284 [p] First, a programmable institution expresses its rules as executable code. Traditional institutions rely on natural-language documents and on courts, arbitrators, and administrative bodies to interpret and enforce rules after the fact. Programmable institutions encode expectations directly into their operational logic, automating enforcement and sharply reducing interpretive ambiguity. Compliance becomes a computational property.
++0285 [p] Consider a corporate bylaws provision stating that "board meetings require a quorum of at least three directors". A smart contract can reject any board action unless cryptographic signatures from at least three registered director keys are present. The natural-language provision requires interpretation, enforcement, and potentially litigation. The programmatic rule enforces the requirement by construction.
++0286 [p] Human judgment remains necessary when designers specify rules and when interpreters address edge cases those rules did not anticipate. Routine enforcement becomes automatic, consistent, and auditable in ways impossible with natural-language rules.
+ 0287 [h3] 1.1.2 Network Membership Over Geography
+-0288 [p] Second, a programmable institution defines its boundaries by network membership rather than geography. Traditional institutions derive their authority from territorial sovereignty—the state's monopoly on legitimate force within defined borders. A corporation exists because a state registry says it exists. Property rights are enforceable because courts with territorial jurisdiction will enforce them. Contracts are binding because sovereign legal systems provide remedies for breach.
+-0289 [p] Programmable institutions instead derive authority from cryptographic membership and consent. An entity participates by holding credentials, not by physical presence. A Decentralized Autonomous Organization member might be located in Singapore, Nigeria, or Brazil, but their membership in the organization is established by holding the organization's governance token or possessing the appropriate cryptographic keys. Geographic location becomes incidental rather than constitutive of institutional membership.
+-0290 [p] This enables global participation while maintaining coherent governance structures. A traditional multinational corporation must navigate dozens of legal systems, each with different requirements for corporate formation, securities regulation, employment law, and tax compliance. A programmable institution can define consistent rules that apply uniformly to all members regardless of their physical location, while selectively interfacing with territorial legal systems only when necessary for specific operations.
++0288 [p] Second, a programmable institution defines its boundaries by network membership rather than geography. Traditional institutions derive authority from territorial sovereignty: the state's monopoly on legitimate force within defined borders. A corporation exists because a state registry recognizes it. Property rights are enforceable through courts with territorial jurisdiction, and contracts are binding because sovereign legal systems provide remedies for breach.
++0289 [p] Programmable institutions derive authority from cryptographic membership and consent. Credentials establish participation independently of physical presence. A Decentralized Autonomous Organization member might be in Singapore, Nigeria, or Brazil, with membership established by the organization's governance token or appropriate cryptographic keys. Geographic location is incidental to that membership.
++0290 [p] This allows global participation under coherent governance. A traditional multinational corporation must comply with dozens of legal systems, each with different requirements for formation, securities, employment, and tax. A programmable institution can apply consistent rules to all members, regardless of location, and interface with territorial legal systems when specific operations require it.
+ 0291 [h3] 1.1.3 Immutable State Records
+-0292 [p] Third, a programmable institution records its state changes on immutable ledgers. Every action that affects the institution's state—incorporations, transfers, votes, regulatory filings—creates a permanent, cryptographically signed record. This provides unprecedented transparency and auditability that no traditional institution can match.
+-0293 [p] Regulators can verify compliance without accessing private data because the compliance proof itself is recorded. Counterparties can trust without intermediaries because the ledger provides objective evidence of institutional state. Historians can reconstruct institutional evolution with mathematical certainty because every state transition is permanently recorded.
+-0294 [p] The immutability property means that institutional history cannot be retroactively altered. A traditional corporation's records can be modified, lost, or disputed. A programmable institution's records are cryptographically secured against modification, providing a foundation for trust that does not depend on institutional honesty or record-keeping competence.
++0292 [p] Third, a programmable institution records state changes on immutable ledgers. Every incorporation, transfer, vote, regulatory filing, or other action affecting its state creates a permanent, cryptographically signed record. The resulting transparency and auditability exceed those of traditional institutions.
++0293 [p] The recorded compliance proof lets regulators verify compliance without accessing private data. For counterparties, the ledger supplies objective evidence of institutional state, enabling trust without intermediaries. Because every state transition is permanently recorded, historians can reconstruct institutional evolution with mathematical certainty.
++0294 [p] Immutable records prevent retroactive changes to institutional history. Traditional corporate records can be modified, lost, or disputed. Cryptographic protection against modification provides a basis for trust independent of institutional honesty or record-keeping competence.
+ 0295 [h2] 1.2 The Infrastructure Gap
+-0296 [p] Despite significant advances in both Special Economic Zone development and blockchain technology over the past decade, a critical infrastructure gap remains. This gap represents both the primary obstacle to programmable institution adoption and the primary opportunity for whoever closes it.
++0296 [p] Despite advances in Special Economic Zones and blockchain technology over the past decade, the legal infrastructure gap remains the main obstacle to programmable institution adoption. Supplying that infrastructure is also the main opportunity.
+ 0297 [h3] 1.2.1 The State of SEZ Legal Infrastructure
+-0298 [p] The most sophisticated real-world SEZ implementation today—Próspera ZEDE in Honduras—maintains over 2,000 pages of operational legal code published at pzgps.hn. This represents years of legal drafting, regulatory negotiation, and iterative refinement. The framework incorporates the Roatán Common Law Code based on ALI Restatements and the Uniform Commercial Code, custom tax statutes, labor law, and financial services regulations through the Roatán Financial Services Authority.
+-0299 [p] Yet this legal code exists as proprietary PDFs without version control, semantic structure, or programmatic accessibility. The legal texts that govern hundreds of incorporated companies and thousands of residents cannot be automatically processed, validated, or compared against regulatory requirements. A software developer cannot write code that references specific Próspera legal provisions because those provisions have no machine-readable identifiers. A researcher cannot compare Próspera's corporate law with Delaware's because the documents are not structured for comparison.
+-0300 [p] Template materials from organizations like the Charter Cities Institute provide starting points for new jurisdictions but lack battle-tested operational validation. They represent aspirational frameworks rather than proven deployment artifacts. The gap between template and operational reality consumes years of legal work, regulatory negotiation, and iterative refinement for each new jurisdiction.
++0298 [p] Próspera ZEDE in Honduras, the most sophisticated real-world SEZ implementation today, maintains over 2,000 pages of operational legal code at pzgps.hn. The code reflects years of drafting, regulatory negotiation, and refinement. It includes the Roatán Common Law Code, based on ALI Restatements and the Uniform Commercial Code, alongside custom tax statutes, labor law, and Roatán Financial Services Authority regulations.
++0299 [p] Published as proprietary PDFs, this code lacks version control, semantic structure, and programmatic access. The texts governing hundreds of companies and thousands of residents cannot be automatically processed, validated, or checked against regulatory requirements. Developers cannot reference specific Próspera provisions in code because the provisions lack machine-readable identifiers. Researchers cannot compare Próspera's corporate law with Delaware's because the documents lack a common structure for comparison.
++0300 [p] Organizations such as the Charter Cities Institute provide templates for new jurisdictions, but these proposed frameworks lack proven operational validation. Turning a template into an operational legal system takes years of legal work, regulatory negotiation, and refinement in each jurisdiction.
+ 0301 [h3] 1.2.2 The Strategic Gap
+-0302 [p] No repository exists for a complete, version-controlled SEZ legal stack that can be forked, customized, and deployed across jurisdictions. This represents a fundamental infrastructure deficit for the programmable institutions ecosystem. Without such infrastructure, each new jurisdiction must reinvent the wheel, duplicating years of legal work that previous jurisdictions have already completed. Interoperability between jurisdictions remains impossible because there is no common vocabulary, no shared schemas, and no mechanism for recognizing equivalent provisions across different legal frameworks.
+-0303 [p] The Momentum SEZ Stack fills this gap by synthesizing operational legal code from multiple proven jurisdictions into a modular, open architecture. Rather than treating any single jurisdiction's framework as definitive, the Stack draws from the jurisdiction with the strongest demonstrated implementation of each specific legal domain—creating a composite that exceeds any individual source in completeness, deployability, and programmability.
++0302 [p] No repository provides a complete, version-controlled SEZ legal stack that jurisdictions can fork, customize, and deploy. Each new jurisdiction therefore duplicates years of legal work completed elsewhere. Interoperability remains impossible without a common vocabulary, shared schemas, or a mechanism for recognizing equivalent provisions across legal frameworks.
++0303 [p] The Momentum SEZ Stack combines operational legal code from multiple proven jurisdictions in a modular, open architecture. For each legal domain, it draws on the jurisdiction with the strongest demonstrated implementation. The combined framework exceeds any individual source in completeness, deployability, and programmability.
+ 0304 [h2] 1.3 Asset Decentralization vs. Ledger Decentralization
+ 0305 [p] The cryptocurrency industry has largely focused on ledger decentralization: distributing the database that records transactions across multiple nodes to eliminate single points of failure and censorship. Bitcoin demonstrated that a monetary ledger could operate without any central authority. Ethereum extended this principle to arbitrary computation. Thousands of subsequent blockchain projects have explored variations on distributed consensus.
+-0306 [p] This architectural achievement, while technically impressive, addresses only part of the problem. Ledger decentralization does not touch the assets themselves.
++0306 [p] Ledger decentralization addresses the transaction record. The assets themselves remain a separate problem.
+ 0307 [h3] 1.3.1 The Limits of Ledger Decentralization
+-0308 [p] A tokenized security recorded on a decentralized blockchain still depends on centralized legal infrastructure to define what the token represents, who can hold it, what rights attach to it, and how disputes are resolved. The token is decentralized; the security is not. When regulators demand compliance, the token issuer faces the same requirements as any traditional securities issuer. When disputes arise, parties must turn to traditional courts that may not recognize the blockchain record as authoritative. When counterparties require assurance, they need legal opinions and regulatory approvals that no blockchain can provide.
+-0309 [p] This distinction explains why so many blockchain projects have failed to achieve mainstream adoption for anything beyond speculation. They decentralized the ledger while leaving the assets centralized. The decentralized infrastructure could record transactions but could not resolve the fundamental coordination problems that institutions exist to solve.
++0308 [p] A tokenized security on a decentralized blockchain still relies on centralized legal infrastructure to define what the token represents, eligible holders, attached rights, and dispute procedures. Regulators impose the same requirements on its issuer as on a traditional securities issuer. Disputes still go to courts that may not recognize the blockchain record as authoritative. Counterparties still need legal opinions and regulatory approvals that a blockchain cannot provide.
++0309 [p] This separation explains why so many blockchain projects have failed to achieve mainstream adoption beyond speculation. Their distributed ledgers record transactions, but centralized asset rules leave unresolved the coordination problems that institutions exist to solve.
+ 0310 [h3] 1.3.2 True Asset Decentralization
+-0311 [p] Asset decentralization goes further. It embeds the legal, compliance, and operational rules directly into the asset representation itself. A truly decentralized asset carries its compliance requirements, identity verification rules, and governance mechanisms wherever it moves. It does not depend on any single jurisdiction's courts or regulators for enforcement—multiple jurisdictions can independently verify and enforce the embedded rules.
+-0312 [p] The Momentum SEZ Stack enables true asset decentralization by providing the legal infrastructure layer that blockchain projects have lacked. Smart Assets—the core primitive of the Mass Protocol—can carry compliance, identity, and operational intelligence because the Stack provides the legal definitions, regulatory frameworks, and governance structures that make such intelligence meaningful.
+-0313 [p] When a Smart Asset moves between jurisdictions—from a UAE free zone to Kazakhstan's AIFC, for example—the programmable compliance layer automatically reconciles the differing legal requirements. Both jurisdictions run the SEZ Stack with jurisdiction-specific overrides; the protocol computes the intersection of permissible actions and enforces compliance at both endpoints. This is jurisdictional decentralization in practice: enabling competition between legal systems at software speed.
++0311 [p] Asset decentralization embeds legal, compliance, and operational rules in the asset representation. A truly decentralized asset carries its compliance requirements, identity verification rules, and governance mechanisms wherever it moves. Multiple jurisdictions can independently verify and enforce those rules, removing dependence on any single jurisdiction's courts or regulators.
++0312 [p] The Momentum SEZ Stack supplies the legal infrastructure for this asset decentralization. Smart Assets, the core primitive of the Mass Protocol, can carry compliance, identity, and operational intelligence. The Stack gives that intelligence meaning through legal definitions, regulatory frameworks, and governance structures.
++0313 [p] When a Smart Asset moves from a UAE free zone to Kazakhstan's AIFC, for example, the programmable compliance layer automatically reconciles their legal requirements. Both jurisdictions run the SEZ Stack with jurisdiction-specific overrides. The protocol computes the intersection of permissible actions and enforces compliance at both endpoints, enabling competition between legal systems at software speed.
+ 0314 [h2] 1.4 Core Design Principles
+-0315 [p] The SEZ Stack is built on five core design principles that enable both technical sophistication and practical deployment. These principles emerged from careful analysis of why previous approaches failed and what successful deployments require.
++0315 [p] Five design principles support the Stack's technical capabilities and practical deployment. They follow from analysis of previous failures and the requirements of successful deployments.
+ 0316 [h3] 1.4.1 Principle 1: Semantic Versioning for Legal Code
+-0317 [p] Legal provisions follow MAJOR.MINOR.PATCH versioning where MAJOR indicates constitutional or structural changes that may break existing integrations, MINOR indicates new statutes or regulations that extend capabilities, and PATCH indicates clarifications or corrections that do not change legal meaning. This enables jurisdictions to track upstream changes and selectively merge improvements while maintaining stability guarantees for existing participants.
+-0318 [p] A jurisdiction deploying version 2.3.7 of a module can upgrade to 2.3.8 (patch) or 2.4.0 (minor) with confidence that existing integrations will continue functioning. Upgrading to 3.0.0 (major) requires explicit review because the semantic contract may have changed. This versioning discipline enables predictable evolution without requiring jurisdictions to accept every upstream change.
++0317 [p] Legal provisions follow MAJOR.MINOR.PATCH versioning. MAJOR indicates constitutional or structural changes that may break integrations. MINOR indicates new statutes or regulations that extend capabilities. PATCH indicates clarifications or corrections that preserve legal meaning. Jurisdictions can track upstream changes and selectively merge improvements while retaining stability guarantees for existing participants.
++0318 [p] A jurisdiction deploying module version 2.3.7 can upgrade to 2.3.8 (patch) or 2.4.0 (minor) with confidence that existing integrations will continue functioning. An upgrade to 3.0.0 (major) requires explicit review because the semantic contract may have changed. Jurisdictions can evolve predictably while choosing which upstream changes to accept.
+ 0319 [h3] 1.4.2 Principle 2: Modular Independence
+-0320 [p] Each module—whether tax, labor, financial services, entity registration, or governance—can be deployed independently with explicit dependency declarations. A jurisdiction can adopt the financial services module without the labor module, or vice versa. Dependencies are declared, not assumed; integrators can verify that all required modules are present before deployment.
+-0321 [p] This modularity enables progressive adoption. A jurisdiction can start with minimal modules—entity registry, basic dispute resolution, fundamental AML/CFT—and add capabilities over time as operational maturity develops. It also enables specialization: a digital-asset-focused free zone might deploy comprehensive financial services modules while omitting land registry and physical infrastructure modules that are irrelevant to its operations.
++0320 [p] Each tax, labor, financial services, entity registration, or governance module can be deployed independently with explicit dependencies. A jurisdiction can adopt the financial services module without the labor module, or vice versa. Dependency declarations let integrators verify that all required modules are present before deployment.
++0321 [p] A jurisdiction can begin with an entity registry, basic dispute resolution, and fundamental AML/CFT modules, then add capabilities as its operations mature. It can also specialize: a digital-asset-focused free zone might deploy comprehensive financial services modules while omitting land registry and physical infrastructure modules irrelevant to its operations.
+ 0322 [h3] 1.4.3 Principle 3: Jurisdiction-Specific Overrides
+-0323 [p] Core modules provide sensible defaults derived from best practices across source jurisdictions; jurisdiction folders contain overrides and local adaptations. This clear inheritance hierarchy prevents fragmentation while enabling customization. Changes flow upstream through pull requests; local adaptations stay isolated in jurisdiction folders.
+-0324 [p] The override mechanism uses a deterministic layering system. When assembling a jurisdiction's legal stack, the build system starts with core module content, applies profile-specific parameters, then applies jurisdiction-specific patches in declared order. The resulting legal text is reproducible from the same inputs, enabling audit and verification.
++0323 [p] Core modules provide defaults drawn from best practices across source jurisdictions. Jurisdiction folders hold overrides and local adaptations. This inheritance hierarchy permits customization while preventing fragmentation. Changes flow upstream through pull requests, while local adaptations remain isolated in jurisdiction folders.
++0324 [p] The build system assembles a jurisdiction's legal stack in a deterministic order: core module content, profile-specific parameters, then jurisdiction-specific patches in their declared order. The same inputs reproduce the same legal text for audit and verification.
+ 0325 [h3] 1.4.4 Principle 4: Dual-Format Accessibility
+-0326 [p] XML source files using Akoma Ntoso schemas enable machine processing—validation, comparison, automated compliance checking. Automated rendering produces HTML, PDF, and plain text for legal practitioners who need human-readable formats. Both software systems and human readers have native access to the same underlying legal content.
+-0327 [p] This dual accessibility is essential because the Stack must serve both technical implementers and legal professionals. A compliance engineer needs machine-readable rules for policy automation. A lawyer needs readable legal text for client advice. Both work with the same underlying content, reducing the risk of divergence between what the machines enforce and what humans understand.
++0326 [p] Akoma Ntoso XML source files support validation, comparison, and automated compliance checking. Automated rendering produces HTML, PDF, and plain text for legal practitioners. Software systems and human readers access the same underlying legal content in their respective formats.
++0327 [p] A compliance engineer uses the machine-readable rules for policy automation, while a lawyer uses the rendered legal text for client advice. Their shared source reduces the risk of divergence between what software enforces and what people understand.
+ 0328 [h3] 1.4.5 Principle 5: Protocol Integration Hooks
+-0329 [p] Each legal provision maps to programmable compliance primitives. Tax rates become smart contract parameters; entity requirements become automated verification rules; consent frameworks become cryptographic attestations. The mapping is explicit, testable, and auditable—every MUST clause in legal text has a corresponding policy-as-code implementation and conformance test.
+-0330 [p] This explicit mapping creates accountability. When a legal provision states that certain transactions require regulatory approval, the corresponding policy-as-code rule must enforce that requirement. Conformance tests verify that the enforcement matches the legal text. Any gap between legal requirement and technical enforcement is detectable and correctable.
++0329 [p] Each legal provision maps to programmable compliance primitives: tax rates to smart contract parameters, entity requirements to automated verification rules, and consent frameworks to cryptographic attestations. Every MUST clause has a corresponding policy-as-code implementation and conformance test, making the mapping explicit, testable, and auditable.
++0330 [p] If a legal provision requires regulatory approval for a transaction, its policy-as-code rule must enforce that requirement. Conformance tests compare enforcement with the legal text so implementers can detect and correct gaps.
+ 0331 [h2] 1.5 Competitive Topologies and Democratic Innovation
+-0332 [p] Democratic institutions face a legitimacy crisis not because deliberation tools are inadequate but because structural monopoly eliminates accountability between elections. Citizens can vote every few years but have no meaningful recourse when institutions fail to deliver competent governance in the interim. This monopolistic structure explains why institutions decay, why bureaucratic dysfunction compounds, and why public trust continues its steady decline.
++0332 [p] Structural monopoly creates a legitimacy crisis for democratic institutions by eliminating accountability between elections. Citizens can vote every few years but have no meaningful recourse when institutions fail in the interim. This structure explains institutional decay, compounding bureaucratic dysfunction, and declining public trust. Better deliberation tools alone leave that structure intact.
+ 0333 [h3] 1.5.1 The Monopoly Problem
+-0334 [p] Every monopoly follows a predictable decay trajectory. Without competitive pressure to improve service quality, monopolistic institutions optimize for internal convenience rather than external value delivery. Bureaucracies multiply because no competitive force constrains their growth. Regulatory capture by incumbents accelerates because the institution faces no threat from alternatives. Innovation stagnates because there is no penalty for maintaining outdated processes.
+-0335 [p] Democratic institutions exhibit all these pathologies. When loan approvals take sixty days instead of minutes, when airport systems fail because they run on obsolete technology, when government agencies cannot account for their spending, the problem is not that citizens failed to vote correctly or deliberate adequately. The problem is that these institutions face no competitive pressure forcing them to improve. Citizens cannot easily exit poorly-governed jurisdictions. The switching costs of physical relocation—abandoning property, relationships, and economic opportunities—give governments enormous room for dysfunction.
++0334 [p] Without competitive pressure, monopolistic institutions optimize for internal convenience and follow a predictable course of decay. Bureaucracies multiply because competition does not constrain their growth. Regulatory capture by incumbents accelerates because the institution faces no threat from alternatives. Innovation stagnates because maintaining outdated processes carries no penalty.
++0335 [p] Democratic institutions exhibit these pathologies when loan approvals take sixty days instead of minutes, airports' obsolete systems fail, or agencies cannot account for spending. The cause is the absence of competitive pressure to improve, rather than a failure by citizens to vote or deliberate adequately. Citizens cannot easily leave poorly governed jurisdictions. Relocation means abandoning property, relationships, and economic opportunities, giving governments room for dysfunction.
+ 0336 [h3] 1.5.2 Competition as Accountability Mechanism
+-0337 [p] The missing element in democratic theory is continuous accountability through competition. Traditional democratic accountability operates through voice and vote: citizens express preferences through elections and deliberation, hoping institutions respond appropriately. When institutions fail, citizens have minimal recourse beyond waiting for the next election cycle. This episodic accountability creates long periods where institutions can decay without consequence.
+-0338 [p] Competitive accountability operates continuously. When citizens and economic activity can migrate between jurisdictions based on service quality, governments face immediate pressure to improve performance. Bad governance faces consequences through population and capital flight. Good governance receives rewards through attraction of talent and resources. The feedback loop compresses from years to days.
+-0339 [p] The SEZ Stack enables this competitive accountability by dramatically reducing the costs of jurisdictional migration. When legal frameworks are modular and interoperable, when corridors enable seamless cross-border operations, when compliance requirements can be computed and compared automatically, the friction that protects incumbent jurisdictions from competition largely disappears. Jurisdictions must earn the right to harbor citizens and businesses by providing superior services.
++0337 [p] Democratic theory lacks a mechanism for continuous accountability through competition. Voice and vote let citizens express preferences through elections and deliberation, but depend on institutions responding. When institutions fail, citizens have little recourse until the next election. Institutions can therefore decay for long periods without consequence.
++0338 [p] Competition makes accountability continuous. When citizens and economic activity can move between jurisdictions according to service quality, governments face immediate pressure to improve. Poor governance drives away people and capital, while good governance attracts talent and resources. The feedback cycle contracts from years to days.
++0339 [p] The SEZ Stack sharply reduces the costs of jurisdictional migration through interoperable legal modules, cross-border corridors, and compliance requirements that software can compute and compare. These mechanisms largely remove the friction protecting incumbent jurisdictions from competition. Jurisdictions must attract citizens and businesses by providing superior services.
+ 0340 [h3] 1.5.3 Network Topology and Governance Design Space
+-0341 [p] The structure of networks determines what organizational forms become possible. Centralized hub-and-spoke topologies create single points of failure and bottlenecks that constrain throughput. Distributed mesh networks enable parallel experimentation and rapid propagation of successful patterns. The topology itself shapes the possibility space for what can be built.
+-0342 [p] Current democratic infrastructure operates primarily as hub-and-spoke hierarchy. National governments sit at the center, with citizens as peripheral nodes. Information flows upward through representatives, decisions flow downward through bureaucracies. This topology worked adequately when communication was slow and coordination across distance was expensive. It breaks catastrophically when technology enables direct coordination at scale.
+-0343 [p] The SEZ Stack implements a different topology. Jurisdictions form a mesh network where each node can communicate with any other node through corridors. Successful governance innovations propagate across the network as other jurisdictions adopt proven modules. Failed experiments remain contained within single jurisdictions rather than affecting the entire system. The network learns collectively through distributed trial and error impossible in centralized systems.
++0341 [p] Network structure determines which organizational forms are possible. Centralized hub-and-spoke networks create single points of failure and bottlenecks that constrain throughput. Distributed mesh networks permit parallel experiments and rapid adoption of successful approaches.
++0342 [p] Current democratic infrastructure mainly follows a hub-and-spoke hierarchy. Information moves from citizens through representatives to national governments, while decisions move back through bureaucracies. This structure worked adequately when communication was slow and coordination over distance was expensive. It fails catastrophically when technology enables direct coordination at scale.
++0343 [p] In the SEZ Stack's mesh network, each jurisdiction can communicate with any other through corridors. Jurisdictions adopt proven governance modules from one another, while failed experiments remain contained within individual jurisdictions. This distributed trial and error lets the network learn collectively in ways impossible under centralized systems.
+ 0344 [p] 
+ 0345 [h1] PART II: GLOBAL DIGITAL FREE ZONE LANDSCAPE
+-0346 [p] The global landscape of digital free zones has evolved rapidly over the past five years, with approximately two dozen jurisdictions now offering specialized frameworks for blockchain, cryptocurrency, and digital asset businesses. This analysis examines the key implementations to inform the Stack's design and validate its architectural choices. The analysis reveals distinct architectural patterns that jurisdictions have adopted, each representing different trade-offs between regulatory flexibility, operational maturity, and integration complexity.
++0346 [p] Digital free zones have evolved rapidly over the past five years. Approximately two dozen jurisdictions now offer specialized frameworks for blockchain, cryptocurrency, and digital asset businesses. Their implementations inform the Stack's design and validate its architectural choices, revealing distinct trade-offs among regulatory flexibility, operational maturity, and integration complexity.
+ 0347 [h2] 2.1 Comprehensive Charter City Models
+-0348 [p] The first pattern represents the most ambitious approach: jurisdictions that have attempted to build complete legal systems from scratch, optimized for digital commerce and programmable institutions.
++0348 [p] Comprehensive charter cities attempt to build complete legal systems from scratch, optimized for digital commerce and programmable institutions.
+ 0349 [h3] 2.1.1 Próspera ZEDE (Honduras)
+@@ -353,13 +353,13 @@
+ 0352 [p] Key innovations include the Regulatory Choice mechanism, which enables companies to select regulatory frameworks from approved OECD jurisdictions or propose custom regulations. The tax structure offers 1% revenue tax, 5% income tax, and 2.5% sales tax, with Bitcoin recognized as legal tender. A 50-year legal stability guarantee, locked in via bilateral investment treaties, prohibits retroactive changes and provides the foundation for long-term investment.
+-0353 [p] Relevance to Stack: Próspera's published legal code provides the most complete reference implementation for conversion to structured XML/JSON with semantic versioning. Key documents for integration include the Próspera Charter, Tax Statute, Entity Registry Statute, and Financial Regulation A. The regulatory choice mechanism demonstrates how programmable compliance can enable jurisdiction selection at granular levels rather than requiring wholesale adoption of any single framework.
++0353 [p] Relevance to Stack: Próspera's published code is the most complete reference for conversion to structured XML/JSON with semantic versioning. Key documents include the Próspera Charter, Tax Statute, Entity Registry Statute, and Financial Regulation A. Regulatory Choice shows how programmable compliance can select jurisdictional rules at a granular level without adopting an entire framework.
+ 0354 [h3] 2.1.2 Gelephu Mindfulness City (Bhutan)
+ 0355 [p] Status: Special Administrative Region launched 2024; 10,000 BTC ($875M+) committed as strategic reserves for development; construction underway. First sovereign-backed digital asset economic zone integrating Bitcoin mining, gold-backed tokens, and blockchain identity.
+-0356 [p] Legal Architecture: GMC's legal framework adopts a deliberate hybrid approach, combining Singapore's commercial law with Abu Dhabi Global Market's financial services regulations. This choice reflects sophisticated jurisdiction shopping—selecting the optimal framework for each function rather than adopting a single jurisdiction's complete legal system.
++0356 [p] Legal Architecture: GMC combines Singapore's commercial law with Abu Dhabi Global Market's financial services regulations. It selects the optimal framework for each function from different jurisdictions.
+ 0357 [p] The framework designates BTC, ETH, and BNB as official reserve assets, implements a national identity system anchored on Ethereum blockchain (the world's first sovereign blockchain identity), and issues the TER token on Solana backed by physical gold reserves. Constitutional environmental protections requiring 70%+ forest coverage differentiate GMC from pure tax haven positioning.
+-0358 [p] Strategic Significance: GMC's explicit adoption of ADGM financial regulations validates ADGM as the preferred model for sophisticated digital asset jurisdictions. The SAR's position as a gateway to South Asian markets (serving 2+ billion people) and its existing partnership pipeline with Cumberland DRW, DK Bank, and Binance Pay demonstrates the infrastructure required for programmable jurisdiction deployment.
++0358 [p] Strategic Significance: GMC's adoption of ADGM financial regulations validates ADGM as the preferred model for sophisticated digital asset jurisdictions. The SAR is positioned as a gateway to South Asian markets serving 2+ billion people. That position and its partnership pipeline with Cumberland DRW, DK Bank, and Binance Pay demonstrate the infrastructure required for programmable jurisdiction deployment.
+ 0359 [h2] 2.2 Digital-Native Free Zones
+-0360 [p] The second pattern represents jurisdictions built specifically for digital assets and blockchain businesses, without the comprehensive legal system ambitions of charter cities.
++0360 [p] Digital-native free zones specialize in digital asset and blockchain businesses, with a narrower legal scope than charter cities.
+ 0361 [h3] 2.2.1 RAK Digital Assets Oasis (UAE)
+ 0362 [p] Status: World's first free zone dedicated exclusively to digital assets (launched 2023). Common law framework; 400+ licensees in first 12 months. Strategic partnerships with Tether, Tencent Cloud, Avalanche, Near Protocol, and Binance.
+-0363 [p] RAK DAO introduced the DAO Association Regime (DARe) 2024, providing a legal framework specifically designed for DAOs with two models: emerging projects (under 100 members) and mature DAOs (over $1M treasury). The zone is the only UAE free zone accepting cryptocurrency for government licensing fees, demonstrating operational commitment to digital-native processes. Pre-arranged banking partnerships guarantee account access for licensed entities—a critical practical consideration often overlooked in theoretical frameworks.
++0363 [p] RAK DAO introduced the DAO Association Regime (DARe) in 2024, with two models: emerging projects (under 100 members) and mature DAOs (over $1M treasury). It is the only UAE free zone accepting cryptocurrency for government licensing fees, putting digital-native processes into operation. Pre-arranged banking partnerships guarantee account access for licensed entities, addressing a practical requirement often omitted from theoretical frameworks.
+ 0364 [p] Relevance to Stack: RAK DAO's DARe framework provides the template for DAO-specific legal modules. The emerging/mature DAO distinction offers a progressive compliance model adaptable to other jurisdictions. The crypto payment infrastructure demonstrates operational patterns for digital-native government services.
+@@ -369,18 +369,18 @@
+ 0368 [p] Uniquely, Catawba offers the Unincorporated Non-profit Association structure—the first jurisdiction globally to provide UNA framework specifically designed for DAOs.
+-0369 [p] Relevance to Stack: CDEZ's regulations are structured for direct conversion to programmable modules. The UBA/ABA model law basis ensures compatibility with common law jurisdictions worldwide. Banking charter authority demonstrates the path for financial services integration within digital free zones—a capability that most digital-native zones lack.
++0369 [p] Relevance to Stack: CDEZ's regulations are structured for direct conversion to programmable modules. Their UBA/ABA model law basis ensures compatibility with common law jurisdictions worldwide. Banking charter authority offers a route to financial services integration that most digital-native zones lack.
+ 0370 [h3] 2.2.3 Zanzibar Digital Free Zone (Tanzania)
+ 0371 [p] Status: Joint venture between the Revolutionary Government of Zanzibar (ZICTIA) and OurWorld Venture Creator. Positioned as the world's first 100% digital free zone with fully automated onboarding and no physical presence requirements.
+-0372 [p] Distinguishing features include fully automated digital-native incorporation without physical presence requirements, integrated Web3 banking supporting both fiat and cryptocurrency, and autonomous data infrastructure using quantum-safe storage with ThreeFold decentralized infrastructure. The zone's strategic location provides an East African gateway with Tanzania's 6-7% annual economic growth.
+-0373 [p] Relevance to Stack: ZDFZ demonstrates the minimal viable legal infrastructure for digital-first free zones, particularly relevant for African deployments. The ThreeFold partnership illustrates infrastructure patterns for sovereign data residency requirements without reliance on hyperscaler cloud providers.
++0372 [p] The zone combines fully automated incorporation without physical presence requirements, Web3 banking for fiat and cryptocurrency, and autonomous, quantum-safe data storage using ThreeFold decentralized infrastructure. Its location gives access to East African markets, with Tanzania's economy growing at 6-7% annually.
++0373 [p] Relevance to Stack: ZDFZ demonstrates the minimum viable legal infrastructure for digital-first free zones, particularly for African deployments. Its ThreeFold partnership shows how to meet sovereign data residency requirements without relying on hyperscaler cloud providers.
+ 0374 [h2] 2.3 Financial Center Adaptations
+-0375 [p] The third pattern represents established financial centers that have adapted their existing frameworks to accommodate digital assets while maintaining continuity with traditional finance infrastructure.
++0375 [p] Established financial centers adapt existing frameworks for digital assets while retaining their traditional financial infrastructure.
+ 0376 [h3] 2.3.1 Abu Dhabi Global Market (ADGM)
+ 0377 [p] Status: Premier financial services regulatory framework for digital assets since 2018. First comprehensive crypto asset regulatory framework in the Gulf region. Over 1,800 registered companies; $26B+ assets under management.
+-0378 [p] ADGM's Financial Services Regulatory Authority (FSRA) established its Virtual Asset Framework in 2018, providing six years of operational refinement through real-world licensing applications. This maturity makes ADGM the preferred model for financial services regulation—evidenced by Gelephu Mindfulness City's explicit adoption of ADGM financial regulations over alternatives.
+-0379 [p] Comprehensive licensing requires FSRA authorization for virtual asset activities including operating exchanges, custodian services, dealing, brokerage, and asset management. The RegLab Sandbox enables controlled testing of innovative products before full licensing. FATF-aligned AML/CFT requirements are integrated directly into licensing processes. Detailed custody rules specify cold storage percentages, key management requirements, and insurance minimums. Risk-based capital adequacy requirements are calibrated specifically to virtual asset activities.
+-0380 [p] Relevance to Stack: ADGM's FSRA framework provides the operational template for the financial-services module of the programmable legal stack. The six-year track record of processing crypto licensing applications offers proven patterns for AML/CFT integration, custody requirements, and capital adequacy rules.
++0378 [p] ADGM's Financial Services Regulatory Authority (FSRA) established its Virtual Asset Framework in 2018 and refined it through six years of licensing applications. This record makes ADGM the preferred model for financial services regulation, as Gelephu Mindfulness City's adoption of its regulations demonstrates.
++0379 [p] The FSRA requires authorization for virtual asset exchanges, custody, dealing, brokerage, and asset management. Its RegLab Sandbox permits controlled testing of innovative products before full licensing. Licensing processes incorporate FATF-aligned AML/CFT requirements. Custody rules specify cold storage percentages, key management, and insurance minimums, while risk-based capital requirements are calibrated to virtual asset activities.
++0380 [p] Relevance to Stack: ADGM's FSRA framework supplies the financial-services module's operational template. Six years of crypto licensing applications provide proven patterns for AML/CFT integration, custody, and capital adequacy.
+ 0381 [h3] 2.3.2 Dubai International Financial Centre (DIFC)
+ 0382 [p] Status: Premier Middle East financial hub since 2004; 6,920+ active companies. Digital Assets Law No. 2 of 2024 enacted March 8, 2024, providing the most comprehensive property law treatment of digital assets in any jurisdiction worldwide.
+-0383 [p] While ADGM leads on financial services regulation, DIFC's Digital Assets Law 2024 represents the cleanest legislative drafting for digital asset property rights and smart contract recognition. The law addresses foundational legal questions that ADGM's regulatory framework assumes rather than defines—making it essential for the civil-code module.
+-0384 [p] Key provisions include legal definition of digital assets as notional quantity units created by software and network data, existing independently of persons or legal systems and being non-duplicable. The property classification establishes digital assets as intangible property distinct from physical objects or rights requiring legal action—the first statutory codification of this principle globally. Clear rules govern establishing control of digital assets and valid transfer mechanisms. The Coded Contracts framework amends Contract Law to introduce self-executing smart contracts as enforceable agreements. The new Law of Security (DIFC Law No. 4 of 2024) addresses digital asset collateral based on UNCITRAL Model Law.
++0383 [p] ADGM leads on financial services regulation, while DIFC's Digital Assets Law 2024 provides the cleanest legislative drafting for digital asset property rights and smart contract recognition. DIFC defines foundational legal concepts that ADGM's regulations assume, making its law essential to the civil-code module.
++0384 [p] The law defines digital assets as non-duplicable notional quantity units created by software and network data, existing independently of persons or legal systems. It classifies them as intangible property distinct from physical objects or rights requiring legal action, the first statutory codification of this principle globally. Rules specify how to establish control and transfer assets. The Coded Contracts framework amends Contract Law to recognize self-executing smart contracts as enforceable agreements. The new Law of Security (DIFC Law No. 4 of 2024) addresses digital asset collateral based on UNCITRAL Model Law.
+ 0385 [p] Relevance to Stack: DIFC's Digital Assets Law 2024 provides the template for property law treatment of digital assets in the civil-code module. The coded contracts framework informs smart contract recognition patterns. The Law of Security amendments demonstrate how to extend traditional security interests to digital assets.
+@@ -388,6 +388,6 @@
+ 0387 [p] Status: 550+ crypto and blockchain companies; largest regional ecosystem. Launched 2021 with CV Labs partnership.
+-0388 [p] The operational model offers two license types: proprietary crypto trading (AED 50,000 capital requirement) and DLT/blockchain technology development. A memorandum of understanding with the Securities and Commodities Authority (SCA) coordinates crypto asset activities across regulatory boundaries. Ecosystem services include incubation, legal advisory, tokenomics design, and compliance support through the CV Labs partnership.
++0388 [p] DMCC offers two licenses: proprietary crypto trading, with an AED 50,000 capital requirement, and DLT/blockchain technology development. A memorandum of understanding with the Securities and Commodities Authority (SCA) coordinates crypto asset activities across regulatory boundaries. Through CV Labs, the zone provides incubation, legal advice, tokenomics design, and compliance support.
+ 0389 [p] Relevance to Stack: DMCC demonstrates the ecosystem development model for digital free zones. The partnership structure with CV Labs provides a template for accelerator/incubator integration. The dual-license approach offers compliance modularity for different business models.
+ 0390 [h2] 2.4 United States Jurisdictional Landscape
+-0391 [p] The United States presents a uniquely complex regulatory environment for digital assets and programmable institutions. Rather than a single federal framework, the US operates as 50+ overlapping jurisdictions with varying approaches to blockchain technology, digital assets, money transmission, and corporate formation. This complexity creates both challenges and opportunities for the SEZ Stack.
++0391 [p] The United States has 50+ overlapping jurisdictions governing blockchain technology, digital assets, money transmission, and corporate formation. Their differing approaches create challenges and opportunities for the SEZ Stack beyond those of a single federal framework.
+ 0392 [h3] 2.4.1 Federal Regulatory Overlay
+@@ -395,4 +395,4 @@
+ 0394 [h3] 2.4.2 State-Level Approaches
+-0395 [p] States have adopted dramatically different approaches to digital assets. Wyoming leads with the most comprehensive crypto-friendly legislation, including the Special Purpose Depository Institution (SPDI) charter enabling banks to custody digital assets, DAO LLC legislation providing legal personality to decentralized autonomous organizations, and utility token exemptions that clarify when tokens are not securities.
+-0396 [p] New York represents the opposite extreme with the BitLicense framework imposing comprehensive requirements on virtual currency businesses. Between these poles, most states apply traditional money transmission laws with varying interpretations of whether and how they apply to cryptocurrency activities.
++0395 [p] States differ sharply in their treatment of digital assets. Wyoming leads with the most comprehensive crypto-friendly legislation. Its Special Purpose Depository Institution (SPDI) charter allows banks to custody digital assets, and its DAO LLC legislation gives decentralized autonomous organizations legal personality. Utility token exemptions clarify when tokens are not securities.
++0396 [p] New York's BitLicense imposes comprehensive requirements on virtual currency businesses. Most other states apply traditional money transmission laws, with different interpretations of whether and how those laws cover cryptocurrency.
+ 0397 [h3] 2.4.3 Tribal Sovereignty Opportunities
+@@ -649,3 +649,3 @@
+ 0648 [h3] 2.5.1 Dubai Free Zone Ecosystem
+-0649 [p] Dubai alone hosts 28 free zones, each with distinct regulatory authority, target industries, and legal frameworks. The following matrix provides comprehensive coverage:
++0649 [p] Dubai alone hosts 28 free zones with distinct regulatory authority, target industries, and legal frameworks, catalogued in the following matrix:
+ 0650 [p] 
+@@ -840,3 +840,3 @@
+ 0839 [h2] 2.6 Comparative Analysis and Module Source Mapping
+-0840 [p] Based on the comprehensive analysis above, the Stack's module source mapping draws from each jurisdiction's demonstrated strengths rather than adopting any single framework wholesale. The following table presents the primary sources for each major module category:
++0840 [p] The Stack draws each module from jurisdictions with demonstrated strengths in that legal domain. The table identifies the primary sources and the reasons for selecting them:
+ 0841 [p] 
+@@ -880,23 +880,23 @@
+ 0879 [h1] PART III: THE SEZ STACK ARCHITECTURE
+-0880 [p] The Momentum SEZ Stack is structured as a layered system where each layer builds upon the layers below it. Deployments implement all layers relevant to their target profile, enabling jurisdictions to select the complexity level appropriate for their needs while maintaining interoperability with the broader network.
++0880 [p] The Stack organizes these legal sources into layers. Deployments implement all layers relevant to their profiles, with jurisdictions choosing complexity according to their needs while retaining network interoperability.
+ 0881 [h2] 3.1 Architectural Overview
+-0882 [p] The Stack comprises six architectural layers, from the foundational public law layer through to the observability and control plane. Each layer addresses specific functional requirements and depends on the layers beneath it for foundational services.
++0882 [p] The six layers extend from public law enabling authority to observability and control. Each supplies specific functions and depends on the layers beneath it.
+ 0883 [h3] 3.1.1 Layer A: Enabling Authority (Public Law)
+-0884 [p] This layer establishes the legal foundation that gives the zone its authority to operate. It includes the enabling act or charter that creates the zone, the delegation of authority and rulemaking powers from the sovereign, administrative procedure and appeals mechanisms, and boundary definitions (whether physical, digital, or both).
+-0885 [p] Without this layer, nothing else has legal force. The enabling authority must be robust enough to survive political changes while flexible enough to adapt to evolving technology and market conditions. The 50-year stability guarantees pioneered by Próspera, anchored in international trade treaties, represent the current best practice for this layer.
++0884 [p] This layer gives the zone legal authority to operate. It includes the enabling act or charter that creates the zone and the sovereign's delegation of authority and rulemaking powers. It also defines administrative procedures, appeals, and boundaries that can be physical, digital, or both.
++0885 [p] The other layers depend on this enabling authority for legal force. It must survive political change while adapting to technology and market conditions. Próspera's 50-year stability guarantees, secured by international trade treaties, represent the current best practice.
+ 0886 [h3] 3.1.2 Layer B: Legal Operating System (Private Law)
+-0887 [p] This layer provides the private law framework that governs relationships between entities within the zone. It includes civil and commercial rules covering contracts, property, torts, and secured transactions; entity registry systems for corporations, LLCs, DAOs, and other organizational forms; property registries for real estate and intellectual property; and dispute resolution mechanisms including arbitration and court systems.
+-0888 [p] The legal operating system must be comprehensive enough that entities can conduct their affairs entirely within the zone's framework, yet interoperable enough that transactions can cross zone boundaries without legal friction.
++0887 [p] This layer governs private legal relationships within the zone: contracts, property, torts, and secured transactions. It supplies registries for corporations, LLCs, DAOs, and other entities, as well as real estate and intellectual property. Arbitration and court systems resolve disputes.
++0888 [p] Entities must be able to conduct all their affairs within this framework and transact across zone boundaries without legal friction.
+ 0889 [h3] 3.1.3 Layer C: Regulatory Supervision
+-0890 [p] This layer implements the regulatory framework that governs supervised activities. It includes AML/CFT and sanctions compliance programs; market conduct and consumer protection rules; cybersecurity and data protection obligations; and financial supervision frameworks for banking, securities, and digital assets.
+-0891 [p] Regulatory supervision must satisfy international standards (FATF, Basel, IOSCO) while avoiding the bureaucratic friction that drives innovation offshore. The Stack achieves this through policy-as-code implementations that enable automated compliance verification.
++0890 [p] This layer governs supervised activities through AML/CFT and sanctions compliance, market conduct and consumer protection rules, cybersecurity and data protection obligations, and financial supervision. The financial frameworks cover banking, securities, and digital assets.
++0891 [p] Supervision must satisfy FATF, Basel, and IOSCO standards while avoiding the bureaucratic friction that drives innovation offshore. The Stack uses policy-as-code to automate compliance verification.
+ 0892 [h3] 3.1.4 Layer D: Financial Infrastructure
+-0893 [p] This layer provides the rails for moving money and assets. It includes domestic payment systems and adapter interfaces; domestic banking integration and account management; safeguarding and treasury controls for client funds; and settlement systems for both fiat and token rails.
+-0894 [p] Financial infrastructure represents the greatest practical barrier to zone adoption. Without banking access, entities cannot operate. The Stack addresses this through modular adapter interfaces that can connect to multiple banking partners, reducing dependence on any single relationship.
++0893 [p] This layer supplies infrastructure for moving money and assets: domestic payment systems, adapter interfaces, domestic banking integration, and account management. It also supplies safeguarding and treasury controls for client funds and settlement systems for fiat and token rails.
++0894 [p] Financial infrastructure remains the greatest practical barrier to zone adoption because entities need banking access to operate. Modular adapter interfaces can connect the Stack to multiple banking partners, reducing dependence on a single relationship.
+ 0895 [h3] 3.1.5 Layer E: Corridors (Cross-Border)
+ 0896 [p] This layer enables international connectivity. It includes correspondent banking corridors using SWIFT/ISO20022 messaging; stablecoin settlement corridors for digital asset transfers; open-banking and account-to-account corridors; and passporting and mutual recognition agreements with other jurisdictions.
+-0897 [p] Corridors are where network effects manifest. A zone with corridors to major financial centers is dramatically more valuable than an isolated zone, regardless of how sophisticated its internal framework may be.
++0897 [p] Corridors give a zone network value. Connections to major financial centers make a zone dramatically more valuable than an isolated zone, however sophisticated its internal framework.
+ 0898 [h3] 3.1.6 Layer F: Observability and Control Plane
+-0899 [p] This layer provides visibility and control for regulators and operators. It includes the regulator console (read-only, audited access to compliance data); attestation streams for cryptographic proof of compliance; audit logging for all regulated activities; and incident response and transparency reporting mechanisms.
+-0900 [p] The observability layer enables regulators to supervise without accessing raw private data, using attestation streams that prove compliance properties without revealing underlying information.
++0899 [p] This layer gives regulators and operators visibility and control through the regulator console, attestation streams, audit logs, incident response, and transparency reports. The console provides read-only, audited access to compliance data, while attestation streams supply cryptographic compliance proofs. Audit logs cover all regulated activities.
++0900 [p] Regulators can use the attestation streams to verify compliance properties while the underlying private data remains concealed.
+ 0901 [h2] 3.2 Repository Structure
+@@ -914,3 +914,3 @@
+ 0913 [h2] 3.3 Non-Negotiable Invariants
+-0914 [p] The following invariants MUST be maintained by all conforming implementations. These are derived from the core design principles and represent the minimum requirements for interoperability:
++0914 [p] All conforming implementations MUST maintain these invariants, which derive from the design principles and set the minimum requirements for interoperability:
+ 0915 [p] Semantic versioning for legal code: MAJOR indicates constitutional/structural changes; MINOR indicates new statutes/regulations; PATCH indicates clarifications/corrections that do not change legal meaning.
+@@ -926,3 +926,3 @@
+ 0925 [h1] PART IV: MODULE SYSTEM SPECIFICATION
+-0926 [p] The module system is the core mechanism enabling the Stack's composability and upgradability. Every module follows a consistent structure that enables automated validation, dependency resolution, and deployment.
++0926 [p] Every module follows a consistent structure for automated validation, dependency resolution, and deployment. That structure makes the Stack composable and upgradable.
+ 0927 [h2] 4.1 Module Identity and Versioning
+@@ -938,3 +938,3 @@
+ 0937 [h2] 4.2 Parameter System
+-0938 [p] Module parameters enable customization without modification of the underlying module. Parameters MUST be typed using one of the following types:
++0938 [p] Parameters customize modules while leaving their underlying content unchanged. Each parameter MUST use one of the following types:
+ 0939 [p] string: Free-form text values; integer: Whole number values; number: Decimal number values; boolean: True/false values; enum: Constrained set of allowed values; object: Structured data conforming to a JSON Schema; duration: Time periods in ISO 8601 format; money: Amount with currency code; jurisdiction_ref: Pointer to a jurisdiction definition.
+@@ -942,3 +942,3 @@
+ 0941 [h2] 4.3 Variant System
+-0942 [p] Variants represent alternative implementations of the same module interface. A module may provide multiple variants that differ in policy choices while conforming to the same interface contract.
++0942 [p] A module may provide multiple variants that implement the same interface with different policy choices.
+ 0943 [p] For example, the dispute-resolution module provides three variants: arbitration-first (optimized for fast international enforceability), courts-first (optimized for strong public legitimacy), and hybrid (commercial arbitration combined with public law courts for constitutional matters).
+@@ -1019,12 +1019,12 @@
+ 1018 [h2] 4.5 Templating and Overlays
+-1019 [p] Legal documents and policy files support parameterized templates that are resolved at build time. The templating system enables customization without forking while maintaining deterministic builds.
++1019 [p] The build system resolves parameters in legal document and policy templates. This permits customization without forking and preserves deterministic builds.
+ 1020 [h3] 4.5.1 Parameter Context
+-1021 [p] When building a jurisdiction deployment, the build system constructs a parameter context containing: profile parameters (from profile.yaml), jurisdiction parameters (from zone.yaml), module parameters (from each module's manifest), and environment parameters (build timestamp, stack version). Templates are resolved against this context using Jinja2-compatible syntax.
++1021 [p] The build system constructs a parameter context from profile.yaml, zone.yaml, and each module's manifest. It also includes environment parameters: the build timestamp and stack version. Templates resolve against this context using Jinja2-compatible syntax.
+ 1022 [h3] 4.5.2 Overlay Application Order
+-1023 [p] Overlays are applied in deterministic order: base module content, then profile-specific patches (in order declared in profile.yaml), then jurisdiction-specific patches (in order declared in zone.yaml). Each patch is specified as a unified diff or RFC 6902 JSON Patch. The resulting content is reproducible from the same inputs.
++1023 [p] The build system applies base module content, then profile patches in profile.yaml order, then jurisdiction patches in zone.yaml order. Each patch is a unified diff or RFC 6902 JSON Patch. The same inputs reproduce the same content.
+ 1024 [h3] 4.5.3 Lockfile Semantics
+-1025 [p] The stack.lock file records the exact state of a jurisdiction deployment including: stack spec version, generation timestamp, zone identifier, profile reference, locked module versions with manifest and content hashes, applied overlay hashes, and corridor configuration including definition VC digests, agreement VC digests, signer information, activation status, agreement set digests, per-file payload hashes, and activation blockers.
++1025 [p] The stack.lock file records the exact deployment state: stack spec version, generation timestamp, zone identifier, and profile reference. It locks module versions with manifest and content hashes and records applied overlay hashes. Corridor configuration includes definition VC digests, agreement VC digests, signer information, activation status, agreement set digests, per-file payload hashes, and activation blockers.
+ 1026 [p] 
+ 1027 [h1] PART V: CORRIDOR SYSTEMS AND CRYPTOGRAPHIC BINDING
+-1028 [p] Corridors enable cross-border connectivity between zones and between zones and the traditional financial system. Version 0.4.0 introduces cryptographically meaningful corridors through Verifiable Credential binding, enabling tamper-evident corridor definitions and commitment-aware activation semantics.
++1028 [p] Corridors connect zones to one another and to traditional financial systems. Version 0.4.0 binds corridors through Verifiable Credentials, making definitions tamper-evident and activation dependent on participants' commitments.
+ 1029 [h2] 5.1 Corridor Architecture
+@@ -1040,3 +1040,3 @@
+ 1039 [h2] 5.2 Corridor Definition Verifiable Credentials
+-1040 [p] Corridor manifests are declarative. To make a corridor cryptographically meaningful (tamper-evident and verifiable), every corridor MUST also ship a Corridor Definition Verifiable Credential (VC) that binds the corridor.yaml manifest, trust-anchors.yaml, and key-rotation.yaml to the corridor's corridor_id using content hashes and a digital signature.
++1040 [p] Corridor manifests declare the configuration. Every corridor MUST also ship a Corridor Definition Verifiable Credential (VC) to make that declaration tamper-evident and verifiable. The VC binds corridor.yaml, trust-anchors.yaml, and key-rotation.yaml to the corridor's corridor_id through content hashes and a digital signature.
+ 1041 [h3] 5.2.1 Required Structure
+@@ -1054,3 +1054,3 @@
+ 1053 [h2] 5.3 Corridor Agreement Verifiable Credentials
+-1054 [p] A Corridor Agreement VC captures participant-specific acceptance of a specific corridor definition and defines the activation rule for bringing the corridor online. This enables multi-party corridors where each participant can independently publish their acceptance while the system computes activation status from the aggregate.
++1054 [p] A Corridor Agreement VC records a participant's acceptance of a specific corridor definition and sets the rule for activation. Participants can publish acceptance independently, while the system computes activation status across their agreements.
+ 1055 [h3] 5.3.1 Required Structure
+@@ -1062,3 +1062,3 @@
+ 1061 [h3] 5.3.2 Participant-Specific Agreement VCs
+-1062 [p] To support decentralized publication (each party can publish their own artifact) and clean revocation semantics, implementations MAY represent a multi-party corridor agreement as multiple agreement VCs. When using participant-specific VCs:
++1062 [p] Implementations MAY represent a multi-party corridor agreement as multiple agreement VCs to support independent publication by each party and clear revocation semantics. When using participant-specific VCs:
+ 1063 [p] Each VC SHOULD include credentialSubject.party describing the specific party making the commitment
+@@ -1124,3 +1124,3 @@
+ 1123 [h2] 5.7 Receipt Chains and State Progression
+-1124 [p] Corridors operate as verifiable state channels where each transition produces a cryptographically signed receipt. The receipt chain model provides append-only history with local ordering and offline-first progression, enabling receipts to be generated without network coordination.
++1124 [p] Corridors operate as verifiable state channels: each transition produces a cryptographically signed receipt in an append-only, locally ordered history. Receipts can be generated offline without network coordination.
+ 1125 [h3] 5.7.1 Receipt Structure
+@@ -1129,4 +1129,4 @@
+ 1128 [h3] 5.7.2 Transition Envelopes
+-1129 [p] Transitions are wrapped in typed envelopes conforming to schemas/transition-envelope.schema.json. Each envelope includes: kind (the transition type identifier from the registry), version (semantic version of the transition type), payload (the domain-specific transition data), and attachments (array of ArtifactRefs for evidence, documents, or external proofs).
+-1130 [p] Transition types are registered in registries/transition-types.yaml with optional schema digest, ruleset digest, and ZK circuit digest. This enables policy engines and verifiers to deterministically process any transition by resolving its type metadata.
++1129 [p] Transitions use typed envelopes conforming to schemas/transition-envelope.schema.json. Each includes kind (a transition type identifier from the registry), version (the type's semantic version), and payload (domain-specific transition data). The attachments array holds ArtifactRefs: typed commitments to evidence, documents, or external proofs. Part XV specifies ArtifactRefs and their resolution.
++1130 [p] Transition types are registered in registries/transition-types.yaml with optional schema, ruleset, and ZK circuit digests. Policy engines and verifiers resolve this metadata to process transitions deterministically.
+ 1131 [h3] 5.7.3 Genesis Root Computation
+@@ -1143,3 +1143,3 @@
+ 1142 [p] Inclusion proofs MUST conform to schemas/corridor.inclusion-proof.schema.json and contain: leaf_index (the position of the receipt in the MMR), mmr_path (the Merkle path from leaf to root), and checkpoint_ref (ArtifactRef to the checkpoint being proven against).
+-1143 [p] Verification of an inclusion proof confirms that a specific receipt was included in the checkpoint without requiring access to the full receipt set. This enables O(log n) audit efficiency.
++1143 [p] Verifying an inclusion proof confirms that a receipt belongs to a checkpoint without requiring the full receipt set, enabling O(log n) audit efficiency.
+ 1144 [h2] 5.9 Fork Detection and Resolution
+@@ -1150,4 +1150,4 @@
+ 1149 [h3] 5.9.2 Fork Resolution
+-1150 [p] Fork resolution is achieved through Fork Resolution VCs conforming to schemas/vc.corridor-fork-resolution.schema.json. A fork resolution selects one next_root as canonical for a given (sequence, prev_root) fork point. Resolution VCs require authorization from corridor authorities as specified in the activation thresholds.
+-1151 [p] Once a fork resolution is published, verifiers apply canonical chain selection: non-canonical branches are pruned, and only the selected branch contributes to MMR computation and state progression.
++1150 [p] Fork Resolution VCs conform to schemas/vc.corridor-fork-resolution.schema.json and select one canonical next_root for a given (sequence, prev_root) fork. They require authorization from corridor authorities under the activation thresholds.
++1151 [p] After publication of a fork resolution, verifiers prune non-canonical branches. Only the selected branch contributes to MMR computation and state progression.
+ 1152 [h3] 5.9.3 Fork Forensics
+@@ -1158,3 +1158,3 @@
+ 1157 [p] Watcher attestations conform to schemas/vc.corridor-watcher-attestation.schema.json and include: corridor_id, genesis_root (derived from checkpoint), receipt_count (observed head position), final_state_root (observed head root), checkpoint_digest_sha256 (the checkpoint being attested), head_commitment_digest_sha256 (deterministic digest for deduplication), and the watcher issuer identity.
+-1158 [p] The head_commitment_digest_sha256 is computed over corridor head fields excluding timestamps, ensuring identical heads dedupe cleanly even if attestation timestamps differ.
++1158 [p] The head_commitment_digest_sha256 excludes timestamps when hashing corridor head fields, so identical heads produce the same digest even when attestation timestamps differ.
+ 1159 [h3] 5.10.2 Watcher Comparison and Quorum
+@@ -1175,5 +1175,5 @@
+ 1174 [p] Settlement anchors (schemas/corridor.settlement-anchor.schema.json) bind obligation corridor state to settlement corridor state. A settlement anchor records: obligation_checkpoint (the trade/obligation corridor checkpoint), settlement_checkpoint (the settlement corridor checkpoint), and optional proof_bindings linking external evidence to both corridor states.
+-1175 [p] This pattern enables atomic settlement verification: if an obligation receipt claims settlement by attaching a settlement anchor, verifiers can validate that the referenced settlement corridor checkpoint exists and contains the corresponding settlement receipt.
++1175 [p] An obligation receipt can claim settlement through an attached settlement anchor. For atomic settlement verification, verifiers check that the referenced settlement corridor checkpoint exists and contains the corresponding settlement receipt.
+ 1176 [h3] 5.12.2 Proof Bindings
+-1177 [p] Because proof artifacts can be portable and replayable, the Stack defines proof bindings (schemas/proof-binding.schema.json) that context-bind proofs to specific commitments. A proof binding includes: proof_ref (ArtifactRef to the external proof), binding_purpose (semantic identifier like settlement.confirmation), and commitments (list of corridor checkpoint digests or receipt roots the proof applies to).
++1177 [p] Portable proofs can be replayed. Proof bindings (schemas/proof-binding.schema.json) bind them to specific commitments through proof_ref, binding_purpose, and commitments. proof_ref is an ArtifactRef to the external proof, binding_purpose is a semantic identifier such as settlement.confirmation, and commitments lists the applicable corridor checkpoint digests or receipt roots.
+ 1178 [p] Reference CLI: msez proof-binding init --binding-purpose settlement.confirmation --proof ./evidence/mt103.pdf --commitment corridor.checkpoint:<digest>.
+@@ -1189,3 +1189,3 @@
+ 1188 [h1] PART VI: JURISDICTION MODULES
+-1189 [p] This section specifies jurisdiction-specific modules that adapt the core Stack to the legal and regulatory requirements of particular territories. Each jurisdiction module inherits from core modules and applies overlays specific to local law.
++1189 [p] Jurisdiction modules adapt the core Stack to local legal and regulatory requirements by inheriting core modules and applying local overlays.
+ 1190 [h2] 6.1 United States Jurisdiction Modules
+@@ -1223,3 +1223,3 @@
+ 1222 [h2] 6.2 UAE Free Zone Modules
+-1223 [p] UAE free zone modules must navigate the distinction between federal law zones and common law zones (ADGM, DIFC).
++1223 [p] UAE modules must distinguish zones governed by federal law from the common law zones, ADGM and DIFC.
+ 1224 [h3] 6.2.1 ADGM Module
+@@ -1273,6 +1273,6 @@
+ 1272 [h1] PART VII: CIVIC GOVERNANCE INFRASTRUCTURE
+-1273 [p] This section specifies modules for civic governance structures that enable democratic accountability within programmable institutions. These mechanisms draw from competitive topology theory and enable jurisdictions to implement various forms of distributed decision-making.
++1273 [p] The civic governance modules support democratic accountability within programmable institutions. Drawing on competitive topology theory, they give jurisdictions several forms of distributed decision-making.
+ 1274 [h2] 7.1 Democratic Accountability Through Competition
+-1275 [p] Traditional democratic institutions face a legitimacy crisis rooted in structural monopoly. The SEZ Stack addresses this by enabling competitive accountability: when citizens and economic activity can migrate between jurisdictions based on service quality, governments face continuous pressure to improve rather than episodic accountability through elections.
+-1276 [p] The governance modules implement this principle through three mechanisms: exit rights that operate at software speed through corridor connectivity, voice mechanisms that aggregate preferences efficiently through digital deliberation, and vote mechanisms that express preference intensity through quadratic and liquid democracy systems.
++1275 [p] The competition described in Part I gives governments continuous incentives to improve as citizens and economic activity move according to service quality. Civic governance modules complement that accountability within each jurisdiction.
++1276 [p] These modules provide exit rights through corridors at software speed, voice through digital deliberation that aggregates preferences, and voting through quadratic and liquid democracy systems that express preference intensity.
+ 1277 [h2] 7.2 Voting Mechanisms
+@@ -1280,9 +1280,9 @@
+ 1279 [h3] 7.2.1 Binary Voting Module
+-1280 [p] Traditional yes/no voting for simple decisions with configurable quorum requirements, approval thresholds, and voting periods. Supports delegation and proxy voting.
++1280 [p] This module provides yes/no voting for simple decisions, with configurable quorum requirements, approval thresholds, and voting periods. It supports delegation and proxy voting.
+ 1281 [h3] 7.2.2 Ranked Choice Module
+-1282 [p] Instant runoff voting for multi-candidate elections. Voters rank candidates in preference order; lowest-ranked candidates are eliminated iteratively until one achieves majority.
++1282 [p] This module provides instant runoff voting for multi-candidate elections. Voters rank candidates by preference, and the lowest-ranked candidates are eliminated iteratively until one achieves a majority.
+ 1283 [h3] 7.2.3 Approval Voting Module
+-1284 [p] Voters approve any number of candidates; candidate with most approvals wins. Reduces strategic voting incentives compared to plurality systems.
++1284 [p] Voters approve any number of candidates, and the candidate with the most approvals wins. This reduces strategic voting incentives compared with plurality systems.
+ 1285 [h3] 7.2.4 Score Voting Module
+-1286 [p] Voters assign scores (0-100) to each option; highest average score wins. Enables expression of preference intensity.
++1286 [p] Voters score each option from 0-100, and the highest average score wins. Scores express preference intensity.
+ 1287 [h2] 7.3 Quadratic Governance Systems
+@@ -1290,3 +1290,3 @@
+ 1289 [h3] 7.3.1 Quadratic Voting Module
+-1290 [p] Voters receive credit allocations and can cast multiple votes on issues they care about, with cost increasing quadratically. The cost of n votes is n². This prevents narrow interest groups from dominating outcomes through concentrated voting while enabling those who care intensely to express that intensity.
++1290 [p] Voters receive credits and can spend them on multiple votes, with cost increasing quadratically: n votes cost n². This prevents narrow interest groups from dominating through concentrated voting while allowing voters to express how strongly they care about an issue.
+ 1291 [p] Implementation considerations: Credit allocation mechanism (equal distribution, stake-weighted, reputation-weighted); credit refresh period; vote tallying (square root of total credits per option); Sybil resistance through identity verification.
+@@ -1296,3 +1296,3 @@
+ 1295 [h2] 7.4 Liquid Democracy Implementation
+-1296 [p] Liquid democracy enables dynamic delegation of voting power, combining direct democracy flexibility with representative efficiency.
++1296 [p] Liquid democracy lets voters change their delegations, combining the flexibility of direct democracy with the efficiency of representation.
+ 1297 [h3] 7.4.1 Core Mechanics
+@@ -1306,12 +1306,12 @@
+ 1305 [h3] 7.5.1 Eligibility Proofs
+-1306 [p] Voters can prove eligibility (citizenship, residency, stake) without revealing identity through zero-knowledge proofs. The proof demonstrates: possession of a valid eligibility credential, the credential was issued by a trusted authority, the credential has not been revoked, and the voter has not already voted (nullifier).
++1306 [p] Zero-knowledge proofs let voters establish eligibility through citizenship, residency, or stake without revealing their identity. A proof establishes possession of a valid credential issued by a trusted authority, confirms it remains unrevoked, and shows that the voter has not already voted (nullifier).
+ 1307 [h3] 7.5.2 Anonymous Voting
+-1308 [p] Votes are cast through commitment schemes that hide vote content until the reveal phase. After all commitments are collected, voters reveal their votes with proofs that the revealed vote matches the commitment. This prevents early vote visibility from influencing later voters.
++1308 [p] Voters first submit commitments that hide their choices. After all commitments arrive, voters reveal their votes with proofs that each matches its commitment. This prevents early disclosures from influencing later voters.
+ 1309 [h3] 7.5.3 Verifiable Tallying
+-1310 [p] Vote tallies are computed through homomorphic aggregation or verifiable shuffling, enabling any observer to verify that the tally correctly reflects revealed votes without learning how any individual voted.
++1310 [p] Homomorphic aggregation or verifiable shuffling lets any observer check that a tally correctly reflects the revealed votes while concealing each individual's vote.
+ 1311 [p] 
+ 1312 [h1] PART VIII: NETWORK DIFFUSION AND EXPERIMENTAL PROPAGATION
+-1313 [p] The SEZ Stack implements mechanisms for governance innovations to propagate across the deployed zone network. This enables jurisdictional competition at software speed, where successful experiments spread rapidly while failed experiments remain contained.
++1313 [p] The governance modules can vary across jurisdictions. The Stack lets jurisdictions measure their performance and adopt successful experiments across the network at software speed, while containing failures.
+ 1314 [h2] 8.1 Parallel Experimentation Architecture
+-1315 [p] The Stack's modular architecture enables parallel experimentation across multiple dimensions simultaneously. Different jurisdictions can deploy different variants of the same module, creating natural experiments that reveal which approaches work best for different contexts.
++1315 [p] Jurisdictions can test several policy dimensions simultaneously by deploying different variants of the same modules. These parallel natural experiments reveal which approaches work best in different contexts.
+ 1316 [h3] 8.1.1 Experimental Isolation
+@@ -1319,19 +1319,19 @@
+ 1318 [h3] 8.1.2 Comparative Observability
+-1319 [p] The Stack's attestation streams enable standardized measurement across variants. Jurisdictions can compare time-to-resolution for disputes, compliance costs for regulated activities, entity formation velocity, and other metrics that reveal variant performance.
++1319 [p] Attestation streams provide comparable measurements across variants, including dispute resolution times, regulated activities' compliance costs, and entity formation velocity.
+ 1320 [h2] 8.2 Module Update Propagation
+-1321 [p] When a jurisdiction develops an improvement to a module, the improvement can propagate to other jurisdictions through a structured process.
++1321 [p] A jurisdiction can offer a module improvement to others through proposal, review, and independent adoption.
+ 1322 [h3] 8.2.1 Proposal Submission
+-1323 [p] Improvements are proposed as pull requests to the canonical repository. Each proposal includes: the modified module content, semantic version bump (patch, minor, or major), changelog entry explaining the change, and evidence of operational validation in the proposing jurisdiction.
++1323 [p] A jurisdiction proposes an improvement through a pull request to the canonical repository. The proposal includes modified module content, a semantic version bump (patch, minor, or major), a changelog entry, and evidence of local operational validation.
+ 1324 [h3] 8.2.2 Review Process
+-1325 [p] Proposals undergo technical review (schema conformance, test passage, backwards compatibility analysis) and governance review (alignment with Stack principles, impact assessment). Approved proposals merge to the canonical repository.
++1325 [p] Technical reviewers check schema conformance, test passage, and backward compatibility. Governance reviewers assess impact and alignment with Stack principles. Approved proposals merge into the canonical repository.
+ 1326 [h3] 8.2.3 Adoption Decision
+-1327 [p] Each jurisdiction independently decides whether to adopt upstream changes. The jurisdiction's lockfile records the current version; upgrading requires explicit action. Jurisdictions can: adopt immediately (fast-followers), wait for validation by early adopters, or decline adoption (maintaining current version).
++1327 [p] Each jurisdiction decides whether to adopt upstream changes. Its lockfile records the current version, and an upgrade requires explicit action. It can adopt immediately as a fast-follower, wait for early adopters' validation, or retain its current version.
+ 1328 [h2] 8.3 Validation at Scale
+-1329 [p] As more jurisdictions adopt a module variant, confidence in its effectiveness increases. The Stack implements mechanisms for aggregating validation evidence.
++1329 [p] Wider adoption increases confidence in a variant's effectiveness. The Stack aggregates the resulting validation evidence.
+ 1330 [h3] 8.3.1 Deployment Telemetry
+-1331 [p] Jurisdictions can opt to share anonymized telemetry about module performance. Telemetry includes: attestation volumes by type, processing times for standard operations, error rates and types, and resource utilization. Telemetry is aggregated across jurisdictions to identify patterns.
++1331 [p] Jurisdictions can share anonymized telemetry: attestation volumes by type, standard operation processing times, error rates and types, and resource utilization. Aggregation across jurisdictions reveals patterns in module performance.
+ 1332 [h3] 8.3.2 Success Metric Registry
+-1333 [p] The Stack maintains a registry of success metrics for each module type. Jurisdictions report metrics in standardized format, enabling cross-jurisdiction comparison. High-performing variants attract adoption; underperforming variants face replacement pressure.
++1333 [p] A registry defines success metrics for each module type. Standardized reporting allows comparisons across jurisdictions, encouraging adoption of high-performing variants and replacement of underperforming ones.
+ 1334 [h3] 8.3.3 A/B Testing Framework
+-1335 [p] Jurisdictions can run controlled experiments comparing variants within their deployment. Traffic splits route different entities or transactions to different variants. Statistical analysis identifies significant performance differences. Results inform both local optimization and proposals to the canonical repository.
++1335 [p] Jurisdictions can run controlled experiments within a deployment by splitting entity or transaction traffic between variants. Statistical analysis identifies significant performance differences to inform local optimization and proposals to the canonical repository.
+ 1336 [h2] 8.4 Success Metric Instrumentation
+@@ -1376,3 +1376,3 @@
+ 1375 [h1] PART X: MASS PROTOCOL INTEGRATION
+-1376 [p] The SEZ Stack serves as the 'constitutional layer' for Mass Protocol—the programmable compliance infrastructure that enables Smart Assets.
++1376 [p] The SEZ Stack supplies the legal framework for Mass Protocol, the programmable compliance infrastructure that enables Smart Assets.
+ 1377 [h2] 10.1 The Five Primitives
+@@ -1380,18 +1380,18 @@
+ 1379 [h3] 10.1.1 Entities
+-1380 [p] The Entities primitive manages the lifecycle of legal persons within the zone, mapping to the entity-registry module. It encompasses entity types (LLC, Corp, DAO), formation requirements, KYC rules, governance structures, and reporting obligations.
++1380 [p] The Entities primitive maps to the entity-registry module and manages legal persons within the zone throughout their lifecycle. It covers entity types (LLC, Corp, DAO), formation requirements, KYC rules, governance structures, and reporting obligations.
+ 1381 [h3] 10.1.2 Ownership
+-1382 [p] The Ownership primitive manages property rights and their transfer, mapping to the civil-code/property module. DIFC's Digital Assets Law 2024 provides the legal foundation for digital asset ownership.
++1382 [p] The Ownership primitive maps to civil-code/property and manages property rights and transfers. DIFC's Digital Assets Law 2024 supplies the legal foundation for digital asset ownership.
+ 1383 [h3] 10.1.3 Financial Instruments
+-1384 [p] The Financial Instruments primitive manages the issuance, transfer, and lifecycle of regulated financial products, mapping to the financial-services module with ADGM's Virtual Asset Framework as the regulatory template.
++1384 [p] The Financial Instruments primitive manages regulated financial products throughout issuance, transfer, and their remaining lifecycle. It maps to the financial-services module, using ADGM's Virtual Asset Framework as the regulatory template.
+ 1385 [h3] 10.1.4 Identity
+-1386 [p] The Identity primitive manages verification and attestation of participant identities, mapping to the entity-registry/kyc module. It supports progressive identity verification through tiered attestations.
++1386 [p] The Identity primitive manages verification and attestation of participant identities through the entity-registry/kyc module. Tiered attestations support progressive verification.
+ 1387 [h3] 10.1.5 Consent
+-1388 [p] The Consent primitive manages agreements, approvals, and governance decisions, mapping to the governance module. Corporate governance actions flow through this primitive with attestations recording approvals.
++1388 [p] The Consent primitive maps to the governance module and manages agreements, approvals, and governance decisions. It processes corporate governance actions with attestations recording approvals.
+ 1389 [h2] 10.2 Smart Assets and Legal Modules
+-1390 [p] A Smart Asset carries compliance, identity, and operational intelligence directly. When a Smart Asset moves between jurisdictions, the programmable compliance layer automatically reconciles differing legal requirements. Both jurisdictions run the SEZ Stack with jurisdiction-specific overrides; the protocol computes the intersection of permissible actions and enforces compliance at both endpoints.
++1390 [p] Together, these module mappings let a Smart Asset carry compliance, identity, and operational intelligence across jurisdictions. Each jurisdiction runs the SEZ Stack with local overrides. The programmable compliance layer reconciles their legal requirements by computing the intersection of permissible actions and enforcing compliance at both endpoints.
+ 1391 [h2] 10.3 Regulator Console Specification
+-1392 [p] The Regulator Console provides supervisory access while maintaining participant privacy. Access is governed by strict requirements: read-only (query but not modify), role-gated (restricted by role with granular permissions), logged/auditable (every query generates an audit event), revocable (access can be terminated immediately), and sourced from attestations (queries attestation outputs, not raw private data).
++1392 [p] The Regulator Console gives supervisors access while preserving participant privacy. It must be read-only (query but not modify), role-gated (granular permissions), logged/auditable (an audit event for every query), and immediately revocable. Queries use attestation outputs, not raw private data.
+ 1393 [h1] PART XIV: SMART ASSET OPERATING SYSTEM
+ 1394 [p] 
+-1395 [p] The Smart Asset Operating System provides a complete infrastructure for stateful, policy-constrained, attestable objects that operate without requiring a blockchain. Smart Assets are the things that move across corridors, whether they represent securities, permits, contracts, buildings, or any other programmable entity.
++1395 [p] The Smart Asset Operating System provides complete infrastructure for stateful, policy-constrained, attestable objects that can operate without a blockchain. These Smart Assets move across corridors and can represent securities, permits, contracts, buildings, or other programmable entities.
+ 1396 [h2] 14.1 Design Philosophy
+@@ -1400,3 +1400,3 @@
+ 1399 [li] Deterministic State Commitments: state_root_sha256 = SHA256(JCS(state)).
+-1400 [li] Explicit Jurisdiction Bindings: Assets register into harbors with compliance profiles.
++1400 [li] Explicit Jurisdiction Bindings: Assets register into harbors (jurisdictions) with compliance profiles.
+ 1401 [li] Everything Resolvable: Any commitment resolves via ArtifactRef + CAS.
+@@ -1409,6 +1409,6 @@
+ 1408 [h3] 14.2.2 Smart Asset Registry VC
+-1409 [p] The Registry VC (schemas/vc.smart-asset-registry.schema.json) binds an asset_id to jurisdiction bindings. Each binding declares: harbor_id (jurisdiction identifier), lawpacks (domain commitments for that jurisdiction), compliance_profile (allowed transitions and required attestations), enforcement_profile (for monitoring and simulation), and shard_role (primary, replica, witness, or archive).
++1409 [p] The Registry VC (schemas/vc.smart-asset-registry.schema.json) binds an asset_id to jurisdiction bindings. Each binding declares harbor_id (jurisdiction identifier) and lawpacks (domain commitments to legal corpus snapshots, specified in Part XVI). It also declares compliance_profile (allowed transitions and required attestations), enforcement_profile (monitoring and simulation), and shard_role (primary, replica, witness, or archive).
+ 1410 [p] Version 0.4.36 introduces quorum_policy in the Registry VC. The quorum policy specifies default requirements and per-transition-kind overrides for multi-jurisdiction compliance evaluation. Quorum semantics enable fault-tolerant compliance across harbors.
+ 1411 [h3] 14.2.3 Smart Asset Checkpoints
+-1412 [p] Checkpoints (schemas/smart-asset.checkpoint.schema.json) commit to asset state roots. A checkpoint includes: asset_id, state_root_sha256 (digest of the current state), parents (for DAG-structured state), timestamp, and proof. The DAG structure supports multi-parent checkpoints, enabling parallel state evolution that later converges.
++1412 [p] Checkpoints (schemas/smart-asset.checkpoint.schema.json) commit to asset state roots. Each contains asset_id, state_root_sha256 (current state digest), parents, timestamp, and proof. Multiple parents support DAG-structured state that evolves in parallel and later converges.
+ 1413 [h3] 14.2.4 Smart Asset Attestations
+@@ -1416,8 +1416,8 @@
+ 1415 [h3] 14.3 Receipt Chains for Smart Assets
+-1416 [p] Smart Assets support their own receipt chains, independent of corridor receipts. This enables asset-local state progression with offline-first semantics.
++1416 [p] Smart Assets support receipt chains independent of corridor receipts, allowing asset state to progress locally with offline-first semantics.
+ 1417 [h3] 14.3.1 Asset Receipt Structure
+ 1418 [p] Smart Asset receipts (schemas/smart-asset.receipt.schema.json) follow the same model as corridor receipts: sequence, prev_root, next_root, transition, and proof. The next_root computation is identical: SHA256(JCS(receipt_without_proof)).
+-1419 [p] Version 0.4.36 extends receipts with multi-jurisdiction scope hints: jurisdiction_scope (all_active, subset, or quorum), harbor_ids (relevant jurisdictions), and harbor_quorum (threshold when using quorum scope). These hints inform compliance evaluation semantics.
++1419 [p] Version 0.4.36 adds receipt hints for multi-jurisdiction compliance evaluation: jurisdiction_scope (all_active, subset, or quorum), harbor_ids (relevant jurisdictions), and harbor_quorum (threshold for quorum scope).
+ 1420 [h3] 14.3.2 Asset Receipt Chain Checkpoints
+-1421 [p] Smart Asset receipt chains can be checkpointed using MMR accumulators, exactly as corridor state channels. Asset checkpoints commit to the full receipt history, enabling O(log n) inclusion proofs for any individual receipt.
++1421 [p] Smart Asset receipt chains can use MMR checkpoints in the same way as corridor state channels. Each checkpoint commits to the full receipt history and supports O(log n) inclusion proofs for individual receipts.
+ 1422 [h3] Reference CLI workflow:
+@@ -1430,3 +1430,3 @@
+ 1429 [p] When redundant writers produce conflicting receipts at the same (sequence, prev_root), Smart Asset receipt chains fork. Version 0.4.33 introduces Smart Asset fork resolution credentials (schemas/vc.smart-asset-fork-resolution.schema.json) that select the canonical next_root for a forked position.
+-1430 [p] Fork resolutions are stored in the asset module directory under state/fork-resolutions/. Verification, checkpointing, and inclusion proofs all respect fork resolutions, pruning non-canonical branches.
++1430 [p] Fork resolutions reside in the asset module's state/fork-resolutions/ directory. Verification, checkpointing, and inclusion proofs apply them to prune non-canonical branches.
+ 1431 [h2] 14.4 Multi-Jurisdiction Compliance
+@@ -1434,3 +1434,3 @@
+ 1433 [h3] 14.4.1 Compliance Evaluation
+-1434 [p] The compliance evaluator (msez asset compliance-eval) processes a transition envelope against the asset registry VC and returns a compliance verdict. The evaluator: identifies active jurisdiction bindings, evaluates transition rules per binding, applies quorum policy if specified, and aggregates evidence into a portable report.
++1434 [p] The compliance evaluator (msez asset compliance-eval) checks a transition envelope against the asset registry VC and returns a verdict. It identifies active jurisdiction bindings, evaluates each binding's transition rules, applies any specified quorum policy, and aggregates evidence into a portable report.
+ 1435 [p] By default, compliance-eval considers only active bindings (not suspended or archived harbors). When a quorum policy is present, the evaluator requires sufficient passing bindings to meet the threshold.
+@@ -1442,3 +1442,3 @@
+ 1441 [h3] 14.5.1 Checkpoint Attachment
+-1442 [p] Smart Asset checkpoints can be attached to corridor receipts as typed attachments (artifact_type: smart-asset-checkpoint or smart-asset-receipt-checkpoint). The corridor receipt commits to the checkpoint payload digest, creating a hash-level binding between asset state and corridor state.
++1442 [p] Smart Asset checkpoints can attach to corridor receipts with artifact_type: smart-asset-checkpoint or smart-asset-receipt-checkpoint. The receipt commits to the checkpoint payload digest, binding asset state to corridor state through hashes.
+ 1443 [h3] Reference CLI:
+@@ -1448,3 +1448,3 @@
+ 1447 [p] msez asset anchor-verify --asset-checkpoint <checkpoint.json> --corridor-receipt <receipt.json> --corridor-inclusion-proof <proof.json> --corridor-checkpoint <corridor-ck.json>
+-1448 [p] This verification confirms: the asset checkpoint digest appears as a typed attachment on the corridor receipt, the corridor receipt is included in the corridor checkpoint (via MMR proof), and signature validity on all components.
++1448 [p] Verification checks the asset checkpoint digest in the receipt's typed attachments, the receipt's inclusion in the corridor checkpoint through an MMR proof, and all component signatures.
+ 1449 [h2] 14.6 Module Directory Structure
+@@ -1459,3 +1459,3 @@
+ 1458 [p] Reference CLI: msez asset module init <asset_id>
+-1459 [p] All state subcommands accept either an asset module directory or explicit --asset-id / --receipts flags, enabling ergonomic operation while preserving flexibility.
++1459 [p] All state subcommands accept either an asset module directory or explicit --asset-id / --receipts flags.
+ 1460 [p] 
+@@ -1463,3 +1463,3 @@
+ 1462 [p] 
+-1463 [p] The Artifact System provides content-addressed storage conventions that make every digest commitment obviously resolvable. This infrastructure enables portable verification, offline audits, and tamper-evident closure validation.
++1463 [p] The Artifact System makes every digest commitment resolvable through content-addressed storage. This supports portable verification, offline audits, and tamper-evident closure validation.
+ 1464 [h2] 15.1 ArtifactRef Schema
+@@ -1487,3 +1487,3 @@
+ 1486 [h3] 15.3 Resolver Semantics
+-1487 [p] Given (type, digest), the resolver: searches each configured store root for dist/artifacts/<type>/<digest>.*, returns the file if exactly one match exists, fails as ambiguous if multiple matches exist, and may apply type-specific legacy fallbacks if no match exists.
++1487 [p] Given (type, digest), the resolver searches each configured store root for dist/artifacts/<type>/<digest>.*. It returns the file when exactly one match exists and fails as ambiguous when multiple matches exist. With no match, it may apply type-specific legacy fallbacks.
+ 1488 [p] Reference implementation: tools/artifacts.py
+@@ -1493,3 +1493,3 @@
+ 1492 [h3] 15.4.1 Closure Computation
+-1493 [p] Starting from a root (either a CAS artifact or a local JSON/YAML file), the verifier recursively discovers all embedded ArtifactRefs and verifies each is resolvable. The closure report (schemas/artifact.graph-verify-report.schema.json) includes: root specification, node count and depth statistics, list of resolved nodes, list of missing nodes, and optional edge list for graph analysis.
++1493 [p] The verifier starts from a CAS artifact or local JSON/YAML file, recursively discovers embedded ArtifactRefs, and checks that each resolves. Its closure report (schemas/artifact.graph-verify-report.schema.json) includes the root specification, node count and depth statistics, resolved nodes, missing nodes, and optional edges for graph analysis.
+ 1494 [h3] 15.4.2 Strict Mode
+@@ -1517,3 +1517,3 @@
+ 1516 [h3] 15.5.3 Bundle Attestation
+-1517 [p] Version 0.4.28 introduces optional witness bundle attestation VCs (schemas/vc.artifact-witness-bundle.schema.json) that sign the bundle manifest digest. This provides chain-of-custody for closures shared between organizations.
++1517 [p] Version 0.4.28 adds optional witness bundle attestation VCs (schemas/vc.artifact-witness-bundle.schema.json). Signing the bundle manifest digest provides chain-of-custody for closures shared between organizations.
+ 1518 [h3] Reference CLI:
+@@ -1523,3 +1523,3 @@
+ 1522 [p] Verifiers MAY enforce commitment completeness: every digest commitment in receipts, VCs, and checkpoints must be resolvable via CAS.
+-1523 [p] The --require-artifacts flag on corridor state verify checks that all committed digests are resolvable. The --transitive-require-artifacts flag extends this to follow nested ArtifactRefs inside resolved artifacts, ensuring complete closure availability.
++1523 [p] On corridor state verify, --require-artifacts checks that every committed digest resolves. The --transitive-require-artifacts flag also follows nested ArtifactRefs inside resolved artifacts to check availability of the complete closure.
+ 1524 [p] 
+@@ -1527,5 +1527,5 @@
+ 1526 [p] 
+-1527 [p] Lawpacks are content-addressed, reproducible artifacts representing a jurisdiction legal corpus snapshot. They bridge human law (statutes, regulations, gazettes) to cryptographic commitments pinned by zones and referenced by corridors.
++1527 [p] Lawpacks are reproducible, content-addressed snapshots of a jurisdiction's legal corpus: statutes, regulations, and gazettes. Zones pin these snapshots, and corridors reference their cryptographic commitments.
+ 1528 [h2] 16.1 Goals
+-1529 [p] The lawpack system achieves three objectives: deterministic legal corpus artifacts that can be pinned by zones and referenced by corridors, explicit provenance (sources and normalization recipe), and avoidance of floating law by requiring corridors to bind to specific corpus snapshots.
++1529 [p] The lawpack system makes legal corpus artifacts deterministic, records their provenance through sources and normalization recipes, and requires corridors to bind to specific snapshots. This prevents a corridor's referenced law from changing without an explicit change of commitment.
+ 1530 [h2] 16.2 Lawpack Artifact Format
+@@ -1538,3 +1538,3 @@
+ 1537 [h3] 16.2.3 Fragment Index
+-1538 [p] index.json provides deterministic mapping from Akoma Ntoso element IDs (eId) to: canonical fragment digest, stable XPath selector, and optional byte offsets. This enables compile from law fragments workflows and stable anchoring of machine rules to specific legal text.
++1538 [p] index.json deterministically maps Akoma Ntoso element IDs (eId) to canonical fragment digests, stable XPath selectors, and optional byte offsets. This supports compilation from legal fragments and stable references from machine rules to specific legal text.
+ 1539 [h3] 16.2.4 Digest Computation
+@@ -1543,3 +1543,3 @@
+ 1542 [h2] 16.3 Legal Validity Attestations
+-1543 [p] A lawpack digest binds operations to an immutable text snapshot but does not prove the text had legal force. Version 0.4.14 introduces Lawpack Attestation VCs (schemas/vc.lawpack-attestation.schema.json) to bridge the legal-cryptographic gap.
++1543 [p] A lawpack digest binds operations to an immutable text snapshot but does not prove the text had legal force. Version 0.4.14 introduces Lawpack Attestation VCs (schemas/vc.lawpack-attestation.schema.json) to record that legal status.
+ 1544 [p] An attestation SHOULD identify: jurisdiction_id, domain, as_of_date, reference to the lawpack digest (preferably as ArtifactRef), legal status (enacted, consolidated, partial, superseded), and evidence references.
+@@ -1547,4 +1547,4 @@
+ 1546 [h2] 16.4 Availability Attestations
+-1547 [p] Version 0.4.15 introduces Artifact Availability VCs (schemas/vc.artifact-availability.schema.json) for operational resilience. Corridor participants and infrastructure providers attest they can reliably serve specific artifacts.
+-1548 [p] Typical uses: each corridor participant periodically attests availability of pinned lawpacks, independent providers attest for redundancy, watchers require k-of-n availability coverage before declaring corridors healthy.
++1547 [p] Version 0.4.15 introduces Artifact Availability VCs (schemas/vc.artifact-availability.schema.json). Corridor participants and infrastructure providers use them to attest that they can reliably serve specific artifacts.
++1548 [p] Corridor participants can periodically attest to pinned lawpacks' availability, and independent providers can supply redundant attestations. Watchers can require k-of-n availability coverage before declaring corridors healthy.
+ 1549 [h3] Reference CLI:
+@@ -1557,3 +1557,3 @@
+ 1556 [h2] 16.6 Corridor Binding
+-1557 [p] Corridors become cryptographically meaningful when they bind to lawpack digests.
++1557 [p] Binding corridors to lawpack digests makes their legal corpus commitments verifiable.
+ 1558 [h3] 16.6.1 Definition VC Binding
+@@ -1575,3 +1575,3 @@
+ 1574 [p] The Stack supports hierarchical authority delegation through Authority Registry VCs (schemas/vc.authority-registry.schema.json). The delegation chain represents: treaty body (international standards), national authority (sovereign government), zone authority (SEZ administrator), and operator (corridor participant).
+-1575 [p] Corridor manifests may reference an authority registry VC path (single file or ordered chain). When a chain is provided, the verifier ensures: each child registry issuer is authorized by the parent registry, the last registry in the chain is the effective allowlist for corridor attestations.
++1575 [p] Corridor manifests may reference an authority registry VC path, either a single file or an ordered chain. For a chain, the verifier checks each child registry issuer's authorization by its parent. The last registry supplies the effective allowlist for corridor attestations.
+ 1576 [p] This supports hierarchical delegation while keeping corridor packages self-contained.
+@@ -1584,4 +1584,4 @@
+ 1583 [h2] 17.5 Optional L1 Anchoring
+-1584 [p] If/when an L1 is introduced, the Stack only needs to add: an anchor target (chain, contract, method), and a rule that periodically anchors corridor state roots, transparency log roots, and optionally lawpack digest snapshots.
+-1585 [p] No change is required to the identity or digest model because everything is already content-addressed. This L1-optional design ensures the Stack provides value immediately while preserving upgrade paths to blockchain anchoring.
++1584 [p] If an L1 is introduced, the Stack only needs to add an anchor target (chain, contract, method) and a periodic anchoring rule. That rule covers corridor state roots, transparency log roots, and optional lawpack digest snapshots.
++1585 [p] Because commitments are already content-addressed, the identity and digest models remain unchanged. The design provides immediate value while preserving the option to add blockchain anchoring later.
+ 1586 [p] 
+@@ -1589,3 +1589,3 @@
+ 1588 [p] 
+-1589 [p] Watchers are not just observers; they are accountable economic actors whose attestations carry weight in determining corridor health and finality.
++1589 [p] Watchers are accountable economic actors whose attestations help determine corridor health and finality.
+ 1590 [h2] 18.1 Watcher Bond VCs
+@@ -1608,3 +1608,3 @@
+ 1607 [p] 
+-1608 [p] The reference CLI (msez) provides comprehensive tooling for zone deployment, corridor formation, smart asset lifecycle, and artifact management.
++1608 [p] The reference CLI (msez) supports zone deployment, corridor formation, Smart Asset lifecycle operations, and artifact management.
+ 1609 [h2] 19.1 CLI Structure
+@@ -1648,3 +1648,3 @@
+ 1647 [h1] PART XII: DEPLOYMENT PROFILES
+-1648 [p] Profiles are opinionated selections of modules, variants, and parameters that represent deployable configurations.
++1648 [p] Profiles select modules, variants, and parameters for specific deployment configurations.
+ 1649 [h2] 12.1 Minimal MVP Profile

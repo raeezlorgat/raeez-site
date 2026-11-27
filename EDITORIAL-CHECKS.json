@@ -1,0 +1,57 @@
+{
+  "baseline": "0c6e455ae59e8fd1c63be309cd073696babe18a9",
+  "source_sha256": "552202f7b32a4493c35453d67c9bfa0ed49f8b5605ad0643554443f10b3e95bc",
+  "final_sha256": "0239c03a1a975d14fe8a8ae29f4744e0a7cf57ac00ea1340352522dec7ef5721",
+  "blocks": 1728,
+  "prose_blocks_changed": 166,
+  "document_labels_changed": [
+    2,
+    259,
+    266
+  ],
+  "word_count_before": 18140,
+  "word_count_after": 17073,
+  "number_differences_only_authorized_labels": [
+    2,
+    259,
+    266
+  ],
+  "normative_keywords": "unchanged per block",
+  "quoted_text": "unchanged per block",
+  "backtick_text": "unchanged per block",
+  "head_metadata": "byte-identical",
+  "script": {
+    "count": 3,
+    "byte_identical": true
+  },
+  "style": {
+    "count": 1,
+    "byte_identical": true
+  },
+  "svg": {
+    "count": 3,
+    "byte_identical": true
+  },
+  "table": {
+    "count": 7,
+    "byte_identical": true
+  },
+  "html_structure": "unchanged tags/attributes except authorized heading IDs and internal hrefs",
+  "internal_navigation": {
+    "unique_ids": 257,
+    "links": 257,
+    "missing": 0,
+    "duplicate_ids": 0
+  },
+  "external_and_local_paths": "unchanged",
+  "local_links_checked": [
+    "writing.html",
+    "writing.html"
+  ],
+  "toc_links_match_heading_text": 255,
+  "public_source_scan": "zero hits",
+  "software_release_history": "unchanged",
+  "formula_and_command_blocks": "unchanged",
+  "rendered_check": "parent-owned; not performed in this lane",
+  "factual_refresh": "out of scope; historical claims and dates retained"
+}

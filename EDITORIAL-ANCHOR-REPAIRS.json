@@ -1,0 +1,1086 @@
+[
+  {
+    "id": "h.jbgjztqxh6mx",
+    "heading": "ABSTRACT"
+  },
+  {
+    "id": "h.ewmvr6w98jn",
+    "heading": "TABLE OF CONTENTS"
+  },
+  {
+    "id": "h.gn4fscyq0vtu",
+    "heading": "PART I: THEORETICAL FOUNDATIONS"
+  },
+  {
+    "id": "h.comm31f7pupa",
+    "heading": "1.1 The Programmable Institution Thesis"
+  },
+  {
+    "id": "h.ljbttzit1nsv",
+    "heading": "1.1.1 Rules as Executable Code"
+  },
+  {
+    "id": "h.3gxzhnmcwgna",
+    "heading": "1.1.2 Network Membership Over Geography"
+  },
+  {
+    "id": "h.t0iz3x2stmq9",
+    "heading": "1.1.3 Immutable State Records"
+  },
+  {
+    "id": "h.kiocau8kwcj3",
+    "heading": "1.2 The Infrastructure Gap"
+  },
+  {
+    "id": "h.py8qku8q07a6",
+    "heading": "1.2.1 The State of SEZ Legal Infrastructure"
+  },
+  {
+    "id": "h.2a4hnk2cz17c",
+    "heading": "1.2.2 The Strategic Gap"
+  },
+  {
+    "id": "h.h59wizfcbss0",
+    "heading": "1.3 Asset Decentralization vs. Ledger Decentralization"
+  },
+  {
+    "id": "h.3f53vanwnpzx",
+    "heading": "1.3.1 The Limits of Ledger Decentralization"
+  },
+  {
+    "id": "h.tgxbej63pwy7",
+    "heading": "1.3.2 True Asset Decentralization"
+  },
+  {
+    "id": "h.5lvpk3yd6v06",
+    "heading": "1.4 Core Design Principles"
+  },
+  {
+    "id": "h.km7efk47zsa5",
+    "heading": "1.4.1 Principle 1: Semantic Versioning for Legal Code"
+  },
+  {
+    "id": "h.pewm7sqq71a0",
+    "heading": "1.4.2 Principle 2: Modular Independence"
+  },
+  {
+    "id": "h.as9qtyye21z1",
+    "heading": "1.4.3 Principle 3: Jurisdiction-Specific Overrides"
+  },
+  {
+    "id": "h.ij8s0yl8proq",
+    "heading": "1.4.4 Principle 4: Dual-Format Accessibility"
+  },
+  {
+    "id": "h.b5tdcnpimwbu",
+    "heading": "1.4.5 Principle 5: Protocol Integration Hooks"
+  },
+  {
+    "id": "h.ig251cntefrh",
+    "heading": "1.5 Competitive Topologies and Democratic Innovation"
+  },
+  {
+    "id": "h.fvin2gpi13ni",
+    "heading": "1.5.1 The Monopoly Problem"
+  },
+  {
+    "id": "h.ld26ws9k2el1",
+    "heading": "1.5.2 Competition as Accountability Mechanism"
+  },
+  {
+    "id": "h.wi9riq5luh4g",
+    "heading": "1.5.3 Network Topology and Governance Design Space"
+  },
+  {
+    "id": "h.ew2gbv5l4ypn",
+    "heading": "PART II: GLOBAL DIGITAL FREE ZONE LANDSCAPE"
+  },
+  {
+    "id": "h.7j08h9thuxpt",
+    "heading": "2.1 Comprehensive Charter City Models"
+  },
+  {
+    "id": "h.w635pasfyinm",
+    "heading": "2.1.1 Próspera ZEDE (Honduras)"
+  },
+  {
+    "id": "h.ev97bns7fugq",
+    "heading": "2.1.2 Gelephu Mindfulness City (Bhutan)"
+  },
+  {
+    "id": "h.9sbxjv2gqe48",
+    "heading": "2.2 Digital-Native Free Zones"
+  },
+  {
+    "id": "h.bm4ptp30xtgq",
+    "heading": "2.2.1 RAK Digital Assets Oasis (UAE)"
+  },
+  {
+    "id": "h.9t5vob1tkzwt",
+    "heading": "2.2.2 Catawba Digital Economic Zone (United States)"
+  },
+  {
+    "id": "h.r7xpsdmhelxx",
+    "heading": "2.2.3 Zanzibar Digital Free Zone (Tanzania)"
+  },
+  {
+    "id": "h.sn5lk01akvx6",
+    "heading": "2.3 Financial Center Adaptations"
+  },
+  {
+    "id": "h.qk81czoegb0g",
+    "heading": "2.3.1 Abu Dhabi Global Market (ADGM)"
+  },
+  {
+    "id": "h.pu8m7ac617bq",
+    "heading": "2.3.2 Dubai International Financial Centre (DIFC)"
+  },
+  {
+    "id": "h.d0sr6p2rzg97",
+    "heading": "2.3.3 DMCC Crypto Centre (Dubai)"
+  },
+  {
+    "id": "h.1v8hgnd8kexa",
+    "heading": "2.4 United States Jurisdictional Landscape"
+  },
+  {
+    "id": "h.3a93bo8ju1mc",
+    "heading": "2.4.1 Federal Regulatory Overlay"
+  },
+  {
+    "id": "h.jd0j0ar6bni3",
+    "heading": "2.4.2 State-Level Approaches"
+  },
+  {
+    "id": "h.46iyghgia7y2",
+    "heading": "2.4.3 Tribal Sovereignty Opportunities"
+  },
+  {
+    "id": "h.hnzh5bxzuxlm",
+    "heading": "2.4.4 United States Jurisdiction Matrix"
+  },
+  {
+    "id": "h.c0yg13nh0ert",
+    "heading": "2.5 UAE Free Zone Architecture"
+  },
+  {
+    "id": "h.lk3xtrones75",
+    "heading": "2.5.1 Dubai Free Zone Ecosystem"
+  },
+  {
+    "id": "h.m31nl910c4q8",
+    "heading": "2.5.2 Abu Dhabi Economic Zone Ecosystem"
+  },
+  {
+    "id": "h.ny6mkehdpdk3",
+    "heading": "2.6 Comparative Analysis and Module Source Mapping"
+  },
+  {
+    "id": "h.sl43p0pkt8iv",
+    "heading": "PART III: THE SEZ STACK ARCHITECTURE"
+  },
+  {
+    "id": "h.tb5qmhteeldq",
+    "heading": "3.1 Architectural Overview"
+  },
+  {
+    "id": "h.3gw39e7b9gb9",
+    "heading": "3.1.1 Layer A: Enabling Authority (Public Law)"
+  },
+  {
+    "id": "h.3ro1p9nq9rkq",
+    "heading": "3.1.2 Layer B: Legal Operating System (Private Law)"
+  },
+  {
+    "id": "h.2bamhtxtlvla",
+    "heading": "3.1.3 Layer C: Regulatory Supervision"
+  },
+  {
+    "id": "h.kxy8xtgw95w7",
+    "heading": "3.1.4 Layer D: Financial Infrastructure"
+  },
+  {
+    "id": "h.10fvo3mm9ng7",
+    "heading": "3.1.5 Layer E: Corridors (Cross-Border)"
+  },
+  {
+    "id": "h.9rzh4p2dcrcf",
+    "heading": "3.1.6 Layer F: Observability and Control Plane"
+  },
+  {
+    "id": "h.rtorf9ouhb4w",
+    "heading": "3.2 Repository Structure"
+  },
+  {
+    "id": "h.yk4jv36a2re9",
+    "heading": "3.3 Non-Negotiable Invariants"
+  },
+  {
+    "id": "h.fn3y2nghr3ca",
+    "heading": "PART IV: MODULE SYSTEM SPECIFICATION"
+  },
+  {
+    "id": "h.8u2etbnh82z6",
+    "heading": "4.1 Module Identity and Versioning"
+  },
+  {
+    "id": "h.skmlzck2nuhy",
+    "heading": "4.2 Parameter System"
+  },
+  {
+    "id": "h.ly2ec44yp77o",
+    "heading": "4.3 Variant System"
+  },
+  {
+    "id": "h.acc1n1dl2nl6",
+    "heading": "4.4 Complete Module Taxonomy"
+  },
+  {
+    "id": "h.4nlj80t2nyxu",
+    "heading": "4.4.1 Legal Modules"
+  },
+  {
+    "id": "h.yrvn7iwkds2j",
+    "heading": "4.4.2 Regulatory Modules"
+  },
+  {
+    "id": "h.of9efuctyfel",
+    "heading": "4.4.3 Licensing Modules"
+  },
+  {
+    "id": "h.f90aosbbf8jr",
+    "heading": "4.4.4 Financial Infrastructure Modules"
+  },
+  {
+    "id": "h.1sftm394h9uv",
+    "heading": "4.4.5 Corridor Modules"
+  },
+  {
+    "id": "h.9mdsk2c47sgv",
+    "heading": "4.4.6 Operational Modules"
+  },
+  {
+    "id": "h.49ozng69aif5",
+    "heading": "4.4.7 Governance Modules"
+  },
+  {
+    "id": "h.edqvhq9n7mx0",
+    "heading": "4.5 Templating and Overlays"
+  },
+  {
+    "id": "h.1botqjzie9mn",
+    "heading": "4.5.1 Parameter Context"
+  },
+  {
+    "id": "h.4k1l6dfmpr9n",
+    "heading": "4.5.2 Overlay Application Order"
+  },
+  {
+    "id": "h.y42p1agjgl5w",
+    "heading": "4.5.3 Lockfile Semantics"
+  },
+  {
+    "id": "h.jvxuuy47kfn2",
+    "heading": "PART V: CORRIDOR SYSTEMS AND CRYPTOGRAPHIC BINDING"
+  },
+  {
+    "id": "h.wm5vxdoaumvy",
+    "heading": "5.1 Corridor Architecture"
+  },
+  {
+    "id": "h.lf6groddb4bc",
+    "heading": "5.2 Corridor Definition Verifiable Credentials"
+  },
+  {
+    "id": "h.ujpcxpt0wlv0",
+    "heading": "5.2.1 Required Structure"
+  },
+  {
+    "id": "h.h9s4o9faaedo",
+    "heading": "5.2.2 Hash Computation"
+  },
+  {
+    "id": "h.mfexpkei3ugw",
+    "heading": "5.3 Corridor Agreement Verifiable Credentials"
+  },
+  {
+    "id": "h.phhxp2wcat3e",
+    "heading": "5.3.1 Required Structure"
+  },
+  {
+    "id": "h.9nqa8gwtb1r0",
+    "heading": "5.3.2 Participant-Specific Agreement VCs"
+  },
+  {
+    "id": "h.k1k666lvw7jo",
+    "heading": "5.3.3 Status Lock"
+  },
+  {
+    "id": "h.kqqepv3eze7b",
+    "heading": "5.4 Commitment-Aware Activation Semantics"
+  },
+  {
+    "id": "h.1dsjj566fmbt",
+    "heading": "5.4.1 Commitment Verbs"
+  },
+  {
+    "id": "h.dk3a4jai9b5s",
+    "heading": "5.4.2 Accept Commitments Configuration"
+  },
+  {
+    "id": "h.f29klikjydnc",
+    "heading": "5.4.3 Threshold Evaluation"
+  },
+  {
+    "id": "h.qlt248vw6z46",
+    "heading": "5.4.4 Activation Blockers"
+  },
+  {
+    "id": "h.ok9g74b68ttf",
+    "heading": "5.5 Trust Anchors and Key Rotation"
+  },
+  {
+    "id": "h.5tc341qfjb2y",
+    "heading": "5.6 Verification Rulesets"
+  },
+  {
+    "id": "h.lppvv4erfnjm",
+    "heading": "5.6.1 Reference CLI"
+  },
+  {
+    "id": "h.xvu7hd5jg01b",
+    "heading": "5.7.2 Transition Envelopes"
+  },
+  {
+    "id": "h.htitd42zlif6",
+    "heading": "5.8.1 MMR Properties"
+  },
+  {
+    "id": "h.8pafta32qnyq",
+    "heading": "5.8.2 Checkpoint Structure"
+  },
+  {
+    "id": "h.1gg7zaxt025k",
+    "heading": "5.8.3 Inclusion Proofs"
+  },
+  {
+    "id": "h.824t26x0mnrm",
+    "heading": "5.10 Watcher Attestations"
+  },
+  {
+    "id": "h.kva1mqgoghf",
+    "heading": "5.10.1 Watcher Attestation Structure"
+  },
+  {
+    "id": "h.d7mvnpmby87t",
+    "heading": "5.12 Cross-Corridor Settlement Anchoring"
+  },
+  {
+    "id": "h.hltelr8khsot",
+    "heading": "PART VI: JURISDICTION MODULES"
+  },
+  {
+    "id": "h.v85iyhycrj5q",
+    "heading": "6.1 United States Jurisdiction Modules"
+  },
+  {
+    "id": "h.y8in9cgnap7n",
+    "heading": "6.1.1 Wyoming Module"
+  },
+  {
+    "id": "h.7t60bmt1f63i",
+    "heading": "6.1.2 Delaware Module"
+  },
+  {
+    "id": "h.mlgsb3pm80s3",
+    "heading": "6.1.3 Puerto Rico Module"
+  },
+  {
+    "id": "h.ru6hsibfh69m",
+    "heading": "6.1.4 Catawba DEZ Module"
+  },
+  {
+    "id": "h.w8rl7cajncnt",
+    "heading": "6.2 UAE Free Zone Modules"
+  },
+  {
+    "id": "h.l26his5b28s9",
+    "heading": "6.2.1 ADGM Module"
+  },
+  {
+    "id": "h.ephkmrr4oyl5",
+    "heading": "6.2.2 DIFC Module"
+  },
+  {
+    "id": "h.nks60o4yeqa",
+    "heading": "6.2.3 RAK DAO Module"
+  },
+  {
+    "id": "h.f1h9pluqrefg",
+    "heading": "6.3 Offshore Financial Center Modules"
+  },
+  {
+    "id": "h.oollmxkohpz8",
+    "heading": "6.3.1 Cayman Islands Module"
+  },
+  {
+    "id": "h.68l2p9r6y4ur",
+    "heading": "6.3.2 British Virgin Islands Module"
+  },
+  {
+    "id": "h.89uo8r45eqvy",
+    "heading": "6.4 Charter City Modules"
+  },
+  {
+    "id": "h.fu05anwwz1es",
+    "heading": "6.4.1 Próspera ZEDE Module"
+  },
+  {
+    "id": "h.grk2nz7yhuiw",
+    "heading": "6.4.2 Gelephu Mindfulness City Module"
+  },
+  {
+    "id": "h.sh18b3wnf25d",
+    "heading": "PART VII: CIVIC GOVERNANCE INFRASTRUCTURE"
+  },
+  {
+    "id": "h.elwfsbwwjavz",
+    "heading": "7.1 Democratic Accountability Through Competition"
+  },
+  {
+    "id": "h.mmf4qkq4zeae",
+    "heading": "7.2 Voting Mechanisms"
+  },
+  {
+    "id": "h.emiqui1yk2bz",
+    "heading": "7.2.1 Binary Voting Module"
+  },
+  {
+    "id": "h.r7dawz8ew9lc",
+    "heading": "7.2.2 Ranked Choice Module"
+  },
+  {
+    "id": "h.8nlpswpxkh33",
+    "heading": "7.2.3 Approval Voting Module"
+  },
+  {
+    "id": "h.e3p4e2nkcpll",
+    "heading": "7.2.4 Score Voting Module"
+  },
+  {
+    "id": "h.i5rugza5cphz",
+    "heading": "7.3 Quadratic Governance Systems"
+  },
+  {
+    "id": "h.hcggdko4kdog",
+    "heading": "7.3.1 Quadratic Voting Module"
+  },
+  {
+    "id": "h.mpvjggfb3do0",
+    "heading": "7.3.2 Quadratic Funding Module"
+  },
+  {
+    "id": "h.fe5r94ud9f54",
+    "heading": "7.4 Liquid Democracy Implementation"
+  },
+  {
+    "id": "h.omqth572u7r8",
+    "heading": "7.4.1 Core Mechanics"
+  },
+  {
+    "id": "h.79sgohdz8t2x",
+    "heading": "7.4.2 Delegation Registry"
+  },
+  {
+    "id": "h.bcmwt6c9mvs1",
+    "heading": "7.4.3 Vote Resolution"
+  },
+  {
+    "id": "h.m7ifxsj52f72",
+    "heading": "7.5 Zero-Knowledge Democratic Participation"
+  },
+  {
+    "id": "h.xeck6u67d5az",
+    "heading": "7.5.1 Eligibility Proofs"
+  },
+  {
+    "id": "h.warq049bgrbx",
+    "heading": "7.5.2 Anonymous Voting"
+  },
+  {
+    "id": "h.6cbtc816laki",
+    "heading": "7.5.3 Verifiable Tallying"
+  },
+  {
+    "id": "h.68hkuekj8155",
+    "heading": "PART VIII: NETWORK DIFFUSION AND EXPERIMENTAL PROPAGATION"
+  },
+  {
+    "id": "h.bkduuoqjjy8t",
+    "heading": "8.1 Parallel Experimentation Architecture"
+  },
+  {
+    "id": "h.5sjjkbbr3y8o",
+    "heading": "8.1.1 Experimental Isolation"
+  },
+  {
+    "id": "h.11rxkj4xjzm0",
+    "heading": "8.1.2 Comparative Observability"
+  },
+  {
+    "id": "h.l29rtiu65x",
+    "heading": "8.2 Module Update Propagation"
+  },
+  {
+    "id": "h.ch83ayjdikt3",
+    "heading": "8.2.1 Proposal Submission"
+  },
+  {
+    "id": "h.enbocqcuwvke",
+    "heading": "8.2.2 Review Process"
+  },
+  {
+    "id": "h.ttr9j35do9md",
+    "heading": "8.2.3 Adoption Decision"
+  },
+  {
+    "id": "h.gawuu6onh9ye",
+    "heading": "8.3 Validation at Scale"
+  },
+  {
+    "id": "h.ygmjlzv1ae5g",
+    "heading": "8.3.1 Deployment Telemetry"
+  },
+  {
+    "id": "h.bftxpgnaawnf",
+    "heading": "8.3.2 Success Metric Registry"
+  },
+  {
+    "id": "h.anyv4ymw9xz9",
+    "heading": "8.3.3 A/B Testing Framework"
+  },
+  {
+    "id": "h.x4w2yrkikri6",
+    "heading": "8.4 Success Metric Instrumentation"
+  },
+  {
+    "id": "h.o69havvdn0n7",
+    "heading": "PART IX: ARTIFACT FORMATS AND SCHEMAS"
+  },
+  {
+    "id": "h.60s41cvut5f0",
+    "heading": "9.1 Legal Text Format: Akoma Ntoso"
+  },
+  {
+    "id": "h.uhcq9hlvd1mv",
+    "heading": "9.2 Policy-as-Code Format: Open Policy Agent"
+  },
+  {
+    "id": "h.o9wjf6yj1sjs",
+    "heading": "9.3 Attestation Format: W3C Verifiable Credentials"
+  },
+  {
+    "id": "h.rud6x5bylxux",
+    "heading": "9.4 Schema Inventory"
+  },
+  {
+    "id": "h.max5nlup8kyg",
+    "heading": "PART X: MASS PROTOCOL INTEGRATION"
+  },
+  {
+    "id": "h.5xxzdu7wph7b",
+    "heading": "10.1 The Five Primitives"
+  },
+  {
+    "id": "h.m4uosf8k62wr",
+    "heading": "10.1.1 Entities"
+  },
+  {
+    "id": "h.5k6041inbm6e",
+    "heading": "10.1.2 Ownership"
+  },
+  {
+    "id": "h.3616kq58iyu1",
+    "heading": "10.1.3 Financial Instruments"
+  },
+  {
+    "id": "h.fgf007n6u2pm",
+    "heading": "10.1.4 Identity"
+  },
+  {
+    "id": "h.wfbql1dlwpju",
+    "heading": "10.1.5 Consent"
+  },
+  {
+    "id": "h.n55ak63rtvot",
+    "heading": "10.2 Smart Assets and Legal Modules"
+  },
+  {
+    "id": "h.h9rlzyhrhdzl",
+    "heading": "10.3 Regulator Console Specification"
+  },
+  {
+    "id": "h.fgndii817fsa",
+    "heading": "PART XIV: SMART ASSET OPERATING SYSTEM"
+  },
+  {
+    "id": "h.m6mw21dpgbb1",
+    "heading": "14.3 Receipt Chains for Smart Assets"
+  },
+  {
+    "id": "h.kq117wc79qy5",
+    "heading": "Reference CLI workflow:"
+  },
+  {
+    "id": "h.i6baqvjxq06t",
+    "heading": "Reference CLI:"
+  },
+  {
+    "id": "h.wb0cekrlwhgu",
+    "heading": "14.6 Module Directory Structure"
+  },
+  {
+    "id": "h.e1jgl26ouer8",
+    "heading": "15.2 Content-Addressed Storage Convention"
+  },
+  {
+    "id": "h.rmx808zb71y3",
+    "heading": "15.3 Resolver Semantics"
+  },
+  {
+    "id": "h.gas1k2dsxasi",
+    "heading": "Reference CLI:"
+  },
+  {
+    "id": "h.8m4phs8j9cb4",
+    "heading": "Reference CLI:"
+  },
+  {
+    "id": "h.kyfdh3hqiann",
+    "heading": "Reference CLI:"
+  },
+  {
+    "id": "h.hgc2867m7j9b",
+    "heading": "PART XVII: NODE ARCHITECTURE AND TRUST INFRASTRUCTURE"
+  },
+  {
+    "id": "h.r5fd83e63xnb",
+    "heading": "17.1 Node Identity"
+  },
+  {
+    "id": "h.qhmox0613zml",
+    "heading": "17.2 Node Descriptor"
+  },
+  {
+    "id": "h.7o6s4dcepzfg",
+    "heading": "17.3 Authority Registry Chaining"
+  },
+  {
+    "id": "h.e03sfp6p4ms0",
+    "heading": "17.4 ZK-Ready Design Principles"
+  },
+  {
+    "id": "h.n4r291cq6mli",
+    "heading": "17.5 Optional L1 Anchoring"
+  },
+  {
+    "id": "h.2benykwwx3cf",
+    "heading": "PART XI: CONFORMANCE AND VALIDATION"
+  },
+  {
+    "id": "h.4j2wixgshhi9",
+    "heading": "11.1 Conformance Levels"
+  },
+  {
+    "id": "h.vr62nbo4gnp0",
+    "heading": "11.2 Test Suite Architecture"
+  },
+  {
+    "id": "h.ojz23ma7awim",
+    "heading": "PART XII: DEPLOYMENT PROFILES"
+  },
+  {
+    "id": "h.8bcy3auli13p",
+    "heading": "12.1 Minimal MVP Profile"
+  },
+  {
+    "id": "h.d14s2p63dy63",
+    "heading": "12.2 Digital-Native Free Zone Profile"
+  },
+  {
+    "id": "h.d0rgs0vsa9jn",
+    "heading": "12.3 Digital Financial Center Profile"
+  },
+  {
+    "id": "h.yz3zobsj0r0q",
+    "heading": "12.4 Charter City Profile"
+  },
+  {
+    "id": "h.h2harc1n7hms",
+    "heading": "PART XIII: IMPLEMENTATION ROADMAP"
+  },
+  {
+    "id": "h.8mfzdhgw8pwq",
+    "heading": "13.1 Phase 1: Foundation (Months 1-3)"
+  },
+  {
+    "id": "h.u70sy2kapkqw",
+    "heading": "13.2 Phase 2: Module Development (Months 4-8)"
+  },
+  {
+    "id": "h.mds1p0pla0fg",
+    "heading": "13.3 Phase 3: Jurisdiction Deployment (Months 9-12)"
+  },
+  {
+    "id": "h.twv758njpdit",
+    "heading": "13.4 Phase 4: Network Expansion (Months 13+)"
+  },
+  {
+    "id": "h.mymrd8dr0i9g",
+    "heading": "APPENDICES"
+  },
+  {
+    "id": "h.ca59txmhge4p",
+    "heading": "Appendix A: Source Reference Library"
+  },
+  {
+    "id": "h.h6xmm0wvx4wy",
+    "heading": "Próspera ZEDE Legal Code"
+  },
+  {
+    "id": "h.mgz539ohzdh0",
+    "heading": "UAE Financial Centers"
+  },
+  {
+    "id": "h.aeo0jlfobx3l",
+    "heading": "Open Standards"
+  },
+  {
+    "id": "h.k0eqj0vx5flw",
+    "heading": "Appendix B: Glossary"
+  },
+  {
+    "id": "h.pft8geszbb7u",
+    "heading": "Appendix C: Version History"
+  },
+  {
+    "id": "section-5-7",
+    "heading": "5.7 Receipt Chains and State Progression",
+    "previous_href": "#"
+  },
+  {
+    "id": "section-5-7-1",
+    "heading": "5.7.1 Receipt Structure",
+    "previous_href": "#"
+  },
+  {
+    "id": "section-5-7-3",
+    "heading": "5.7.3 Genesis Root Computation",
+    "previous_href": "#"
+  },
+  {
+    "id": "section-5-8",
+    "heading": "5.8 Merkle Mountain Range Accumulators",
+    "previous_href": "#"
+  },
+  {
+    "id": "section-5-9",
+    "heading": "5.9 Fork Detection and Resolution",
+    "previous_href": "#"
+  },
+  {
+    "id": "section-5-9-1",
+    "heading": "5.9.1 Fork Detection",
+    "previous_href": "#"
+  },
+  {
+    "id": "section-5-9-2",
+    "heading": "5.9.2 Fork Resolution",
+    "previous_href": "#"
+  },
+  {
+    "id": "section-5-9-3",
+    "heading": "5.9.3 Fork Forensics",
+    "previous_href": "#"
+  },
+  {
+    "id": "section-5-10-2",
+    "heading": "5.10.2 Watcher Comparison and Quorum",
+    "previous_href": "#"
+  },
+  {
+    "id": "section-5-11",
+    "heading": "5.11 Finality Ladder",
+    "previous_href": "#"
+  },
+  {
+    "id": "section-5-12-1",
+    "heading": "5.12.1 Settlement Anchor Structure",
+    "previous_href": "#"
+  },
+  {
+    "id": "section-5-12-2",
+    "heading": "5.12.2 Proof Bindings",
+    "previous_href": "#"
+  },
+  {
+    "id": "section-5-13",
+    "heading": "5.13 Lifecycle State Machines",
+    "previous_href": "#"
+  },
+  {
+    "id": "section-5-13-1",
+    "heading": "5.13.1 Lifecycle States",
+    "previous_href": "#"
+  },
+  {
+    "id": "section-5-13-2",
+    "heading": "5.13.2 Evidence-Gated Transitions",
+    "previous_href": "#"
+  },
+  {
+    "id": "section-14-1",
+    "heading": "14.1 Design Philosophy",
+    "previous_href": "#"
+  },
+  {
+    "id": "section-14-2",
+    "heading": "14.2 Canonical Documents",
+    "previous_href": "#"
+  },
+  {
+    "id": "section-14-2-1",
+    "heading": "14.2.1 Smart Asset Genesis",
+    "previous_href": "#"
+  },
+  {
+    "id": "section-14-2-2",
+    "heading": "14.2.2 Smart Asset Registry VC",
+    "previous_href": "#"
+  },
+  {
+    "id": "section-14-2-3",
+    "heading": "14.2.3 Smart Asset Checkpoints",
+    "previous_href": "#"
+  },
+  {
+    "id": "section-14-2-4",
+    "heading": "14.2.4 Smart Asset Attestations",
+    "previous_href": "#"
+  },
+  {
+    "id": "section-14-3-1",
+    "heading": "14.3.1 Asset Receipt Structure",
+    "previous_href": "#"
+  },
+  {
+    "id": "section-14-3-2",
+    "heading": "14.3.2 Asset Receipt Chain Checkpoints",
+    "previous_href": "#"
+  },
+  {
+    "id": "section-14-3-3",
+    "heading": "14.3.3 Fork Resolution for Assets",
+    "previous_href": "#"
+  },
+  {
+    "id": "section-14-4",
+    "heading": "14.4 Multi-Jurisdiction Compliance",
+    "previous_href": "#"
+  },
+  {
+    "id": "section-14-4-1",
+    "heading": "14.4.1 Compliance Evaluation",
+    "previous_href": "#"
+  },
+  {
+    "id": "section-14-4-2",
+    "heading": "14.4.2 Rule Evaluation Evidence",
+    "previous_href": "#"
+  },
+  {
+    "id": "section-14-5",
+    "heading": "14.5 Corridor Anchoring",
+    "previous_href": "#"
+  },
+  {
+    "id": "section-14-5-1",
+    "heading": "14.5.1 Checkpoint Attachment",
+    "previous_href": "#"
+  },
+  {
+    "id": "section-14-5-2",
+    "heading": "14.5.2 Anchor Verification",
+    "previous_href": "#"
+  },
+  {
+    "id": "part-xv",
+    "heading": "PART XV: ARTIFACT SYSTEM AND CONTENT-ADDRESSED STORAGE",
+    "previous_href": "#"
+  },
+  {
+    "id": "section-15-1",
+    "heading": "15.1 ArtifactRef Schema",
+    "previous_href": "#"
+  },
+  {
+    "id": "section-15-4",
+    "heading": "15.4 Artifact Graph Verification",
+    "previous_href": "#"
+  },
+  {
+    "id": "section-15-4-1",
+    "heading": "15.4.1 Closure Computation",
+    "previous_href": "#"
+  },
+  {
+    "id": "section-15-4-2",
+    "heading": "15.4.2 Strict Mode",
+    "previous_href": "#"
+  },
+  {
+    "id": "section-15-5",
+    "heading": "15.5 Witness Bundles",
+    "previous_href": "#"
+  },
+  {
+    "id": "section-15-5-1",
+    "heading": "15.5.1 Bundle Structure",
+    "previous_href": "#"
+  },
+  {
+    "id": "section-15-5-2",
+    "heading": "15.5.2 Bundle Verification",
+    "previous_href": "#"
+  },
+  {
+    "id": "section-15-5-3",
+    "heading": "15.5.3 Bundle Attestation",
+    "previous_href": "#"
+  },
+  {
+    "id": "section-15-6",
+    "heading": "15.6 Commitment Completeness",
+    "previous_href": "#"
+  },
+  {
+    "id": "part-xvi",
+    "heading": "PART XVI: LAWPACK SUPPLY CHAIN",
+    "previous_href": "#"
+  },
+  {
+    "id": "section-16-1",
+    "heading": "16.1 Goals",
+    "previous_href": "#"
+  },
+  {
+    "id": "section-16-2",
+    "heading": "16.2 Lawpack Artifact Format",
+    "previous_href": "#"
+  },
+  {
+    "id": "section-16-2-1",
+    "heading": "16.2.1 Lawpack Metadata",
+    "previous_href": "#"
+  },
+  {
+    "id": "section-16-2-2",
+    "heading": "16.2.2 Akoma Ntoso Content",
+    "previous_href": "#"
+  },
+  {
+    "id": "section-16-2-3",
+    "heading": "16.2.3 Fragment Index",
+    "previous_href": "#"
+  },
+  {
+    "id": "section-16-2-4",
+    "heading": "16.2.4 Digest Computation",
+    "previous_href": "#"
+  },
+  {
+    "id": "section-16-3",
+    "heading": "16.3 Legal Validity Attestations",
+    "previous_href": "#"
+  },
+  {
+    "id": "section-16-4",
+    "heading": "16.4 Availability Attestations",
+    "previous_href": "#"
+  },
+  {
+    "id": "section-16-5",
+    "heading": "16.5 Ingestion Pipeline",
+    "previous_href": "#"
+  },
+  {
+    "id": "section-16-6",
+    "heading": "16.6 Corridor Binding",
+    "previous_href": "#"
+  },
+  {
+    "id": "section-16-6-1",
+    "heading": "16.6.1 Definition VC Binding",
+    "previous_href": "#"
+  },
+  {
+    "id": "section-16-6-2",
+    "heading": "16.6.2 Agreement VC Binding",
+    "previous_href": "#"
+  },
+  {
+    "id": "part-xviii",
+    "heading": "PART XVIII: WATCHER ECONOMY AND ACCOUNTABILITY",
+    "previous_href": "#"
+  },
+  {
+    "id": "section-18-1",
+    "heading": "18.1 Watcher Bond VCs",
+    "previous_href": "#"
+  },
+  {
+    "id": "section-18-2",
+    "heading": "18.2 Slashing Conditions",
+    "previous_href": "#"
+  },
+  {
+    "id": "section-18-3",
+    "heading": "18.3 Quorum2 Policies",
+    "previous_href": "#"
+  },
+  {
+    "id": "section-18-4",
+    "heading": "18.4 Reputation Feeds",
+    "previous_href": "#"
+  },
+  {
+    "id": "part-xix",
+    "heading": "PART XIX: REFERENCE CLI AND OPERATOR TOOLING",
+    "previous_href": "#"
+  },
+  {
+    "id": "section-19-1",
+    "heading": "19.1 CLI Structure",
+    "previous_href": "#"
+  },
+  {
+    "id": "section-19-2",
+    "heading": "19.2 Corridor Commands",
+    "previous_href": "#"
+  },
+  {
+    "id": "section-19-3",
+    "heading": "19.3 Smart Asset Commands",
+    "previous_href": "#"
+  },
+  {
+    "id": "section-19-4",
+    "heading": "19.4 Artifact Commands",
+    "previous_href": "#"
+  },
+  {
+    "id": "section-19-5",
+    "heading": "19.5 Development Commands",
+    "previous_href": "#"
+  }
+]
