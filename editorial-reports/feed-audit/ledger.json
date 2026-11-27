@@ -1,0 +1,271 @@
+{
+  "baseline_commit": "0c6e455ae59e8fd1c63be309cd073696babe18a9",
+  "baseline_feed_sha256": "01fb37224fb04c335edfe6b4095c286ab8f3148b799540d45483b3d4652f7b57",
+  "preceding_candidate": "/tmp/raeez-feed-candidates-r4/feed.candidate.xml",
+  "preceding_candidate_sha256": "06092858507ea3f0b76d8c86346d272dd62983b515e0d70f7b73823bee53aafd",
+  "candidate_feed": "/tmp/raeez-feed-final-r5/feed.candidate.xml",
+  "candidate_feed_sha256": "adc06ea570cc4588dd0457a08a7ef67250c79e39b7a9d2964eb60b7e704fa088",
+  "candidate_bytes": 74288794,
+  "changed_since_r4": [
+    {
+      "index": 5,
+      "r4_entry_sha256": "bb32db96b109452ddf92888586c35b6a3aa62394d30e3495f6aadb5d5294d5c4",
+      "metadata_edits": [
+        {
+          "field": "article-subtitle",
+          "old": "From proof of scale to proof of network",
+          "new": "A network model for economic zones"
+        },
+        {
+          "field": "article-meta",
+          "old": "v0.35 — October 2025",
+          "new": "15 October 2025 · Updated 22 October 2026 · Historical analysis and design proposal"
+        },
+        {
+          "field": "description-summary-intro",
+          "old": "How programmable institutions enable rapid SEZ deployment through open-source legal infrastructure and network effects.",
+          "new": "A network model for economic zones."
+        }
+      ],
+      "source": "sez-in-a-box.html",
+      "accepted_source_sha256": "279e1279dc0326d9efc9ea0d5c018072e284985be27a879fd8a1d19de10103de",
+      "regional_ledger": "/tmp/raeez-sez-feed-regions/ledger.json",
+      "regional_ledger_sha256": "99ef708a3555df22997b5a1e605e42b7b37e7193308d04299f2ae29054ac2ad6",
+      "regional_counts": {
+        "retained": 318,
+        "clean": 216,
+        "total": 534
+      },
+      "final_entry_sha256": "43eafd6214a7fc03c2749313b988d3925c2ca7e7f68a4e3d85bb3d87b12f9c27",
+      "digest": "d5747b76140a448b"
+    },
+    {
+      "index": 7,
+      "r4_entry_sha256": "af0989c1da0edfedb0b2e31b910aea44e21a44acb3d2600baf7441315312432d",
+      "metadata_edits": [],
+      "source": "momentum-monograph.html",
+      "accepted_source_sha256": "246eb5cfefde7740fd5ba78f02ab65542cbfb1c25aa8b37a36d9a3e3391d17fd",
+      "exact_final_label_edits": [
+        [
+          "Operating Agreement for GP Entity</span>",
+          "Operating Agreement for GP Entity: </span>"
+        ],
+        [
+          "Momentum_Venture_Studio_General_Partners,_LLC_member_managed2713617.doc",
+          "Momentum Venture Studio General Partners, LLC (member-managed)"
+        ]
+      ],
+      "final_entry_sha256": "1d1b276c0bd8165763f3ee567a91441dbeac40ac9049189ba7466f46c5ff93db",
+      "digest": "4378d6d8572d753b"
+    }
+  ],
+  "checks": {
+    "dates": true,
+    "images": true,
+    "styles": true,
+    "google_signed_hrefs": true,
+    "nine_unaffected_entries_exact_r4": true,
+    "all_entry_ids_links_dates_exact_baseline": true,
+    "outside_entries_exact_baseline": true,
+    "all_eleven_digests_match": true,
+    "all_sources_raw_text_and_structure_exact": true,
+    "all_fragments_resolve_without_duplicate_ids": true,
+    "sez_accepted_link_counts": true,
+    "final_accepted_sources_still_frozen": true,
+    "all_eleven_current_source_snapshots_exact": true
+  },
+  "accepted_sources": [
+    {
+      "index": 0,
+      "source": "licc-blueprint.html",
+      "sha256": "71aeff84cd0892fda16a7260418179c23d2d5da2cb3d00067856da6a3a5180d8",
+      "exact_tag_structure": true,
+      "exact_raw_text": true
+    },
+    {
+      "index": 1,
+      "source": "licc.html",
+      "sha256": "4f3e4cafdbaad86e15f6eb7e48543c07d5d772f601c86ddefb6c554e74b55f77",
+      "exact_tag_structure": true,
+      "exact_raw_text": true
+    },
+    {
+      "index": 2,
+      "source": "smart-assets.html",
+      "sha256": "a232c8174392ae440a8ba35b30a819cd2c2035021108d149a68da4d79ab79645",
+      "exact_tag_structure": true,
+      "exact_raw_text": true
+    },
+    {
+      "index": 3,
+      "source": "competitive-topologies.html",
+      "sha256": "a11a6a57316ef6a3be3088bd3676c5692c68fba7f4603269e856ce23baade81a",
+      "exact_tag_structure": true,
+      "exact_raw_text": true
+    },
+    {
+      "index": 4,
+      "source": "sez-stack.html",
+      "sha256": "8aeb4bcdb92760cb32c4fb37c45d40052d9fc57a24b4f88076da402d5e6e28b6",
+      "exact_tag_structure": true,
+      "exact_raw_text": true
+    },
+    {
+      "index": 5,
+      "source": "sez-in-a-box.html",
+      "sha256": "279e1279dc0326d9efc9ea0d5c018072e284985be27a879fd8a1d19de10103de",
+      "exact_tag_structure": true,
+      "exact_raw_text": true
+    },
+    {
+      "index": 6,
+      "source": "smart-buildings.html",
+      "sha256": "0bf4fdeae156c726203868a280c45dc1ced5ba7ae9ba27ae13b8139b2657d329",
+      "exact_tag_structure": true,
+      "exact_raw_text": true
+    },
+    {
+      "index": 7,
+      "source": "momentum-monograph.html",
+      "sha256": "246eb5cfefde7740fd5ba78f02ab65542cbfb1c25aa8b37a36d9a3e3391d17fd",
+      "exact_tag_structure": true,
+      "exact_raw_text": true
+    },
+    {
+      "index": 8,
+      "source": "prefabricated-construction.html",
+      "sha256": "7a35fd5c73af327ded31ff350cce04b05281b73d8c1543fba7d51a4208d88d9e",
+      "exact_tag_structure": true,
+      "exact_raw_text": true
+    },
+    {
+      "index": 9,
+      "source": "archai.html",
+      "sha256": "82ddbf2846b3ce1d47ba3d900530fbd337566a92452308cb30baf04e8833f0ae",
+      "exact_tag_structure": true,
+      "exact_raw_text": true
+    },
+    {
+      "index": 10,
+      "source": "moxie.html",
+      "sha256": "7bf3aa7527769fd04c340f38ac1b45647229c35fdd62dfcda0943e0ec1c600fb",
+      "exact_tag_structure": true,
+      "exact_raw_text": true
+    }
+  ],
+  "fragment_checks": [
+    {
+      "ids": 0,
+      "unique_ids": 0,
+      "internal_links": 0,
+      "duplicate_ids": [],
+      "missing_targets": [],
+      "external_anchors": 0,
+      "external_urls": 0,
+      "index": 0
+    },
+    {
+      "ids": 0,
+      "unique_ids": 0,
+      "internal_links": 0,
+      "duplicate_ids": [],
+      "missing_targets": [],
+      "external_anchors": 0,
+      "external_urls": 0,
+      "index": 1
+    },
+    {
+      "ids": 32,
+      "unique_ids": 32,
+      "internal_links": 32,
+      "duplicate_ids": [],
+      "missing_targets": [],
+      "external_anchors": 0,
+      "external_urls": 0,
+      "index": 2
+    },
+    {
+      "ids": 0,
+      "unique_ids": 0,
+      "internal_links": 0,
+      "duplicate_ids": [],
+      "missing_targets": [],
+      "external_anchors": 0,
+      "external_urls": 0,
+      "index": 3
+    },
+    {
+      "ids": 257,
+      "unique_ids": 257,
+      "internal_links": 257,
+      "duplicate_ids": [],
+      "missing_targets": [],
+      "external_anchors": 2,
+      "external_urls": 2,
+      "index": 4
+    },
+    {
+      "ids": 94,
+      "unique_ids": 94,
+      "internal_links": 25,
+      "duplicate_ids": [],
+      "missing_targets": [],
+      "external_anchors": 53,
+      "external_urls": 50,
+      "index": 5
+    },
+    {
+      "ids": 4,
+      "unique_ids": 4,
+      "internal_links": 4,
+      "duplicate_ids": [],
+      "missing_targets": [],
+      "external_anchors": 2,
+      "external_urls": 2,
+      "index": 6
+    },
+    {
+      "ids": 215,
+      "unique_ids": 215,
+      "internal_links": 215,
+      "duplicate_ids": [],
+      "missing_targets": [],
+      "external_anchors": 25,
+      "external_urls": 25,
+      "index": 7
+    },
+    {
+      "ids": 27,
+      "unique_ids": 27,
+      "internal_links": 28,
+      "duplicate_ids": [],
+      "missing_targets": [],
+      "external_anchors": 8,
+      "external_urls": 8,
+      "index": 8
+    },
+    {
+      "ids": 65,
+      "unique_ids": 65,
+      "internal_links": 65,
+      "duplicate_ids": [],
+      "missing_targets": [],
+      "external_anchors": 0,
+      "external_urls": 0,
+      "index": 9
+    },
+    {
+      "ids": 9,
+      "unique_ids": 9,
+      "internal_links": 8,
+      "duplicate_ids": [],
+      "missing_targets": [],
+      "external_anchors": 1,
+      "external_urls": 1,
+      "index": 10
+    }
+  ],
+  "preserved_image_count": 17,
+  "preserved_inline_style_count": 81,
+  "preserved_google_signed_href_count": 38
+}

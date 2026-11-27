@@ -1,0 +1,792 @@
+{
+  "dates": [
+    [
+      "{http://www.w3.org/2005/Atom}updated",
+      "2025-12-15T00:00:00Z"
+    ],
+    [
+      "{http://www.w3.org/2005/Atom}published",
+      "2025-12-15T00:00:00Z"
+    ],
+    [
+      "{http://www.w3.org/2005/Atom}updated",
+      "2026-01-25T08:03:27.378Z"
+    ],
+    [
+      "{http://www.w3.org/2005/Atom}published",
+      "2025-12-15T00:00:00Z"
+    ],
+    [
+      "{http://www.w3.org/2005/Atom}updated",
+      "2026-01-25T08:02:46.551Z"
+    ],
+    [
+      "{http://www.w3.org/2005/Atom}published",
+      "2025-12-15T00:00:00Z"
+    ],
+    [
+      "{http://www.w3.org/2005/Atom}updated",
+      "2026-01-25T08:02:03.456Z"
+    ],
+    [
+      "{http://www.w3.org/2005/Atom}published",
+      "2025-11-15T00:00:00Z"
+    ],
+    [
+      "{http://www.w3.org/2005/Atom}updated",
+      "2026-01-13T13:59:19.820Z"
+    ],
+    [
+      "{http://www.w3.org/2005/Atom}published",
+      "2025-11-15T00:00:00Z"
+    ],
+    [
+      "{http://www.w3.org/2005/Atom}updated",
+      "2026-01-25T08:02:09.638Z"
+    ],
+    [
+      "{http://www.w3.org/2005/Atom}published",
+      "2025-10-15T00:00:00Z"
+    ],
+    [
+      "{http://www.w3.org/2005/Atom}updated",
+      "2026-01-25T08:02:07.342Z"
+    ],
+    [
+      "{http://www.w3.org/2005/Atom}published",
+      "2025-09-15T00:00:00Z"
+    ],
+    [
+      "{http://www.w3.org/2005/Atom}updated",
+      "2026-01-25T08:02:48.365Z"
+    ],
+    [
+      "{http://www.w3.org/2005/Atom}published",
+      "2025-08-15T00:00:00Z"
+    ],
+    [
+      "{http://www.w3.org/2005/Atom}updated",
+      "2026-01-25T08:10:57.732Z"
+    ],
+    [
+      "{http://www.w3.org/2005/Atom}published",
+      "2025-08-15T00:00:00Z"
+    ],
+    [
+      "{http://www.w3.org/2005/Atom}updated",
+      "2026-01-25T08:03:25.185Z"
+    ],
+    [
+      "{http://www.w3.org/2005/Atom}published",
+      "2025-07-15T00:00:00Z"
+    ],
+    [
+      "{http://www.w3.org/2005/Atom}updated",
+      "2026-01-25T08:03:26.172Z"
+    ],
+    [
+      "{http://www.w3.org/2005/Atom}published",
+      "2025-04-15T00:00:00Z"
+    ],
+    [
+      "{http://www.w3.org/2005/Atom}updated",
+      "2026-01-04T03:00:46.428Z"
+    ]
+  ],
+  "images": [
+    {
+      "entry": 7,
+      "title": "Momentum: Incubating Ecosystems",
+      "chars": 189802,
+      "sha256": "7ad0ae48d22578a1f1f1d9ba7d9ebe142c54c3a27d5a9def3db8279a4970d1d6"
+    },
+    {
+      "entry": 7,
+      "title": "Momentum: Incubating Ecosystems",
+      "chars": 76543,
+      "sha256": "d7d6b5daafebb0a83b64473269fe8db851be11e9e684a17be45d2f6235aca05e"
+    },
+    {
+      "entry": 7,
+      "title": "Momentum: Incubating Ecosystems",
+      "chars": 188891,
+      "sha256": "762677b43380ff608f9cf1783227cf4aa7e9c4f539df1a484e23901b72d36d99"
+    },
+    {
+      "entry": 8,
+      "title": "Prefabricated Construction Methodologies",
+      "chars": 3848278,
+      "sha256": "ae76eeb472a94acb854d9b1bedce8f9c082951ad99b871b994f70341c89a1555"
+    },
+    {
+      "entry": 8,
+      "title": "Prefabricated Construction Methodologies",
+      "chars": 3615762,
+      "sha256": "9dae3fbcc86a6c09e6d5c724d02a1e5b88f99564f237f4b7d2907710b1dc6c1d"
+    },
+    {
+      "entry": 8,
+      "title": "Prefabricated Construction Methodologies",
+      "chars": 5081014,
+      "sha256": "3b524db1c8ec9e4144d31af7d48a29dd554047a67c6734d1317fdfe367b73c25"
+    },
+    {
+      "entry": 8,
+      "title": "Prefabricated Construction Methodologies",
+      "chars": 4795070,
+      "sha256": "31b7dc801cdee36200bfddc097599524cf94f96b24750a8a8ec222a587a1cb6a"
+    },
+    {
+      "entry": 8,
+      "title": "Prefabricated Construction Methodologies",
+      "chars": 8795574,
+      "sha256": "7c5864783d8a555511d1f75b88f126d7dcbcb65ff70ef20ed409fd117fcdeca6"
+    },
+    {
+      "entry": 8,
+      "title": "Prefabricated Construction Methodologies",
+      "chars": 5407990,
+      "sha256": "689b777b29ea4180db1ca6046a6b71985f00c1da502e34b0d34ac5e0117968a1"
+    },
+    {
+      "entry": 8,
+      "title": "Prefabricated Construction Methodologies",
+      "chars": 5512042,
+      "sha256": "27ce85092299e42734ff8f51a185c23449d802efdb1d99fca6a91efc97fc3118"
+    },
+    {
+      "entry": 8,
+      "title": "Prefabricated Construction Methodologies",
+      "chars": 3253054,
+      "sha256": "f63dd70ae185a43902f9d77528a5112aa0db75bf177db587e85d8f0742212fb3"
+    },
+    {
+      "entry": 8,
+      "title": "Prefabricated Construction Methodologies",
+      "chars": 5987358,
+      "sha256": "c54e953fe8734ab5fdbe2d424ae15c3eb3c7d3b84ebfa740ba63fcfd5424db0c"
+    },
+    {
+      "entry": 8,
+      "title": "Prefabricated Construction Methodologies",
+      "chars": 4139934,
+      "sha256": "f991f83631801d7e488ee1277a4cfe0450bb9eaaec65b6e23f8073710ae80b2e"
+    },
+    {
+      "entry": 8,
+      "title": "Prefabricated Construction Methodologies",
+      "chars": 5609782,
+      "sha256": "04a35ad616999f1f9353398109c3f771a44ed6ffcd3817afd880609ae335f344"
+    },
+    {
+      "entry": 8,
+      "title": "Prefabricated Construction Methodologies",
+      "chars": 6697810,
+      "sha256": "db9fe488d6c11c717595ff0ca4d512f440d841fb74eb424362a249dc0d06d92c"
+    },
+    {
+      "entry": 8,
+      "title": "Prefabricated Construction Methodologies",
+      "chars": 6859134,
+      "sha256": "55947adbbe096c7d9b3769cdd5da08bfa1a236dd6371f51a807048e7774ff2bc"
+    },
+    {
+      "entry": 8,
+      "title": "Prefabricated Construction Methodologies",
+      "chars": 3040302,
+      "sha256": "ca49b9998eb9a8ed14474d5361cc994ce5e83a75329d00cb875e27e39c1edb9e"
+    }
+  ],
+  "styles": [
+    [
+      0,
+      "style=\"page-break-before:always;display:none;\""
+    ],
+    [
+      0,
+      "style=\"page-break-before:always;display:none;\""
+    ],
+    [
+      0,
+      "style=\"page-break-before:always;display:none;\""
+    ],
+    [
+      0,
+      "style=\"page-break-before:always;display:none;\""
+    ],
+    [
+      0,
+      "style=\"page-break-before:always;display:none;\""
+    ],
+    [
+      0,
+      "style=\"page-break-before:always;display:none;\""
+    ],
+    [
+      0,
+      "style=\"page-break-before:always;display:none;\""
+    ],
+    [
+      0,
+      "style=\"page-break-before:always;display:none;\""
+    ],
+    [
+      0,
+      "style=\"page-break-before:always;display:none;\""
+    ],
+    [
+      0,
+      "style=\"page-break-before:always;display:none;\""
+    ],
+    [
+      4,
+      "style=\"page-break-before:always;display:none;\""
+    ],
+    [
+      4,
+      "style=\"page-break-before:always;display:none;\""
+    ],
+    [
+      4,
+      "style=\"page-break-before:always;display:none;\""
+    ],
+    [
+      4,
+      "style=\"page-break-before:always;display:none;\""
+    ],
+    [
+      4,
+      "style=\"page-break-before:always;display:none;\""
+    ],
+    [
+      4,
+      "style=\"page-break-before:always;display:none;\""
+    ],
+    [
+      4,
+      "style=\"page-break-before:always;display:none;\""
+    ],
+    [
+      4,
+      "style=\"page-break-before:always;display:none;\""
+    ],
+    [
+      4,
+      "style=\"page-break-before:always;display:none;\""
+    ],
+    [
+      4,
+      "style=\"page-break-before:always;display:none;\""
+    ],
+    [
+      4,
+      "style=\"page-break-before:always;display:none;\""
+    ],
+    [
+      4,
+      "style=\"page-break-before:always;display:none;\""
+    ],
+    [
+      4,
+      "style=\"page-break-before:always;display:none;\""
+    ],
+    [
+      4,
+      "style=\"page-break-before:always;display:none;\""
+    ],
+    [
+      4,
+      "style=\"page-break-before:always;display:none;\""
+    ],
+    [
+      4,
+      "style=\"page-break-before:always;display:none;\""
+    ],
+    [
+      4,
+      "style=\"page-break-before:always;display:none;\""
+    ],
+    [
+      4,
+      "style=\"page-break-before:always;display:none;\""
+    ],
+    [
+      4,
+      "style=\"page-break-before:always;display:none;\""
+    ],
+    [
+      4,
+      "style=\"page-break-before:always;display:none;\""
+    ],
+    [
+      4,
+      "style=\"page-break-before:always;display:none;\""
+    ],
+    [
+      4,
+      "style=\"page-break-before:always;display:none;\""
+    ],
+    [
+      4,
+      "style=\"page-break-before:always;display:none;\""
+    ],
+    [
+      4,
+      "style=\"page-break-before:always;display:none;\""
+    ],
+    [
+      4,
+      "style=\"page-break-before:always;display:none;\""
+    ],
+    [
+      4,
+      "style=\"page-break-before:always;display:none;\""
+    ],
+    [
+      7,
+      "style=\"page-break-before:always;display:none;\""
+    ],
+    [
+      7,
+      "style=\"page-break-before:always;display:none;\""
+    ],
+    [
+      7,
+      "style=\"page-break-before:always;display:none;\""
+    ],
+    [
+      7,
+      "style=\"overflow: hidden; display: inline-block; margin: 0.00px 0.00px; border: 0.00px solid #000000; transform: rotate(0.00rad) translateZ(0px); -webkit-transform: rotate(0.00rad) translateZ(0px); width: 462.37px; height: 333.66px;\""
+    ],
+    [
+      7,
+      "style=\"width: 462.37px; height: 333.66px; margin-left: 0.00px; margin-top: 0.00px; transform: rotate(0.00rad) translateZ(0px); -webkit-transform: rotate(0.00rad) translateZ(0px);\""
+    ],
+    [
+      7,
+      "style=\"page-break-before:always;display:none;\""
+    ],
+    [
+      7,
+      "style=\"overflow: hidden; display: inline-block; margin: 0.00px 0.00px; border: 0.00px solid #000000; transform: rotate(0.00rad) translateZ(0px); -webkit-transform: rotate(0.00rad) translateZ(0px); width: 338.81px; height: 410.31px;\""
+    ],
+    [
+      7,
+      "style=\"width: 338.81px; height: 410.31px; margin-left: 0.00px; margin-top: 0.00px; transform: rotate(0.00rad) translateZ(0px); -webkit-transform: rotate(0.00rad) translateZ(0px);\""
+    ],
+    [
+      7,
+      "style=\"overflow: hidden; display: inline-block; margin: 0.00px 0.00px; border: 0.00px solid #000000; transform: rotate(0.00rad) translateZ(0px); -webkit-transform: rotate(0.00rad) translateZ(0px); width: 292.28px; height: 437.50px;\""
+    ],
+    [
+      7,
+      "style=\"width: 292.28px; height: 437.50px; margin-left: 0.00px; margin-top: 0.00px; transform: rotate(0.00rad) translateZ(0px); -webkit-transform: rotate(0.00rad) translateZ(0px);\""
+    ],
+    [
+      7,
+      "style=\"page-break-before:always;display:none;\""
+    ],
+    [
+      7,
+      "style=\"page-break-before:always;display:none;\""
+    ],
+    [
+      7,
+      "style=\"page-break-before:always;display:none;\""
+    ],
+    [
+      7,
+      "style=\"page-break-before:always;display:none;\""
+    ],
+    [
+      7,
+      "style=\"page-break-before:always;display:none;\""
+    ],
+    [
+      7,
+      "style=\"page-break-before:always;display:none;\""
+    ],
+    [
+      7,
+      "style=\"page-break-before:always;display:none;\""
+    ],
+    [
+      8,
+      "style=\"overflow: hidden; display: inline-block; margin: 0.00px 0.00px; border: 0.00px solid #000000; transform: rotate(0.00rad) translateZ(0px); -webkit-transform: rotate(0.00rad) translateZ(0px); width: 624.00px; height: 197.33px;\""
+    ],
+    [
+      8,
+      "style=\"width: 624.00px; height: 197.33px; margin-left: 0.00px; margin-top: 0.00px; transform: rotate(0.00rad) translateZ(0px); -webkit-transform: rotate(0.00rad) translateZ(0px);\""
+    ],
+    [
+      8,
+      "style=\"overflow: hidden; display: inline-block; margin: 0.00px 0.00px; border: 0.00px solid #000000; transform: rotate(0.00rad) translateZ(0px); -webkit-transform: rotate(0.00rad) translateZ(0px); width: 624.00px; height: 202.67px;\""
+    ],
+    [
+      8,
+      "style=\"width: 624.00px; height: 202.67px; margin-left: 0.00px; margin-top: 0.00px; transform: rotate(0.00rad) translateZ(0px); -webkit-transform: rotate(0.00rad) translateZ(0px);\""
+    ],
+    [
+      8,
+      "style=\"overflow: hidden; display: inline-block; margin: 0.00px 0.00px; border: 0.00px solid #000000; transform: rotate(0.00rad) translateZ(0px); -webkit-transform: rotate(0.00rad) translateZ(0px); width: 523.50px; height: 265.11px;\""
+    ],
+    [
+      8,
+      "style=\"width: 523.50px; height: 265.11px; margin-left: 0.00px; margin-top: 0.00px; transform: rotate(0.00rad) translateZ(0px); -webkit-transform: rotate(0.00rad) translateZ(0px);\""
+    ],
+    [
+      8,
+      "style=\"overflow: hidden; display: inline-block; margin: 0.00px 0.00px; border: 0.00px solid #000000; transform: rotate(0.00rad) translateZ(0px); -webkit-transform: rotate(0.00rad) translateZ(0px); width: 624.00px; height: 329.33px;\""
+    ],
+    [
+      8,
+      "style=\"width: 624.00px; height: 329.33px; margin-left: 0.00px; margin-top: 0.00px; transform: rotate(0.00rad) translateZ(0px); -webkit-transform: rotate(0.00rad) translateZ(0px);\""
+    ],
+    [
+      8,
+      "style=\"overflow: hidden; display: inline-block; margin: 0.00px 0.00px; border: 0.00px solid #000000; transform: rotate(0.00rad) translateZ(0px); -webkit-transform: rotate(0.00rad) translateZ(0px); width: 564.50px; height: 335.40px;\""
+    ],
+    [
+      8,
+      "style=\"width: 564.50px; height: 335.40px; margin-left: 0.00px; margin-top: 0.00px; transform: rotate(0.00rad) translateZ(0px); -webkit-transform: rotate(0.00rad) translateZ(0px);\""
+    ],
+    [
+      8,
+      "style=\"overflow: hidden; display: inline-block; margin: 0.00px 0.00px; border: 0.00px solid #000000; transform: rotate(0.00rad) translateZ(0px); -webkit-transform: rotate(0.00rad) translateZ(0px); width: 624.00px; height: 420.00px;\""
+    ],
+    [
+      8,
+      "style=\"width: 624.00px; height: 420.00px; margin-left: 0.00px; margin-top: 0.00px; transform: rotate(0.00rad) translateZ(0px); -webkit-transform: rotate(0.00rad) translateZ(0px);\""
+    ],
+    [
+      8,
+      "style=\"overflow: hidden; display: inline-block; margin: 0.00px 0.00px; border: 0.00px solid #000000; transform: rotate(0.00rad) translateZ(0px); -webkit-transform: rotate(0.00rad) translateZ(0px); width: 618.50px; height: 345.21px;\""
+    ],
+    [
+      8,
+      "style=\"width: 618.50px; height: 345.21px; margin-left: 0.00px; margin-top: 0.00px; transform: rotate(0.00rad) translateZ(0px); -webkit-transform: rotate(0.00rad) translateZ(0px);\""
+    ],
+    [
+      8,
+      "style=\"overflow: hidden; display: inline-block; margin: 0.00px 0.00px; border: 0.00px solid #000000; transform: rotate(0.00rad) translateZ(0px); -webkit-transform: rotate(0.00rad) translateZ(0px); width: 624.00px; height: 216.00px;\""
+    ],
+    [
+      8,
+      "style=\"width: 624.00px; height: 216.00px; margin-left: 0.00px; margin-top: 0.00px; transform: rotate(0.00rad) translateZ(0px); -webkit-transform: rotate(0.00rad) translateZ(0px);\""
+    ],
+    [
+      8,
+      "style=\"overflow: hidden; display: inline-block; margin: 0.00px 0.00px; border: 0.00px solid #000000; transform: rotate(0.00rad) translateZ(0px); -webkit-transform: rotate(0.00rad) translateZ(0px); width: 530.50px; height: 300.55px;\""
+    ],
+    [
+      8,
+      "style=\"width: 530.50px; height: 300.55px; margin-left: 0.00px; margin-top: 0.00px; transform: rotate(0.00rad) translateZ(0px); -webkit-transform: rotate(0.00rad) translateZ(0px);\""
+    ],
+    [
+      8,
+      "style=\"overflow: hidden; display: inline-block; margin: 0.00px 0.00px; border: 0.00px solid #000000; transform: rotate(0.00rad) translateZ(0px); -webkit-transform: rotate(0.00rad) translateZ(0px); width: 533.50px; height: 300.95px;\""
+    ],
+    [
+      8,
+      "style=\"width: 533.50px; height: 300.95px; margin-left: 0.00px; margin-top: 0.00px; transform: rotate(0.00rad) translateZ(0px); -webkit-transform: rotate(0.00rad) translateZ(0px);\""
+    ],
+    [
+      8,
+      "style=\"overflow: hidden; display: inline-block; margin: 0.00px 0.00px; border: 0.00px solid #000000; transform: rotate(0.00rad) translateZ(0px); -webkit-transform: rotate(0.00rad) translateZ(0px); width: 542.14px; height: 228.50px;\""
+    ],
+    [
+      8,
+      "style=\"width: 542.14px; height: 228.50px; margin-left: 0.00px; margin-top: 0.00px; transform: rotate(0.00rad) translateZ(0px); -webkit-transform: rotate(0.00rad) translateZ(0px);\""
+    ],
+    [
+      8,
+      "style=\"overflow: hidden; display: inline-block; margin: 0.00px 0.00px; border: 0.00px solid #000000; transform: rotate(0.00rad) translateZ(0px); -webkit-transform: rotate(0.00rad) translateZ(0px); width: 624.00px; height: 309.33px;\""
+    ],
+    [
+      8,
+      "style=\"width: 624.00px; height: 309.33px; margin-left: 0.00px; margin-top: 0.00px; transform: rotate(0.00rad) translateZ(0px); -webkit-transform: rotate(0.00rad) translateZ(0px);\""
+    ],
+    [
+      8,
+      "style=\"overflow: hidden; display: inline-block; margin: 0.00px 0.00px; border: 0.00px solid #000000; transform: rotate(0.00rad) translateZ(0px); -webkit-transform: rotate(0.00rad) translateZ(0px); width: 624.00px; height: 464.00px;\""
+    ],
+    [
+      8,
+      "style=\"width: 624.00px; height: 464.00px; margin-left: 0.00px; margin-top: 0.00px; transform: rotate(0.00rad) translateZ(0px); -webkit-transform: rotate(0.00rad) translateZ(0px);\""
+    ],
+    [
+      8,
+      "style=\"overflow: hidden; display: inline-block; margin: 0.00px 0.00px; border: 0.00px solid #000000; transform: rotate(0.00rad) translateZ(0px); -webkit-transform: rotate(0.00rad) translateZ(0px); width: 495.66px; height: 878.50px;\""
+    ],
+    [
+      8,
+      "style=\"width: 495.66px; height: 878.50px; margin-left: 0.00px; margin-top: 0.00px; transform: rotate(0.00rad) translateZ(0px); -webkit-transform: rotate(0.00rad) translateZ(0px);\""
+    ]
+  ],
+  "google_signed_hrefs": [
+    [
+      4,
+      "href=\"https://www.google.com/url?q=https://github.com/momentum-sez/stack&amp;sa=D&amp;source=editors&amp;ust=1769331728795136&amp;usg=AOvVaw3_yOAeaMsymOqxzmm7gh-C\""
+    ],
+    [
+      4,
+      "href=\"https://www.google.com/url?q=https://github.com/momentum-sez/stack&amp;sa=D&amp;source=editors&amp;ust=1769331729247645&amp;usg=AOvVaw1tFn5f6oXasVSsT2tFTrWG\""
+    ],
+    [
+      6,
+      "href=\"https://www.google.com/url?q=https://docs.google.com/document/d/1RW1DNRaVieee3NvW4BUf1m6pYGr0jcPo9HHlnZdrLqM/edit?usp%3Dsharing&amp;sa=D&amp;source=editors&amp;ust=1769331768042592&amp;usg=AOvVaw28G-DP7WmyiYk4S4879wwX\""
+    ],
+    [
+      6,
+      "href=\"https://www.google.com/url?q=https://docs.google.com/document/d/1RW1DNRaVieee3NvW4BUf1m6pYGr0jcPo9HHlnZdrLqM/edit?usp%3Dsharing&amp;sa=D&amp;source=editors&amp;ust=1769331768042365&amp;usg=AOvVaw2dtfwwhDPt3nl8A8MoUHfo\""
+    ],
+    [
+      7,
+      "href=\"https://www.google.com/url?q=https://docs.google.com/document/d/1RW1DNRaVieee3NvW4BUf1m6pYGr0jcPo9HHlnZdrLqM/edit?usp%3Dsharing&amp;sa=D&amp;source=editors&amp;ust=1769332256634643&amp;usg=AOvVaw0fXJmIkberIvHP4rSDUbLZ\""
+    ],
+    [
+      7,
+      "href=\"https://www.google.com/url?q=https://docs.google.com/document/d/1RW1DNRaVieee3NvW4BUf1m6pYGr0jcPo9HHlnZdrLqM/edit?usp%3Dsharing&amp;sa=D&amp;source=editors&amp;ust=1769332256641109&amp;usg=AOvVaw19-sE1SuYZ0ZOpp9_B53-z\""
+    ],
+    [
+      7,
+      "href=\"https://www.google.com/url?q=https://docs.google.com/document/d/1oTfyWyjEgBjWSw30W4BLQa029pMGJ7ciFDUzn4fUjj4/edit?usp%3Dsharing&amp;sa=D&amp;source=editors&amp;ust=1769332256665877&amp;usg=AOvVaw0kHJupzpn75AnXJDlEv1JU\""
+    ],
+    [
+      7,
+      "href=\"https://www.google.com/url?q=https://www.mass.build/&amp;sa=D&amp;source=editors&amp;ust=1769332256734747&amp;usg=AOvVaw1Wtic66cgKBUyLVNwUA3zy\""
+    ],
+    [
+      7,
+      "href=\"https://www.google.com/url?q=https://docs.google.com/document/d/1RW1DNRaVieee3NvW4BUf1m6pYGr0jcPo9HHlnZdrLqM/edit?usp%3Dsharing&amp;sa=D&amp;source=editors&amp;ust=1769332256734957&amp;usg=AOvVaw0zTBpfff8hR821Q_vtnXYH\""
+    ],
+    [
+      7,
+      "href=\"https://www.google.com/url?q=https://docsend.com/view/wtbr7cfyfhckanht&amp;sa=D&amp;source=editors&amp;ust=1769332256735122&amp;usg=AOvVaw0RE8QbAe_b3C5QMrcXyX-u\""
+    ],
+    [
+      7,
+      "href=\"https://www.google.com/url?q=https://docs.google.com/document/d/1c5iKhtAs03-KnmoRyF45xjePOszGIeMRUe642dpWTEQ/edit?usp%3Dsharing&amp;sa=D&amp;source=editors&amp;ust=1769332256736510&amp;usg=AOvVaw3CVwp7UQ1Seqzu09spnm-1\""
+    ],
+    [
+      7,
+      "href=\"https://www.google.com/url?q=https://drive.google.com/file/d/19_Tp0u1RjkrzqDsBATjko9UmICaQ-KAn/view?usp%3Dsharing&amp;sa=D&amp;source=editors&amp;ust=1769332256737386&amp;usg=AOvVaw0Ku1R_Rlsp8-m3sf_WXDwD\""
+    ],
+    [
+      7,
+      "href=\"https://www.google.com/url?q=https://www.lombard.finance&amp;sa=D&amp;source=editors&amp;ust=1769332256738341&amp;usg=AOvVaw35uF8tScL_qUii-mx9a__m\""
+    ],
+    [
+      7,
+      "href=\"https://www.google.com/url?q=https://drive.google.com/file/d/1-gn-3JQviPIQr6R5O-Lrvlj1AN4o2hrt/view?usp%3Dsharing&amp;sa=D&amp;source=editors&amp;ust=1769332256739616&amp;usg=AOvVaw2_MGnqVg9RO0H9kEgkKLf6\""
+    ],
+    [
+      7,
+      "href=\"https://www.google.com/url?q=https://yieldbasis.com/&amp;sa=D&amp;source=editors&amp;ust=1769332256739723&amp;usg=AOvVaw0ryjTE14jdKHasILbd4Nw3\""
+    ],
+    [
+      7,
+      "href=\"https://www.google.com/url?q=https://drive.google.com/file/d/1oo4WD_U00F-q2t2FluZufgNb-sHiTqkv/view?usp%3Dsharing&amp;sa=D&amp;source=editors&amp;ust=1769332256741187&amp;usg=AOvVaw0_uwjqHE-IT0ZGku-B85Ou\""
+    ],
+    [
+      7,
+      "href=\"https://www.google.com/url?q=https://drive.google.com/file/d/1RjTOoeMxZWpW7aLsIuki4oqgyPOJ9Aj2/view?usp%3Dsharing&amp;sa=D&amp;source=editors&amp;ust=1769332256741294&amp;usg=AOvVaw2XN3I64MA7Qjl8-Wlntbwn\""
+    ],
+    [
+      7,
+      "href=\"https://www.google.com/url?q=https://docs.google.com/document/d/1G4qUdBcrrabR50oqOvCk2uqI7mWh371ykvx92bILPL4/edit?usp%3Dsharing&amp;sa=D&amp;source=editors&amp;ust=1769332256741668&amp;usg=AOvVaw2NGX94pTjmsRq8vv_oUksd\""
+    ],
+    [
+      7,
+      "href=\"https://www.google.com/url?q=https://info.ourworld.tf/intro/docs/projects/freezone&amp;sa=D&amp;source=editors&amp;ust=1769332256744030&amp;usg=AOvVaw1SmlLgqOOj4qU6h7ashElK\""
+    ],
+    [
+      7,
+      "href=\"https://www.google.com/url?q=https://docs.google.com/document/d/1TvgOgU8E1LctM8k_dqu85tDklktGLVJdrWT-MBDXlQI/edit?usp%3Dsharing&amp;sa=D&amp;source=editors&amp;ust=1769332256744400&amp;usg=AOvVaw15UkNHmpT967GL9jA5-HhG\""
+    ],
+    [
+      7,
+      "href=\"https://www.google.com/url?q=https://docs.google.com/document/d/1eGnq8WpcdjS5TbD4U87v4HaN5YBgSwjKvXwerrXMIFY/edit?usp%3Dsharing&amp;sa=D&amp;source=editors&amp;ust=1769332256746466&amp;usg=AOvVaw3BQC00XfvgFWVJeJHfM6aX\""
+    ],
+    [
+      7,
+      "href=\"https://www.google.com/url?q=https://joindistrict.com&amp;sa=D&amp;source=editors&amp;ust=1769332256746658&amp;usg=AOvVaw3_Wtpkd08b9BCxH2H1UnyR\""
+    ],
+    [
+      7,
+      "href=\"https://www.google.com/url?q=https://sensoria.events/&amp;sa=D&amp;source=editors&amp;ust=1769332256746934&amp;usg=AOvVaw0IESwwT3WlQeTTsAAmKziI\""
+    ],
+    [
+      7,
+      "href=\"https://www.google.com/url?q=https://docs.google.com/document/d/1jjEOuUk4DzxzHqm_aDsrLCx3cxQPIK6B/edit?usp%3Dsharing%26ouid%3D105371374192109421957%26rtpof%3Dtrue%26sd%3Dtrue&amp;sa=D&amp;source=editors&amp;ust=1769332256767749&amp;usg=AOvVaw21GxqK_e6FtVbRatGTwaVq\""
+    ],
+    [
+      7,
+      "href=\"https://www.google.com/url?q=https://docs.google.com/document/d/1WJhMR-4pUBV40HRx94skJzmHn8UCybFn/edit?usp%3Dsharing%26ouid%3D105371374192109421957%26rtpof%3Dtrue%26sd%3Dtrue&amp;sa=D&amp;source=editors&amp;ust=1769332256767988&amp;usg=AOvVaw2-mIYYV4VdPBNOM2THI30n\""
+    ],
+    [
+      7,
+      "href=\"https://www.google.com/url?q=https://docs.google.com/document/d/1ycmoPuAK7jqdh0N9Rr6zwuVkVy0cviNk/edit?usp%3Dsharing%26ouid%3D108845727151816509099%26rtpof%3Dtrue%26sd%3Dtrue&amp;sa=D&amp;source=editors&amp;ust=1769332256768168&amp;usg=AOvVaw2DGCSHUJBm2TU3UfpZoxez\""
+    ],
+    [
+      7,
+      "href=\"https://www.google.com/url?q=https://docs.google.com/document/d/1OupXdtkJT6rCiWaE7Xgq9O7yQHyBCzz23u6xULyFOBY/edit?usp%3Dsharing&amp;sa=D&amp;source=editors&amp;ust=1769332256768886&amp;usg=AOvVaw1A3Q3mv22wVapo38BF6VZY\""
+    ],
+    [
+      7,
+      "href=\"https://www.google.com/url?q=https://docs.google.com/document/d/1g7qS_XfCvalnNXmiFdaIm40C046Kgs_v5bgqVTFnSW0/edit?usp%3Dsharing&amp;sa=D&amp;source=editors&amp;ust=1769332256781205&amp;usg=AOvVaw0ooim5c8uU9xnM3pfTnb6U\""
+    ],
+    [
+      7,
+      "href=\"https://www.google.com/url?q=http://productive.ai&amp;sa=D&amp;source=editors&amp;ust=1769332256789924&amp;usg=AOvVaw0qdlEZJ5ObQQdytVRizj_4\""
+    ],
+    [
+      8,
+      "href=\"https://www.google.com/url?q=https://www.consultancy-me.com/news/7472/number-of-project-disputes-in-mena-trending-upwards-says-hka?utm_source%3Dchatgpt.com&amp;sa=D&amp;source=editors&amp;ust=1769331795945181&amp;usg=AOvVaw10MinkA9k-7Od0XwBNQ3_m\""
+    ],
+    [
+      8,
+      "href=\"https://www.google.com/url?q=https://www.consultancy-me.com/news/5543/middle-east-faces-heaviest-delays-in-construction-and-infrastructure?utm_source%3Dchatgpt.com&amp;sa=D&amp;source=editors&amp;ust=1769331795945516&amp;usg=AOvVaw3lU5GxZQUGVToaZlxZZBhQ\""
+    ],
+    [
+      8,
+      "href=\"https://www.google.com/url?q=https://www.reuters.com/world/middle-east/dubai-developers-bring-construction-in-house-demand-surges-2025-08-13/?utm_source%3Dchatgpt.com&amp;sa=D&amp;source=editors&amp;ust=1769331795945745&amp;usg=AOvVaw3WqsVSG0nwvGHplpGKNIEs\""
+    ],
+    [
+      8,
+      "href=\"https://www.google.com/url?q=https://firstbit.ae/blog/guides/construction-in-the-middle-east-challenges-predictions-for-2025/?utm_source%3Dchatgpt.com&amp;sa=D&amp;source=editors&amp;ust=1769331795946164&amp;usg=AOvVaw10R4KSxaermaLSGnjNd5li\""
+    ],
+    [
+      8,
+      "href=\"https://www.google.com/url?q=https://www.agbi.com/analysis/construction/2022/11/design-changes-mean-middle-east-has-worlds-worst-project-delays/?utm_source%3Dchatgpt.com&amp;sa=D&amp;source=editors&amp;ust=1769331795946427&amp;usg=AOvVaw3cddL6ffezW97EzKoaQogg\""
+    ],
+    [
+      8,
+      "href=\"https://www.google.com/url?q=https://firstbit.ae/blog/guides/construction-in-the-middle-east-challenges-predictions-for-2025/?utm_source%3Dchatgpt.com&amp;sa=D&amp;source=editors&amp;ust=1769331795946737&amp;usg=AOvVaw0bl7oxFy8OHpExSelqlwF6\""
+    ],
+    [
+      8,
+      "href=\"https://www.google.com/url?q=https://www.agbi.com/analysis/construction/2025/01/mena-construction-industry-braced-for-rise-in-disputes/?utm_source%3Dchatgpt.com&amp;sa=D&amp;source=editors&amp;ust=1769331795947297&amp;usg=AOvVaw27wwhF12EE4ppJEvMInJDe\""
+    ],
+    [
+      8,
+      "href=\"https://www.google.com/url?q=https://www.aon.com/en/insights/articles/how-the-construction-industry-is-navigating-climate-change?utm_source%3Dchatgpt.com&amp;sa=D&amp;source=editors&amp;ust=1769331795947709&amp;usg=AOvVaw0CX0AMBtKDh7ate9nev_qk\""
+    ],
+    [
+      10,
+      "href=\"https://www.google.com/url?q=https://nicogs.medium.com/hyperstructures-5e6f36c2c82b&amp;sa=D&amp;source=editors&amp;ust=1767499100906068&amp;usg=AOvVaw0G3vr0Ijitvt8l3tl09626\""
+    ]
+  ],
+  "entries": [
+    {
+      "index": 0,
+      "title": "MIT-MBZUAI Laboratory for Incentivization, Coordination and Cooperation (LICC)",
+      "id": "https://raeez.com/licc-blueprint.html",
+      "published": "2025-12-15T00:00:00Z",
+      "updated": "2026-01-25T08:03:27.378Z",
+      "content_sha256": "532d89aee55c3a740efa8397280a0e4ac7a8d5a77324df5af0c10730d8f0d0f8",
+      "declared_digest": "urn:sha256:c2e310d1eeaef1b0",
+      "computed_digest": "c2e310d1eeaef1b0"
+    },
+    {
+      "index": 1,
+      "title": "MIT-MBZUAI Laboratory for Incentivization, Coordination and Cooperation (LICC)",
+      "id": "https://raeez.com/licc.html",
+      "published": "2025-12-15T00:00:00Z",
+      "updated": "2026-01-25T08:02:46.551Z",
+      "content_sha256": "48710280c41784042b9b45aad8eee7f02bc706f93bf40d408a7f890ac72f34a9",
+      "declared_digest": "urn:sha256:b8a5e4e55f14ac28",
+      "computed_digest": "b8a5e4e55f14ac28"
+    },
+    {
+      "index": 2,
+      "title": "Smart Assets",
+      "id": "https://raeez.com/smart-assets.html",
+      "published": "2025-12-15T00:00:00Z",
+      "updated": "2026-01-25T08:02:03.456Z",
+      "content_sha256": "4d40885754b62831987f7736620f162793c921f208ed788e202ef223959ba701",
+      "declared_digest": "urn:sha256:6a9128903a72b5a1",
+      "computed_digest": "6a9128903a72b5a1"
+    },
+    {
+      "index": 3,
+      "title": "Competitive Topologies & The Monopoly Problem: Why Democratic Institutions Need Competition",
+      "id": "https://raeez.com/competitive-topologies.html",
+      "published": "2025-11-15T00:00:00Z",
+      "updated": "2026-01-13T13:59:19.820Z",
+      "content_sha256": "9ccb755af379dc4d58a6300ec3b6dead93dabbec13f2024b6dc37eed895713cb",
+      "declared_digest": "urn:sha256:daab3372dbea01b5",
+      "computed_digest": "daab3372dbea01b5"
+    },
+    {
+      "index": 4,
+      "title": "Open Source Special Economic Zone Legal, Fiscal & Regulatory Stack",
+      "id": "https://raeez.com/sez-stack.html",
+      "published": "2025-11-15T00:00:00Z",
+      "updated": "2026-01-25T08:02:09.638Z",
+      "content_sha256": "00c7ffa71d42a967e756572a2657c116f0842ddf18265b32d6b975dae1aace85",
+      "declared_digest": "urn:sha256:41a2cab3e1abe958",
+      "computed_digest": "41a2cab3e1abe958"
+    },
+    {
+      "index": 5,
+      "title": "Special Economic Zones in a Box",
+      "id": "https://raeez.com/sez-stack.html",
+      "published": "2025-10-15T00:00:00Z",
+      "updated": "2026-01-25T08:02:07.342Z",
+      "content_sha256": "7002944df1c119f8ef55eb8e015d94402a0fdae2aa4377ea901cdd9e67b06a9e",
+      "declared_digest": "urn:sha256:d5747b76140a448b",
+      "computed_digest": "d5747b76140a448b"
+    },
+    {
+      "index": 6,
+      "title": "Smart Buildings",
+      "id": "https://raeez.com/smart-buildings.html",
+      "published": "2025-09-15T00:00:00Z",
+      "updated": "2026-01-25T08:02:48.365Z",
+      "content_sha256": "50b6a3823bd9414e6486d13ca903760379a10b8439c164aec178315261ebb227",
+      "declared_digest": "urn:sha256:0f573e89d6e8be50",
+      "computed_digest": "0f573e89d6e8be50"
+    },
+    {
+      "index": 7,
+      "title": "Momentum: Incubating Ecosystems",
+      "id": "https://raeez.com/momentum-monograph.html",
+      "published": "2025-08-15T00:00:00Z",
+      "updated": "2026-01-25T08:10:57.732Z",
+      "content_sha256": "e3e27ecf27a40bf425df0cb04eb4ce422b15eea143bb70a919af6be515c115ff",
+      "declared_digest": "urn:sha256:4378d6d8572d753b",
+      "computed_digest": "4378d6d8572d753b"
+    },
+    {
+      "index": 8,
+      "title": "Prefabricated Construction Methodologies",
+      "id": "https://raeez.com/prefabricated-construction.html",
+      "published": "2025-08-15T00:00:00Z",
+      "updated": "2026-01-25T08:03:25.185Z",
+      "content_sha256": "d3809b567aca049d6abb3519b171a6264306cf9c7a96534740d758ab88fe5e96",
+      "declared_digest": "urn:sha256:a519103df6d1058c",
+      "computed_digest": "a519103df6d1058c"
+    },
+    {
+      "index": 9,
+      "title": "Archai",
+      "id": "https://raeez.com/archai.html",
+      "published": "2025-07-15T00:00:00Z",
+      "updated": "2026-01-25T08:03:26.172Z",
+      "content_sha256": "027882d6f524d7a16bc1a8585b96c69b0b13609858195b83da42ada6c9804b7e",
+      "declared_digest": "urn:sha256:6bf53e62a9a8b822",
+      "computed_digest": "6bf53e62a9a8b822"
+    },
+    {
+      "index": 10,
+      "title": "Moxie IP Operating System",
+      "id": "https://raeez.com/moxie.html",
+      "published": "2025-04-15T00:00:00Z",
+      "updated": "2026-01-04T03:00:46.428Z",
+      "content_sha256": "df37b286a293cdda3f8bc2fc7bfe958c94f3e731ce27644c4389b928acbd6fa9",
+      "declared_digest": "urn:sha256:f71769f1bb113c16",
+      "computed_digest": "f71769f1bb113c16"
+    }
+  ]
+}

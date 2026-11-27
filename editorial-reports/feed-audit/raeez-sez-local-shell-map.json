@@ -1,0 +1,3916 @@
+{
+  "scope": "Each map is local to one identity-verified exported top-level block. No global class renumbering. Added heading IDs omitted for opening lookup only, then preserved verbatim.",
+  "unmapped_export_openings": [],
+  "ambiguous_export_openings": [
+    {
+      "new_top": 52,
+      "opening": "<span class=\"c7 c64 c70\">",
+      "possibilities": [
+        "<span class=\"c5 c60 c24\">",
+        "<span class=\"c5 c24 c60\">"
+      ]
+    },
+    {
+      "new_top": 52,
+      "opening": "<span class=\"c7 c64 c70\">",
+      "possibilities": [
+        "<span class=\"c5 c60 c24\">",
+        "<span class=\"c5 c24 c60\">"
+      ]
+    }
+  ],
+  "new_clean_inline_nodes": [
+    {
+      "old_top": 31,
+      "new_top": 17,
+      "opening": "<a href=\"https://www.cso.ie/en/media/csoie/census/census1966results/volume1/C_1966_VOL_1_comm.pdf\">"
+    },
+    {
+      "old_top": 38,
+      "new_top": 24,
+      "opening": "<a href=\"https://archive.oireachtas.ie/1986/REPORT_29041986_1.html\">"
+    },
+    {
+      "old_top": 38,
+      "new_top": 24,
+      "opening": "<a href=\"https://www.revenue.ie/ga/rev-100/annual-report/1980/1985.pdf\">"
+    },
+    {
+      "old_top": 38,
+      "new_top": 24,
+      "opening": "<a href=\"https://www.revenue.ie/en/tax-professionals/tdm/income-tax-capital-gains-tax-corporation-tax/part-02/02-02-02-20150529140745.pdf\">"
+    },
+    {
+      "old_top": 44,
+      "new_top": 30,
+      "opening": "<a href=\"https://www.eielectronics.com/history/\">"
+    },
+    {
+      "old_top": 44,
+      "new_top": 30,
+      "opening": "<a href=\"https://archives.assemblee-nationale.fr/2/cri/1963-1964-ordinaire1/057.pdf\">"
+    },
+    {
+      "old_top": 44,
+      "new_top": 30,
+      "opening": "<a href=\"https://www.debeersgroup.com/news-insights/business-market/archive/element-six-announces-100-job-expansion-as-part-of-7-million-investment\">"
+    },
+    {
+      "old_top": 51,
+      "new_top": 37,
+      "opening": "<a href=\"https://enterprise.gov.ie/en/publications/publication-files/focus-on-aerospace-and-aviation.pdf\">"
+    },
+    {
+      "old_top": 60,
+      "new_top": 46,
+      "opening": "<a href=\"https://archive.oireachtas.ie/1992/REPORT_03111992_1.html\">"
+    },
+    {
+      "old_top": 60,
+      "new_top": 46,
+      "opening": "<a href=\"https://www.unido.org/stories/tiny-irish-town-and-chinas-rise-superpower-status\">"
+    },
+    {
+      "old_top": 77,
+      "new_top": 63,
+      "opening": "<a href=\"https://documents1.worldbank.org/curated/en/345471468101654201/pdf/multi-page.pdf\">"
+    },
+    {
+      "old_top": 103,
+      "new_top": 83,
+      "opening": "<a href=\"https://www.imda.gov.sg/-/media/Imda/Files/Inner/About-Us/Newsroom/Media-Releases/2014/0617_smartnation/AnnexA_sn.pdf\">"
+    },
+    {
+      "old_top": 125,
+      "new_top": 103,
+      "opening": "<a href=\"https://www.mof.gov.sg/news-resources/newsroom/ministerial-statement-on-singapore-s-fortitude-budget/\">"
+    },
+    {
+      "old_top": 143,
+      "new_top": 121,
+      "opening": "<a href=\"https://hub.hku.hk/bitstream/10722/236319/1/Content.pdf?accept=1\">"
+    },
+    {
+      "old_top": 148,
+      "new_top": 126,
+      "opening": "<a href=\"https://jr.sz.gov.cn/sjrb/xxgk/ghjh/zxgh/content/post_3171670.html\">"
+    },
+    {
+      "old_top": 148,
+      "new_top": 126,
+      "opening": "<a href=\"https://www.szse.cn/aboutus/research/secuities/documents/t20040106_531175.html\">"
+    },
+    {
+      "old_top": 194,
+      "new_top": 160,
+      "opening": "<a href=\"https://humanities-collections.exeter.ac.uk/dame/files/original/6285d1bcef5628a3cdf9a2ad16564dfdeffadc7b.pdf\">"
+    },
+    {
+      "old_top": 195,
+      "new_top": 161,
+      "opening": "<a href=\"https://humanities-collections.exeter.ac.uk/dame/files/original/a246be78fb9c6ac176a3365bf131422ea7e553ea.pdf\">"
+    },
+    {
+      "old_top": 207,
+      "new_top": 167,
+      "opening": "<a href=\"https://dlp.dubai.gov.ae/Legislation%20Reference/2001/Law%20No.%20%282%29%20of%202001%20Amending%20Law%20No.%20%282%29%20of%201986%20Concerning%20Business%20Activities.html\">"
+    },
+    {
+      "old_top": 207,
+      "new_top": 167,
+      "opening": "<a href=\"https://dlp.dubai.gov.ae/Legislation%20Reference/2021/Law%20No.%20%2819%29%20of%202021%20Amending%20Law%20No.%20%282%29%20of%201986%20Concerning%20Business%20Activities.html\">"
+    },
+    {
+      "old_top": 223,
+      "new_top": 183,
+      "opening": "<a href=\"https://uaqftz.gov.ae/blogs/empowering-entrepreneurs-through-free-zones-in-the-uae\">"
+    },
+    {
+      "old_top": 234,
+      "new_top": 188,
+      "opening": "<a href=\"https://edge.sitecorecloud.io/dubaiintern0078-difcexperie96c5-production-3253/media/project/difcexperiences/difc/difcwebsite/documents/difc_docs/difc-law-no-3-of-2004_2024_updated.pdf\">"
+    },
+    {
+      "old_top": 235,
+      "new_top": 189,
+      "opening": "<a href=\"https://www.difccourts.ae/about/faq/courts-faq\">"
+    },
+    {
+      "old_top": 236,
+      "new_top": 190,
+      "opening": "<a href=\"https://assets.adgm.com/download/assets/AMENDED%2BCourts%2BRegulations%2B2015%2B-%2B17102025%2B%28FINAL%29.pdf/ae7e4a5045b611efbd775aec9993a0bd\">"
+    },
+    {
+      "old_top": 236,
+      "new_top": 190,
+      "opening": "<a href=\"https://assets.adgm.com/download/assets/adgm-guidance-application-of-english-laws.pdf/58871c7eb0a711ef916e5ef481f270ea\">"
+    },
+    {
+      "old_top": 243,
+      "new_top": 197,
+      "opening": "<a href=\"https://www.jafza.ae/resource-centre/downloads/jafza-rules-regulations/\">"
+    },
+    {
+      "old_top": 250,
+      "new_top": 204,
+      "opening": "<a href=\"https://u.ae/en/information-and-services/environment-and-energy/water-and-energy/water-\">"
+    },
+    {
+      "old_top": 251,
+      "new_top": 205,
+      "opening": "<a href=\"https://mediaoffice.ae/en/news/2021/jan/30-01/mohammed-bin-rashid\">"
+    },
+    {
+      "old_top": 266,
+      "new_top": 214,
+      "opening": "<a href=\"https://ppp.worldbank.org/sites/default/files/2022-06/Africas-Power-Infrastructure-2011.pdf\">"
+    },
+    {
+      "old_top": 266,
+      "new_top": 214,
+      "opening": "<a href=\"https://www.enterprisesurveys.org/content/dam/enterprisesurveys/documents/country-profiles/Nigeria-2014.pdf\">"
+    },
+    {
+      "old_top": 266,
+      "new_top": 214,
+      "opening": "<a href=\"https://www.usitc.gov/publications/332/pub4071.pdf\">"
+    },
+    {
+      "old_top": 276,
+      "new_top": 224,
+      "opening": "<a href=\"https://statsmauritius.govmu.org/Documents/Statistics/Digests/BI_Annual_Digest/Bi-Annual_Digest_Jun69.pdf\">"
+    },
+    {
+      "old_top": 277,
+      "new_top": 225,
+      "opening": "<a href=\"https://ode.govmu.org/population-n-vital-stats\">"
+    },
+    {
+      "old_top": 298,
+      "new_top": 240,
+      "opening": "<a href=\"https://lfzdc.org/signing-of-lfzdc-concession-agreement/\">"
+    },
+    {
+      "old_top": 298,
+      "new_top": 240,
+      "opening": "<a href=\"https://www.lekkizone.com.ng/quadrants/\">"
+    },
+    {
+      "old_top": 314,
+      "new_top": 250,
+      "opening": "<a href=\"https://bhr.stern.nyu.edu/wp-content/uploads/2024/02/NYUEthiopia_ONLINEREVISEDJUNE61.pdf\">"
+    },
+    {
+      "old_top": 321,
+      "new_top": 257,
+      "opening": "<a href=\"https://ipp.unido.org/sites/default/files/knowledge/2020-11/Industrial%20park%20development%20in%20Ethiopia%20case%20study%20report.pdf\">"
+    },
+    {
+      "old_top": 1804,
+      "new_top": 481,
+      "opening": "<a href=\"https://academic.oup.com/book/11183\">"
+    },
+    {
+      "old_top": 1804,
+      "new_top": 481,
+      "opening": "<em>"
+    },
+    {
+      "old_top": 1810,
+      "new_top": 503,
+      "opening": "<a href=\"https://www.aeaweb.org/issues/327\">"
+    },
+    {
+      "old_top": 1810,
+      "new_top": 503,
+      "opening": "<em>"
+    },
+    {
+      "old_top": 1828,
+      "new_top": 505,
+      "opening": "<a href=\"https://doi.org/10.35188/UNU-WIDER/2017/239-7\">"
+    }
+  ],
+  "records": [
+    {
+      "old_path": [
+        24
+      ],
+      "new_path": [
+        10
+      ],
+      "opening_map": {
+        "<h2 class=\"c18\">": "<h2 class=\"c49\">",
+        "<span class=\"c73 c2 c70 c79\">": "<span class=\"c30 c2\">"
+      }
+    },
+    {
+      "old_path": [
+        25
+      ],
+      "new_path": [
+        11
+      ],
+      "opening_map": {
+        "<h3 class=\"c32\">": "<h3 class=\"c14\">",
+        "<span class=\"c22 c2\">": "<span class=\"c10 c2\">"
+      }
+    },
+    {
+      "old_path": [
+        27
+      ],
+      "new_path": [
+        13
+      ],
+      "opening_map": {
+        "<h4 class=\"c14\">": "<h4 class=\"c17\">",
+        "<span class=\"c10 c7\">": "<span class=\"c3 c5\">"
+      }
+    },
+    {
+      "old_path": [
+        28
+      ],
+      "new_path": [
+        14
+      ],
+      "opening_map": {
+        "<p class=\"c0\">": "<p class=\"c0\">",
+        "<span class=\"c1\">": "<span class=\"c3 c2\">"
+      }
+    },
+    {
+      "old_path": [
+        29
+      ],
+      "new_path": [
+        15
+      ],
+      "opening_map": {
+        "<p class=\"c0\">": "<p class=\"c0\">",
+        "<span class=\"c1\">": "<span class=\"c3 c2\">"
+      }
+    },
+    {
+      "old_path": [
+        30
+      ],
+      "new_path": [
+        16
+      ],
+      "opening_map": {
+        "<p class=\"c0\">": "<p class=\"c0\">",
+        "<span class=\"c1\">": "<span class=\"c3 c2\">"
+      }
+    },
+    {
+      "old_path": [
+        31
+      ],
+      "new_path": [
+        17
+      ],
+      "opening_map": {
+        "<p class=\"c0\">": "<p class=\"c0\">",
+        "<span class=\"c1\">": "<span class=\"c3 c2\">"
+      }
+    },
+    {
+      "old_path": [
+        32
+      ],
+      "new_path": [
+        18
+      ],
+      "opening_map": {
+        "<p class=\"c0\">": "<p class=\"c0\">",
+        "<span class=\"c1\">": "<span class=\"c3 c2\">"
+      }
+    },
+    {
+      "old_path": [
+        33
+      ],
+      "new_path": [
+        19
+      ],
+      "opening_map": {
+        "<h4 class=\"c14\">": "<h4 class=\"c17\">",
+        "<span class=\"c10 c7\">": "<span class=\"c3 c5\">"
+      }
+    },
+    {
+      "old_path": [
+        34
+      ],
+      "new_path": [
+        20
+      ],
+      "opening_map": {
+        "<p class=\"c0\">": "<p class=\"c0\">",
+        "<span class=\"c1\">": "<span class=\"c3 c2\">"
+      }
+    },
+    {
+      "old_path": [
+        35
+      ],
+      "new_path": [
+        21
+      ],
+      "opening_map": {
+        "<p class=\"c0\">": "<p class=\"c0\">",
+        "<span class=\"c1\">": "<span class=\"c3 c2\">"
+      }
+    },
+    {
+      "old_path": [
+        36
+      ],
+      "new_path": [
+        22
+      ],
+      "opening_map": {
+        "<p class=\"c0\">": "<p class=\"c0\">",
+        "<span class=\"c1\">": "<span class=\"c3 c2\">"
+      }
+    },
+    {
+      "old_path": [
+        37
+      ],
+      "new_path": [
+        23
+      ],
+      "opening_map": {
+        "<p class=\"c0\">": "<p class=\"c0\">",
+        "<span class=\"c1\">": "<span class=\"c3 c2\">"
+      }
+    },
+    {
+      "old_path": [
+        38
+      ],
+      "new_path": [
+        24
+      ],
+      "opening_map": {
+        "<p class=\"c0\">": "<p class=\"c0\">",
+        "<span class=\"c1\">": "<span class=\"c3 c2\">"
+      }
+    },
+    {
+      "old_path": [
+        39
+      ],
+      "new_path": [
+        25
+      ],
+      "opening_map": {
+        "<p class=\"c0\">": "<p class=\"c0\">",
+        "<span class=\"c1\">": "<span class=\"c3 c2\">"
+      }
+    },
+    {
+      "old_path": [
+        40
+      ],
+      "new_path": [
+        26
+      ],
+      "opening_map": {
+        "<h4 class=\"c14\">": "<h4 class=\"c17\">",
+        "<span class=\"c10 c7\">": "<span class=\"c3 c5\">"
+      }
+    },
+    {
+      "old_path": [
+        41
+      ],
+      "new_path": [
+        27
+      ],
+      "opening_map": {
+        "<p class=\"c0\">": "<p class=\"c0\">",
+        "<span class=\"c2\">": "<span class=\"c2\">",
+        "<sup>": "<sup>",
+        "<a href=\"#cmnt4\" id=\"cmnt_ref4\">": "<a href=\"#cmnt4\" id=\"cmnt_ref4\">"
+      }
+    },
+    {
+      "old_path": [
+        42
+      ],
+      "new_path": [
+        28
+      ],
+      "opening_map": {
+        "<p class=\"c0\">": "<p class=\"c0\">",
+        "<span class=\"c1\">": "<span class=\"c3 c2\">"
+      }
+    },
+    {
+      "old_path": [
+        43
+      ],
+      "new_path": [
+        29
+      ],
+      "opening_map": {
+        "<p class=\"c0\">": "<p class=\"c0\">",
+        "<span class=\"c1\">": "<span class=\"c3 c2\">"
+      }
+    },
+    {
+      "old_path": [
+        44
+      ],
+      "new_path": [
+        30
+      ],
+      "opening_map": {
+        "<p class=\"c0\">": "<p class=\"c0\">",
+        "<span class=\"c1\">": "<span class=\"c3 c2\">"
+      }
+    },
+    {
+      "old_path": [
+        45
+      ],
+      "new_path": [
+        31
+      ],
+      "opening_map": {
+        "<p class=\"c0\">": "<p class=\"c0\">",
+        "<span class=\"c1\">": "<span class=\"c3 c2\">"
+      }
+    },
+    {
+      "old_path": [
+        46
+      ],
+      "new_path": [
+        32
+      ],
+      "opening_map": {
+        "<h4 class=\"c14\">": "<h4 class=\"c17\">",
+        "<span class=\"c10 c7\">": "<span class=\"c3 c5\">"
+      }
+    },
+    {
+      "old_path": [
+        47
+      ],
+      "new_path": [
+        33
+      ],
+      "opening_map": {
+        "<p class=\"c0\">": "<p class=\"c0\">",
+        "<span class=\"c1\">": "<span class=\"c3 c2\">"
+      }
+    },
+    {
+      "old_path": [
+        48
+      ],
+      "new_path": [
+        34
+      ],
+      "opening_map": {
+        "<p class=\"c0\">": "<p class=\"c0\">",
+        "<span class=\"c2\">": "<span class=\"c2\">",
+        "<sup>": "<sup>",
+        "<a href=\"#cmnt5\" id=\"cmnt_ref5\">": "<a href=\"#cmnt5\" id=\"cmnt_ref5\">",
+        "<span class=\"c1\">": "<span class=\"c3 c2\">"
+      }
+    },
+    {
+      "old_path": [
+        49
+      ],
+      "new_path": [
+        35
+      ],
+      "opening_map": {
+        "<p class=\"c0\">": "<p class=\"c0\">",
+        "<span class=\"c1\">": "<span class=\"c3 c2\">"
+      }
+    },
+    {
+      "old_path": [
+        50
+      ],
+      "new_path": [
+        36
+      ],
+      "opening_map": {
+        "<p class=\"c0\">": "<p class=\"c0\">",
+        "<span class=\"c1\">": "<span class=\"c3 c2\">"
+      }
+    },
+    {
+      "old_path": [
+        51
+      ],
+      "new_path": [
+        37
+      ],
+      "opening_map": {
+        "<p class=\"c0\">": "<p class=\"c0\">",
+        "<span class=\"c1\">": "<span class=\"c3 c2\">"
+      }
+    },
+    {
+      "old_path": [
+        52
+      ],
+      "new_path": [
+        38
+      ],
+      "opening_map": {
+        "<h4 class=\"c14\">": "<h4 class=\"c17\">",
+        "<span class=\"c10 c7\">": "<span class=\"c3 c5\">"
+      }
+    },
+    {
+      "old_path": [
+        53
+      ],
+      "new_path": [
+        39
+      ],
+      "opening_map": {
+        "<p class=\"c0\">": "<p class=\"c0\">",
+        "<span class=\"c1\">": "<span class=\"c3 c2\">"
+      }
+    },
+    {
+      "old_path": [
+        54
+      ],
+      "new_path": [
+        40
+      ],
+      "opening_map": {
+        "<p class=\"c0\">": "<p class=\"c0\">",
+        "<span class=\"c2\">": "<span class=\"c2\">",
+        "<span class=\"c1\">": "<span class=\"c3 c2\">"
+      }
+    },
+    {
+      "old_path": [
+        55
+      ],
+      "new_path": [
+        41
+      ],
+      "opening_map": {
+        "<p class=\"c0\">": "<p class=\"c0\">",
+        "<span class=\"c2\">": "<span class=\"c2\">",
+        "<sup>": "<sup>",
+        "<a href=\"#cmnt6\" id=\"cmnt_ref6\">": "<a href=\"#cmnt6\" id=\"cmnt_ref6\">"
+      }
+    },
+    {
+      "old_path": [
+        56
+      ],
+      "new_path": [
+        42
+      ],
+      "opening_map": {
+        "<p class=\"c0\">": "<p class=\"c0\">",
+        "<span class=\"c1\">": "<span class=\"c3 c2\">"
+      }
+    },
+    {
+      "old_path": [
+        57
+      ],
+      "new_path": [
+        43
+      ],
+      "opening_map": {
+        "<p class=\"c0\">": "<p class=\"c0\">",
+        "<span class=\"c2\">": "<span class=\"c2\">",
+        "<span class=\"c1\">": "<span class=\"c3 c2\">"
+      }
+    },
+    {
+      "old_path": [
+        58
+      ],
+      "new_path": [
+        44
+      ],
+      "opening_map": {
+        "<p class=\"c0\">": "<p class=\"c0\">",
+        "<span class=\"c1\">": "<span class=\"c3 c2\">"
+      }
+    },
+    {
+      "old_path": [
+        59
+      ],
+      "new_path": [
+        45
+      ],
+      "opening_map": {
+        "<p class=\"c0\">": "<p class=\"c0\">",
+        "<span class=\"c1\">": "<span class=\"c3 c2\">"
+      }
+    },
+    {
+      "old_path": [
+        60
+      ],
+      "new_path": [
+        46
+      ],
+      "opening_map": {
+        "<p class=\"c0\">": "<p class=\"c0\">",
+        "<span class=\"c2\">": "<span class=\"c2\">",
+        "<sup>": "<sup>",
+        "<a href=\"#cmnt7\" id=\"cmnt_ref7\">": "<a href=\"#cmnt7\" id=\"cmnt_ref7\">",
+        "<span class=\"c1\">": "<span class=\"c3 c2\">"
+      }
+    },
+    {
+      "old_path": [
+        61
+      ],
+      "new_path": [
+        47
+      ],
+      "opening_map": {
+        "<p class=\"c0\">": "<p class=\"c0\">",
+        "<span class=\"c1\">": "<span class=\"c3 c2\">"
+      }
+    },
+    {
+      "old_path": [
+        62
+      ],
+      "new_path": [
+        48
+      ],
+      "opening_map": {
+        "<h4 class=\"c32\">": "<h4 class=\"c14\">",
+        "<span class=\"c57 c2\">": "<span class=\"c21 c2\">"
+      }
+    },
+    {
+      "old_path": [
+        63
+      ],
+      "new_path": [
+        49
+      ],
+      "opening_map": {
+        "<p class=\"c0\">": "<p class=\"c0\">",
+        "<span class=\"c1\">": "<span class=\"c3 c2\">"
+      }
+    },
+    {
+      "old_path": [
+        64
+      ],
+      "new_path": [
+        50
+      ],
+      "opening_map": {
+        "<p class=\"c0\">": "<p class=\"c0\">",
+        "<span class=\"c1\">": "<span class=\"c3 c2\">"
+      }
+    },
+    {
+      "old_path": [
+        65
+      ],
+      "new_path": [
+        51
+      ],
+      "opening_map": {
+        "<p class=\"c0\">": "<p class=\"c0\">",
+        "<span class=\"c2\">": "<span class=\"c2\">"
+      }
+    },
+    {
+      "old_path": [
+        66
+      ],
+      "new_path": [
+        52
+      ],
+      "opening_map": {
+        "<h3 class=\"c32\">": "<h3 class=\"c14\">",
+        "<br>": "<br>",
+        "<sup>": "<sup>",
+        "<a href=\"#cmnt8\" id=\"cmnt_ref8\">": "<a href=\"#cmnt8\" id=\"cmnt_ref8\">"
+      }
+    },
+    {
+      "old_path": [
+        67
+      ],
+      "new_path": [
+        53
+      ],
+      "opening_map": {
+        "<h4 class=\"c14\">": "<h4 class=\"c17\">",
+        "<span class=\"c10 c7\">": "<span class=\"c3 c5\">"
+      }
+    },
+    {
+      "old_path": [
+        68
+      ],
+      "new_path": [
+        54
+      ],
+      "opening_map": {
+        "<p class=\"c0\">": "<p class=\"c0\">",
+        "<span class=\"c1\">": "<span class=\"c3 c2\">"
+      }
+    },
+    {
+      "old_path": [
+        69
+      ],
+      "new_path": [
+        55
+      ],
+      "opening_map": {
+        "<p class=\"c0\">": "<p class=\"c0\">",
+        "<span class=\"c1\">": "<span class=\"c3 c2\">"
+      }
+    },
+    {
+      "old_path": [
+        70
+      ],
+      "new_path": [
+        56
+      ],
+      "opening_map": {
+        "<p class=\"c0\">": "<p class=\"c0\">",
+        "<span class=\"c1\">": "<span class=\"c3 c2\">"
+      }
+    },
+    {
+      "old_path": [
+        71
+      ],
+      "new_path": [
+        57
+      ],
+      "opening_map": {
+        "<p class=\"c0\">": "<p class=\"c0\">",
+        "<span class=\"c1\">": "<span class=\"c3 c2\">"
+      }
+    },
+    {
+      "old_path": [
+        72
+      ],
+      "new_path": [
+        58
+      ],
+      "opening_map": {
+        "<p class=\"c0\">": "<p class=\"c0\">",
+        "<span class=\"c1\">": "<span class=\"c3 c2\">"
+      }
+    },
+    {
+      "old_path": [
+        73
+      ],
+      "new_path": [
+        59
+      ],
+      "opening_map": {
+        "<p class=\"c0\">": "<p class=\"c0\">",
+        "<span class=\"c1\">": "<span class=\"c3 c2\">"
+      }
+    },
+    {
+      "old_path": [
+        74
+      ],
+      "new_path": [
+        60
+      ],
+      "opening_map": {
+        "<h4 class=\"c14\">": "<h4 class=\"c17\">",
+        "<span class=\"c10 c7\">": "<span class=\"c3 c5\">"
+      }
+    },
+    {
+      "old_path": [
+        75
+      ],
+      "new_path": [
+        61
+      ],
+      "opening_map": {
+        "<p class=\"c0\">": "<p class=\"c0\">",
+        "<span class=\"c1\">": "<span class=\"c3 c2\">"
+      }
+    },
+    {
+      "old_path": [
+        76
+      ],
+      "new_path": [
+        62
+      ],
+      "opening_map": {
+        "<p class=\"c0\">": "<p class=\"c0\">",
+        "<span class=\"c1\">": "<span class=\"c3 c2\">"
+      }
+    },
+    {
+      "old_path": [
+        77
+      ],
+      "new_path": [
+        63
+      ],
+      "opening_map": {
+        "<p class=\"c0\">": "<p class=\"c0\">",
+        "<span class=\"c1\">": "<span class=\"c3 c2\">"
+      }
+    },
+    {
+      "old_path": [
+        78
+      ],
+      "new_path": [
+        64
+      ],
+      "opening_map": {
+        "<p class=\"c0\">": "<p class=\"c0\">",
+        "<span class=\"c1\">": "<span class=\"c3 c2\">"
+      }
+    },
+    {
+      "old_path": [
+        79
+      ],
+      "new_path": [
+        65
+      ],
+      "opening_map": {
+        "<p class=\"c0\">": "<p class=\"c0\">",
+        "<span class=\"c1\">": "<span class=\"c3 c2\">"
+      }
+    },
+    {
+      "old_path": [
+        80
+      ],
+      "new_path": [
+        66
+      ],
+      "opening_map": {
+        "<p class=\"c0\">": "<p class=\"c0\">",
+        "<span class=\"c1\">": "<span class=\"c3 c2\">"
+      }
+    },
+    {
+      "old_path": [
+        89
+      ],
+      "new_path": [
+        69
+      ],
+      "opening_map": {
+        "<h4 class=\"c14\">": "<h4 class=\"c17\">",
+        "<span class=\"c10 c7\">": "<span class=\"c3 c5\">"
+      }
+    },
+    {
+      "old_path": [
+        90
+      ],
+      "new_path": [
+        70
+      ],
+      "opening_map": {
+        "<p class=\"c0\">": "<p class=\"c0\">",
+        "<span class=\"c1\">": "<span class=\"c3 c2\">"
+      }
+    },
+    {
+      "old_path": [
+        91
+      ],
+      "new_path": [
+        71
+      ],
+      "opening_map": {
+        "<p class=\"c0\">": "<p class=\"c0\">",
+        "<span class=\"c1\">": "<span class=\"c3 c2\">"
+      }
+    },
+    {
+      "old_path": [
+        92
+      ],
+      "new_path": [
+        72
+      ],
+      "opening_map": {
+        "<p class=\"c0\">": "<p class=\"c0\">",
+        "<span class=\"c1\">": "<span class=\"c3 c2\">"
+      }
+    },
+    {
+      "old_path": [
+        93
+      ],
+      "new_path": [
+        73
+      ],
+      "opening_map": {
+        "<p class=\"c0\">": "<p class=\"c0\">",
+        "<span class=\"c1\">": "<span class=\"c3 c2\">"
+      }
+    },
+    {
+      "old_path": [
+        94
+      ],
+      "new_path": [
+        74
+      ],
+      "opening_map": {
+        "<p class=\"c0\">": "<p class=\"c0\">",
+        "<span class=\"c2\">": "<span class=\"c2\">",
+        "<sup>": "<sup>",
+        "<a href=\"#cmnt11\" id=\"cmnt_ref11\">": "<a href=\"#cmnt11\" id=\"cmnt_ref11\">",
+        "<span class=\"c1\">": "<span class=\"c3 c2\">"
+      }
+    },
+    {
+      "old_path": [
+        95
+      ],
+      "new_path": [
+        75
+      ],
+      "opening_map": {
+        "<p class=\"c0\">": "<p class=\"c0\">",
+        "<span class=\"c1\">": "<span class=\"c3 c2\">"
+      }
+    },
+    {
+      "old_path": [
+        96
+      ],
+      "new_path": [
+        76
+      ],
+      "opening_map": {
+        "<p class=\"c0\">": "<p class=\"c0\">",
+        "<span class=\"c1\">": "<span class=\"c3 c2\">"
+      }
+    },
+    {
+      "old_path": [
+        97
+      ],
+      "new_path": [
+        77
+      ],
+      "opening_map": {
+        "<p class=\"c0\">": "<p class=\"c0\">",
+        "<span class=\"c1\">": "<span class=\"c3 c2\">"
+      }
+    },
+    {
+      "old_path": [
+        98
+      ],
+      "new_path": [
+        78
+      ],
+      "opening_map": {
+        "<h4 class=\"c14\">": "<h4 class=\"c17\">",
+        "<span class=\"c10 c7\">": "<span class=\"c3 c5\">"
+      }
+    },
+    {
+      "old_path": [
+        99
+      ],
+      "new_path": [
+        79
+      ],
+      "opening_map": {
+        "<p class=\"c0\">": "<p class=\"c0\">",
+        "<span class=\"c1\">": "<span class=\"c3 c2\">"
+      }
+    },
+    {
+      "old_path": [
+        100
+      ],
+      "new_path": [
+        80
+      ],
+      "opening_map": {
+        "<p class=\"c0\">": "<p class=\"c0\">",
+        "<span class=\"c1\">": "<span class=\"c3 c2\">"
+      }
+    },
+    {
+      "old_path": [
+        101
+      ],
+      "new_path": [
+        81
+      ],
+      "opening_map": {
+        "<p class=\"c0\">": "<p class=\"c0\">",
+        "<span class=\"c1\">": "<span class=\"c3 c2\">"
+      }
+    },
+    {
+      "old_path": [
+        102
+      ],
+      "new_path": [
+        82
+      ],
+      "opening_map": {
+        "<p class=\"c0\">": "<p class=\"c0\">",
+        "<span class=\"c1\">": "<span class=\"c3 c2\">"
+      }
+    },
+    {
+      "old_path": [
+        103
+      ],
+      "new_path": [
+        83
+      ],
+      "opening_map": {
+        "<p class=\"c0\">": "<p class=\"c0\">",
+        "<span class=\"c1\">": "<span class=\"c3 c2\">"
+      }
+    },
+    {
+      "old_path": [
+        104
+      ],
+      "new_path": [
+        84
+      ],
+      "opening_map": {
+        "<p class=\"c0\">": "<p class=\"c0\">",
+        "<span class=\"c1\">": "<span class=\"c3 c2\">"
+      }
+    },
+    {
+      "old_path": [
+        105
+      ],
+      "new_path": [
+        85
+      ],
+      "opening_map": {
+        "<p class=\"c0\">": "<p class=\"c0\">",
+        "<span class=\"c1\">": "<span class=\"c3 c2\">"
+      }
+    },
+    {
+      "old_path": [
+        106
+      ],
+      "new_path": [
+        86
+      ],
+      "opening_map": {
+        "<p class=\"c0\">": "<p class=\"c0\">",
+        "<span class=\"c1\">": "<span class=\"c3 c2\">"
+      }
+    },
+    {
+      "old_path": [
+        83
+      ],
+      "new_path": [
+        89
+      ],
+      "opening_map": {
+        "<p class=\"c0\">": "<p class=\"c0\">",
+        "<span class=\"c7\">": "<span class=\"c5\">",
+        "<sup>": "<sup>",
+        "<a href=\"#cmnt9\" id=\"cmnt_ref9\">": "<a href=\"#cmnt9\" id=\"cmnt_ref9\">",
+        "<span class=\"c10 c7\">": "<span class=\"c3 c5\">"
+      }
+    },
+    {
+      "old_path": [
+        84
+      ],
+      "new_path": [
+        90
+      ],
+      "opening_map": {
+        "<p class=\"c0\">": "<p class=\"c0\">",
+        "<span class=\"c1\">": "<span class=\"c3 c2\">"
+      }
+    },
+    {
+      "old_path": [
+        85
+      ],
+      "new_path": [
+        91
+      ],
+      "opening_map": {
+        "<p class=\"c0\">": "<p class=\"c0\">",
+        "<span class=\"c2\">": "<span class=\"c2\">",
+        "<sup>": "<sup>",
+        "<a href=\"#cmnt10\" id=\"cmnt_ref10\">": "<a href=\"#cmnt10\" id=\"cmnt_ref10\">",
+        "<span class=\"c1\">": "<span class=\"c3 c2\">"
+      }
+    },
+    {
+      "old_path": [
+        114
+      ],
+      "new_path": [
+        92
+      ],
+      "opening_map": {
+        "<h4 class=\"c32\">": "<h4 class=\"c14\">",
+        "<span class=\"c57 c2\">": "<span class=\"c21 c2\">"
+      }
+    },
+    {
+      "old_path": [
+        115
+      ],
+      "new_path": [
+        93
+      ],
+      "opening_map": {
+        "<p class=\"c0\">": "<p class=\"c0\">",
+        "<span class=\"c1\">": "<span class=\"c3 c2\">"
+      }
+    },
+    {
+      "old_path": [
+        116
+      ],
+      "new_path": [
+        94
+      ],
+      "opening_map": {
+        "<p class=\"c0\">": "<p class=\"c0\">",
+        "<span class=\"c1\">": "<span class=\"c3 c2\">"
+      }
+    },
+    {
+      "old_path": [
+        117
+      ],
+      "new_path": [
+        95
+      ],
+      "opening_map": {
+        "<p class=\"c0\">": "<p class=\"c0\">",
+        "<span class=\"c1\">": "<span class=\"c3 c2\">"
+      }
+    },
+    {
+      "old_path": [
+        118
+      ],
+      "new_path": [
+        96
+      ],
+      "opening_map": {
+        "<p class=\"c0\">": "<p class=\"c0\">",
+        "<span class=\"c1\">": "<span class=\"c3 c2\">"
+      }
+    },
+    {
+      "old_path": [
+        121
+      ],
+      "new_path": [
+        99
+      ],
+      "opening_map": {
+        "<h4 class=\"c14\">": "<h4 class=\"c17\">",
+        "<span class=\"c10 c7\">": "<span class=\"c3 c5\">"
+      }
+    },
+    {
+      "old_path": [
+        122
+      ],
+      "new_path": [
+        100
+      ],
+      "opening_map": {
+        "<p class=\"c0\">": "<p class=\"c0\">",
+        "<span class=\"c1\">": "<span class=\"c3 c2\">"
+      }
+    },
+    {
+      "old_path": [
+        123
+      ],
+      "new_path": [
+        101
+      ],
+      "opening_map": {
+        "<p class=\"c0\">": "<p class=\"c0\">",
+        "<span class=\"c1\">": "<span class=\"c3 c2\">"
+      }
+    },
+    {
+      "old_path": [
+        124
+      ],
+      "new_path": [
+        102
+      ],
+      "opening_map": {
+        "<p class=\"c0\">": "<p class=\"c0\">",
+        "<span class=\"c1\">": "<span class=\"c3 c2\">"
+      }
+    },
+    {
+      "old_path": [
+        125
+      ],
+      "new_path": [
+        103
+      ],
+      "opening_map": {
+        "<p class=\"c0\">": "<p class=\"c0\">",
+        "<span class=\"c1\">": "<span class=\"c3 c2\">"
+      }
+    },
+    {
+      "old_path": [
+        126
+      ],
+      "new_path": [
+        104
+      ],
+      "opening_map": {
+        "<p class=\"c0\">": "<p class=\"c0\">",
+        "<span class=\"c1\">": "<span class=\"c3 c2\">"
+      }
+    },
+    {
+      "old_path": [
+        127
+      ],
+      "new_path": [
+        105
+      ],
+      "opening_map": {
+        "<p class=\"c0\">": "<p class=\"c0\">",
+        "<span class=\"c1\">": "<span class=\"c3 c2\">"
+      }
+    },
+    {
+      "old_path": [
+        128
+      ],
+      "new_path": [
+        106
+      ],
+      "opening_map": {
+        "<h3 class=\"c32\">": "<h3 class=\"c14\">",
+        "<span class=\"c7 c64 c70\">": "<span class=\"c5 c60 c24\">",
+        "<sup>": "<sup>",
+        "<a href=\"#cmnt12\" id=\"cmnt_ref12\">": "<a href=\"#cmnt12\" id=\"cmnt_ref12\">"
+      }
+    },
+    {
+      "old_path": [
+        129
+      ],
+      "new_path": [
+        107
+      ],
+      "opening_map": {
+        "<h4 class=\"c14\">": "<h4 class=\"c17\">",
+        "<span class=\"c10 c7\">": "<span class=\"c3 c5\">"
+      }
+    },
+    {
+      "old_path": [
+        130
+      ],
+      "new_path": [
+        108
+      ],
+      "opening_map": {
+        "<p class=\"c0\">": "<p class=\"c0\">",
+        "<span class=\"c1\">": "<span class=\"c3 c2\">"
+      }
+    },
+    {
+      "old_path": [
+        131
+      ],
+      "new_path": [
+        109
+      ],
+      "opening_map": {
+        "<p class=\"c0\">": "<p class=\"c0\">",
+        "<span class=\"c1\">": "<span class=\"c3 c2\">"
+      }
+    },
+    {
+      "old_path": [
+        132
+      ],
+      "new_path": [
+        110
+      ],
+      "opening_map": {
+        "<p class=\"c0\">": "<p class=\"c0\">",
+        "<span class=\"c2\">": "<span class=\"c2\">",
+        "<sup>": "<sup>",
+        "<a href=\"#cmnt13\" id=\"cmnt_ref13\">": "<a href=\"#cmnt13\" id=\"cmnt_ref13\">"
+      }
+    },
+    {
+      "old_path": [
+        133
+      ],
+      "new_path": [
+        111
+      ],
+      "opening_map": {
+        "<p class=\"c0\">": "<p class=\"c0\">",
+        "<span class=\"c1\">": "<span class=\"c3 c2\">"
+      }
+    },
+    {
+      "old_path": [
+        134
+      ],
+      "new_path": [
+        112
+      ],
+      "opening_map": {
+        "<p class=\"c0\">": "<p class=\"c0\">",
+        "<span class=\"c1\">": "<span class=\"c3 c2\">"
+      }
+    },
+    {
+      "old_path": [
+        135
+      ],
+      "new_path": [
+        113
+      ],
+      "opening_map": {
+        "<p class=\"c0\">": "<p class=\"c0\">",
+        "<span class=\"c1\">": "<span class=\"c3 c2\">"
+      }
+    },
+    {
+      "old_path": [
+        136
+      ],
+      "new_path": [
+        114
+      ],
+      "opening_map": {
+        "<p class=\"c0\">": "<p class=\"c0\">",
+        "<span class=\"c1\">": "<span class=\"c3 c2\">"
+      }
+    },
+    {
+      "old_path": [
+        137
+      ],
+      "new_path": [
+        115
+      ],
+      "opening_map": {
+        "<h4 class=\"c32\">": "<h4 class=\"c14\">",
+        "<span class=\"c57 c2\">": "<span class=\"c21 c2\">"
+      }
+    },
+    {
+      "old_path": [
+        138
+      ],
+      "new_path": [
+        116
+      ],
+      "opening_map": {
+        "<p class=\"c0\">": "<p class=\"c0\">",
+        "<span class=\"c1\">": "<span class=\"c3 c2\">"
+      }
+    },
+    {
+      "old_path": [
+        139
+      ],
+      "new_path": [
+        117
+      ],
+      "opening_map": {
+        "<p class=\"c0\">": "<p class=\"c0\">",
+        "<span class=\"c1\">": "<span class=\"c3 c2\">"
+      }
+    },
+    {
+      "old_path": [
+        140
+      ],
+      "new_path": [
+        118
+      ],
+      "opening_map": {
+        "<p class=\"c0\">": "<p class=\"c0\">",
+        "<span class=\"c1\">": "<span class=\"c3 c2\">"
+      }
+    },
+    {
+      "old_path": [
+        141
+      ],
+      "new_path": [
+        119
+      ],
+      "opening_map": {
+        "<p class=\"c0\">": "<p class=\"c0\">",
+        "<span class=\"c1\">": "<span class=\"c3 c2\">"
+      }
+    },
+    {
+      "old_path": [
+        142
+      ],
+      "new_path": [
+        120
+      ],
+      "opening_map": {
+        "<h4 class=\"c14\">": "<h4 class=\"c17\">",
+        "<span class=\"c10 c7\">": "<span class=\"c3 c5\">"
+      }
+    },
+    {
+      "old_path": [
+        143
+      ],
+      "new_path": [
+        121
+      ],
+      "opening_map": {
+        "<p class=\"c0\">": "<p class=\"c0\">",
+        "<span class=\"c1\">": "<span class=\"c3 c2\">"
+      }
+    },
+    {
+      "old_path": [
+        144
+      ],
+      "new_path": [
+        122
+      ],
+      "opening_map": {
+        "<p class=\"c0\">": "<p class=\"c0\">",
+        "<span class=\"c1\">": "<span class=\"c3 c2\">"
+      }
+    },
+    {
+      "old_path": [
+        145
+      ],
+      "new_path": [
+        123
+      ],
+      "opening_map": {
+        "<p class=\"c0\">": "<p class=\"c0\">",
+        "<span class=\"c2\">": "<span class=\"c2\">",
+        "<sup>": "<sup>",
+        "<a href=\"#cmnt14\" id=\"cmnt_ref14\">": "<a href=\"#cmnt14\" id=\"cmnt_ref14\">",
+        "<span class=\"c1\">": "<span class=\"c3 c2\">"
+      }
+    },
+    {
+      "old_path": [
+        146
+      ],
+      "new_path": [
+        124
+      ],
+      "opening_map": {
+        "<p class=\"c0\">": "<p class=\"c0\">",
+        "<span class=\"c1\">": "<span class=\"c3 c2\">"
+      }
+    },
+    {
+      "old_path": [
+        147
+      ],
+      "new_path": [
+        125
+      ],
+      "opening_map": {
+        "<p class=\"c0\">": "<p class=\"c0\">",
+        "<span class=\"c1\">": "<span class=\"c3 c2\">"
+      }
+    },
+    {
+      "old_path": [
+        148
+      ],
+      "new_path": [
+        126
+      ],
+      "opening_map": {
+        "<p class=\"c0\">": "<p class=\"c0\">",
+        "<span class=\"c1\">": "<span class=\"c3 c2\">"
+      }
+    },
+    {
+      "old_path": [
+        157
+      ],
+      "new_path": [
+        129
+      ],
+      "opening_map": {
+        "<h4 class=\"c14\">": "<h4 class=\"c17\">",
+        "<span class=\"c7 c12\">": "<span class=\"c5 c65 c60\">",
+        "<sup>": "<sup>",
+        "<a href=\"#cmnt17\" id=\"cmnt_ref17\">": "<a href=\"#cmnt17\" id=\"cmnt_ref17\">"
+      }
+    },
+    {
+      "old_path": [
+        158
+      ],
+      "new_path": [
+        130
+      ],
+      "opening_map": {
+        "<p class=\"c0\">": "<p class=\"c0\">",
+        "<span class=\"c2\">": "<span class=\"c2\">",
+        "<span class=\"c1\">": "<span class=\"c3 c2\">"
+      }
+    },
+    {
+      "old_path": [
+        159
+      ],
+      "new_path": [
+        131
+      ],
+      "opening_map": {
+        "<p class=\"c0\">": "<p class=\"c0\">",
+        "<span class=\"c1\">": "<span class=\"c3 c2\">"
+      }
+    },
+    {
+      "old_path": [
+        160
+      ],
+      "new_path": [
+        132
+      ],
+      "opening_map": {
+        "<p class=\"c0\">": "<p class=\"c0\">",
+        "<span class=\"c1\">": "<span class=\"c3 c2\">"
+      }
+    },
+    {
+      "old_path": [
+        161
+      ],
+      "new_path": [
+        133
+      ],
+      "opening_map": {
+        "<p class=\"c0\">": "<p class=\"c0\">",
+        "<span class=\"c1\">": "<span class=\"c3 c2\">"
+      }
+    },
+    {
+      "old_path": [
+        162
+      ],
+      "new_path": [
+        134
+      ],
+      "opening_map": {
+        "<p class=\"c0\">": "<p class=\"c0\">",
+        "<span class=\"c1\">": "<span class=\"c2 c3\">"
+      }
+    },
+    {
+      "old_path": [
+        163
+      ],
+      "new_path": [
+        135
+      ],
+      "opening_map": {
+        "<p class=\"c0\">": "<p class=\"c0\">",
+        "<span class=\"c1\">": "<span class=\"c3 c2\">"
+      }
+    },
+    {
+      "old_path": [
+        164
+      ],
+      "new_path": [
+        136
+      ],
+      "opening_map": {
+        "<h4 class=\"c14\">": "<h4 class=\"c17\">",
+        "<span class=\"c10 c7\">": "<span class=\"c3 c5\">"
+      }
+    },
+    {
+      "old_path": [
+        165
+      ],
+      "new_path": [
+        137
+      ],
+      "opening_map": {
+        "<p class=\"c0\">": "<p class=\"c0\">",
+        "<span class=\"c1\">": "<span class=\"c3 c2\">"
+      }
+    },
+    {
+      "old_path": [
+        166
+      ],
+      "new_path": [
+        138
+      ],
+      "opening_map": {
+        "<p class=\"c0\">": "<p class=\"c0\">",
+        "<span class=\"c1\">": "<span class=\"c3 c2\">"
+      }
+    },
+    {
+      "old_path": [
+        167
+      ],
+      "new_path": [
+        139
+      ],
+      "opening_map": {
+        "<p class=\"c0\">": "<p class=\"c0\">",
+        "<span class=\"c2\">": "<span class=\"c2\">",
+        "<sup>": "<sup>",
+        "<a href=\"#cmnt18\" id=\"cmnt_ref18\">": "<a href=\"#cmnt18\" id=\"cmnt_ref18\">"
+      }
+    },
+    {
+      "old_path": [
+        168
+      ],
+      "new_path": [
+        140
+      ],
+      "opening_map": {
+        "<p class=\"c0\">": "<p class=\"c0\">",
+        "<span class=\"c1\">": "<span class=\"c3 c2\">"
+      }
+    },
+    {
+      "old_path": [
+        169
+      ],
+      "new_path": [
+        141
+      ],
+      "opening_map": {
+        "<p class=\"c0\">": "<p class=\"c0\">",
+        "<span class=\"c2\">": "<span class=\"c2\">",
+        "<sup>": "<sup>",
+        "<a href=\"#cmnt19\" id=\"cmnt_ref19\">": "<a href=\"#cmnt19\" id=\"cmnt_ref19\">",
+        "<span class=\"c1\">": "<span class=\"c3 c2\">"
+      }
+    },
+    {
+      "old_path": [
+        170
+      ],
+      "new_path": [
+        142
+      ],
+      "opening_map": {
+        "<p class=\"c0\">": "<p class=\"c0\">",
+        "<span class=\"c1\">": "<span class=\"c3 c2\">"
+      }
+    },
+    {
+      "old_path": [
+        179
+      ],
+      "new_path": [
+        145
+      ],
+      "opening_map": {
+        "<h4 class=\"c14\">": "<h4 class=\"c17\">",
+        "<span class=\"c10 c7\">": "<span class=\"c3 c5\">"
+      }
+    },
+    {
+      "old_path": [
+        180
+      ],
+      "new_path": [
+        146
+      ],
+      "opening_map": {
+        "<p class=\"c0\">": "<p class=\"c0\">",
+        "<span class=\"c1\">": "<span class=\"c3 c2\">"
+      }
+    },
+    {
+      "old_path": [
+        181
+      ],
+      "new_path": [
+        147
+      ],
+      "opening_map": {
+        "<p class=\"c0\">": "<p class=\"c0\">",
+        "<span class=\"c1\">": "<span class=\"c3 c2\">"
+      }
+    },
+    {
+      "old_path": [
+        182
+      ],
+      "new_path": [
+        148
+      ],
+      "opening_map": {
+        "<p class=\"c0\">": "<p class=\"c0\">",
+        "<span class=\"c1\">": "<span class=\"c3 c2\">"
+      }
+    },
+    {
+      "old_path": [
+        183
+      ],
+      "new_path": [
+        149
+      ],
+      "opening_map": {
+        "<p class=\"c0\">": "<p class=\"c0\">",
+        "<span class=\"c2\">": "<span class=\"c2\">",
+        "<sup>": "<sup>",
+        "<a href=\"#cmnt22\" id=\"cmnt_ref22\">": "<a href=\"#cmnt22\" id=\"cmnt_ref22\">",
+        "<span class=\"c1\">": "<span class=\"c3 c2\">"
+      }
+    },
+    {
+      "old_path": [
+        184
+      ],
+      "new_path": [
+        150
+      ],
+      "opening_map": {
+        "<p class=\"c0\">": "<p class=\"c0\">",
+        "<span class=\"c1\">": "<span class=\"c3 c2\">"
+      }
+    },
+    {
+      "old_path": [
+        185
+      ],
+      "new_path": [
+        151
+      ],
+      "opening_map": {
+        "<p class=\"c0\">": "<p class=\"c0\">",
+        "<span class=\"c1\">": "<span class=\"c3 c2\">"
+      }
+    },
+    {
+      "old_path": [
+        186
+      ],
+      "new_path": [
+        152
+      ],
+      "opening_map": {
+        "<p class=\"c0\">": "<p class=\"c0\">",
+        "<span class=\"c1\">": "<span class=\"c3 c2\">"
+      }
+    },
+    {
+      "old_path": [
+        187
+      ],
+      "new_path": [
+        153
+      ],
+      "opening_map": {
+        "<p class=\"c0\">": "<p class=\"c0\">",
+        "<span class=\"c1\">": "<span class=\"c3 c2\">"
+      }
+    },
+    {
+      "old_path": [
+        188
+      ],
+      "new_path": [
+        154
+      ],
+      "opening_map": {
+        "<h3 class=\"c32\">": "<h3 class=\"c14\">",
+        "<span class=\"c22 c7\">": "<span class=\"c10 c5\">"
+      }
+    },
+    {
+      "old_path": [
+        189
+      ],
+      "new_path": [
+        155
+      ],
+      "opening_map": {
+        "<h4 class=\"c14\">": "<h4 class=\"c17\">",
+        "<span class=\"c10 c7\">": "<span class=\"c3 c5\">"
+      }
+    },
+    {
+      "old_path": [
+        190
+      ],
+      "new_path": [
+        156
+      ],
+      "opening_map": {
+        "<p class=\"c0\">": "<p class=\"c0\">",
+        "<span class=\"c1\">": "<span class=\"c3 c2\">"
+      }
+    },
+    {
+      "old_path": [
+        191
+      ],
+      "new_path": [
+        157
+      ],
+      "opening_map": {
+        "<p class=\"c0\">": "<p class=\"c0\">",
+        "<span class=\"c1\">": "<span class=\"c3 c2\">"
+      }
+    },
+    {
+      "old_path": [
+        192
+      ],
+      "new_path": [
+        158
+      ],
+      "opening_map": {
+        "<p class=\"c0\">": "<p class=\"c0\">",
+        "<span class=\"c1\">": "<span class=\"c3 c2\">"
+      }
+    },
+    {
+      "old_path": [
+        193
+      ],
+      "new_path": [
+        159
+      ],
+      "opening_map": {
+        "<p class=\"c0\">": "<p class=\"c0\">",
+        "<span class=\"c1\">": "<span class=\"c3 c2\">"
+      }
+    },
+    {
+      "old_path": [
+        194
+      ],
+      "new_path": [
+        160
+      ],
+      "opening_map": {
+        "<p class=\"c0\">": "<p class=\"c0\">",
+        "<span class=\"c2\">": "<span class=\"c2\">",
+        "<sup>": "<sup>",
+        "<a href=\"#cmnt23\" id=\"cmnt_ref23\">": "<a href=\"#cmnt23\" id=\"cmnt_ref23\">",
+        "<span class=\"c1\">": "<span class=\"c3 c2\">"
+      }
+    },
+    {
+      "old_path": [
+        195
+      ],
+      "new_path": [
+        161
+      ],
+      "opening_map": {
+        "<p class=\"c0\">": "<p class=\"c0\">",
+        "<span class=\"c1\">": "<span class=\"c3 c2\">"
+      }
+    },
+    {
+      "old_path": [
+        204
+      ],
+      "new_path": [
+        164
+      ],
+      "opening_map": {
+        "<h4 class=\"c14\">": "<h4 class=\"c17\">",
+        "<span class=\"c10 c7\">": "<span class=\"c3 c5\">"
+      }
+    },
+    {
+      "old_path": [
+        205
+      ],
+      "new_path": [
+        165
+      ],
+      "opening_map": {
+        "<p class=\"c0\">": "<p class=\"c0\">",
+        "<span class=\"c1\">": "<span class=\"c3 c2\">"
+      }
+    },
+    {
+      "old_path": [
+        206
+      ],
+      "new_path": [
+        166
+      ],
+      "opening_map": {
+        "<p class=\"c0\">": "<p class=\"c0\">",
+        "<span class=\"c1\">": "<span class=\"c3 c2\">"
+      }
+    },
+    {
+      "old_path": [
+        207
+      ],
+      "new_path": [
+        167
+      ],
+      "opening_map": {
+        "<p class=\"c0\">": "<p class=\"c0\">",
+        "<span class=\"c2\">": "<span class=\"c2\">",
+        "<sup>": "<sup>",
+        "<a href=\"#cmnt24\" id=\"cmnt_ref24\">": "<a href=\"#cmnt24\" id=\"cmnt_ref24\">",
+        "<span class=\"c1\">": "<span class=\"c3 c2\">"
+      }
+    },
+    {
+      "old_path": [
+        208
+      ],
+      "new_path": [
+        168
+      ],
+      "opening_map": {
+        "<p class=\"c0\">": "<p class=\"c0\">",
+        "<span class=\"c1\">": "<span class=\"c3 c2\">"
+      }
+    },
+    {
+      "old_path": [
+        209
+      ],
+      "new_path": [
+        169
+      ],
+      "opening_map": {
+        "<p class=\"c0\">": "<p class=\"c0\">",
+        "<span class=\"c1\">": "<span class=\"c3 c2\">"
+      }
+    },
+    {
+      "old_path": [
+        210
+      ],
+      "new_path": [
+        170
+      ],
+      "opening_map": {
+        "<p class=\"c0\">": "<p class=\"c0\">",
+        "<span class=\"c1\">": "<span class=\"c3 c2\">"
+      }
+    },
+    {
+      "old_path": [
+        211
+      ],
+      "new_path": [
+        171
+      ],
+      "opening_map": {
+        "<h4 class=\"c32\">": "<h4 class=\"c14\">",
+        "<span class=\"c57 c7\">": "<span class=\"c21 c5\">"
+      }
+    },
+    {
+      "old_path": [
+        212
+      ],
+      "new_path": [
+        172
+      ],
+      "opening_map": {
+        "<p class=\"c0\">": "<p class=\"c0\">",
+        "<span class=\"c1\">": "<span class=\"c3 c2\">"
+      }
+    },
+    {
+      "old_path": [
+        213
+      ],
+      "new_path": [
+        173
+      ],
+      "opening_map": {
+        "<p class=\"c0\">": "<p class=\"c0\">",
+        "<span class=\"c1\">": "<span class=\"c3 c2\">"
+      }
+    },
+    {
+      "old_path": [
+        214
+      ],
+      "new_path": [
+        174
+      ],
+      "opening_map": {
+        "<p class=\"c0\">": "<p class=\"c0\">",
+        "<span class=\"c1\">": "<span class=\"c3 c2\">"
+      }
+    },
+    {
+      "old_path": [
+        215
+      ],
+      "new_path": [
+        175
+      ],
+      "opening_map": {
+        "<p class=\"c0\">": "<p class=\"c0\">",
+        "<span class=\"c1\">": "<span class=\"c3 c2\">"
+      }
+    },
+    {
+      "old_path": [
+        216
+      ],
+      "new_path": [
+        176
+      ],
+      "opening_map": {
+        "<p class=\"c0\">": "<p class=\"c0\">",
+        "<span class=\"c1\">": "<span class=\"c3 c2\">"
+      }
+    },
+    {
+      "old_path": [
+        217
+      ],
+      "new_path": [
+        177
+      ],
+      "opening_map": {
+        "<h4 class=\"c14\">": "<h4 class=\"c17\">",
+        "<span class=\"c10 c7\">": "<span class=\"c3 c5\">"
+      }
+    },
+    {
+      "old_path": [
+        218
+      ],
+      "new_path": [
+        178
+      ],
+      "opening_map": {
+        "<p class=\"c0\">": "<p class=\"c0\">",
+        "<span class=\"c1\">": "<span class=\"c3 c2\">"
+      }
+    },
+    {
+      "old_path": [
+        219
+      ],
+      "new_path": [
+        179
+      ],
+      "opening_map": {
+        "<p class=\"c0\">": "<p class=\"c0\">",
+        "<span class=\"c1\">": "<span class=\"c3 c2\">"
+      }
+    },
+    {
+      "old_path": [
+        220
+      ],
+      "new_path": [
+        180
+      ],
+      "opening_map": {
+        "<p class=\"c0\">": "<p class=\"c0\">",
+        "<span class=\"c1\">": "<span class=\"c3 c2\">"
+      }
+    },
+    {
+      "old_path": [
+        221
+      ],
+      "new_path": [
+        181
+      ],
+      "opening_map": {
+        "<p class=\"c0\">": "<p class=\"c0\">",
+        "<span class=\"c2\">": "<span class=\"c2\">",
+        "<sup>": "<sup>",
+        "<a href=\"#cmnt25\" id=\"cmnt_ref25\">": "<a href=\"#cmnt25\" id=\"cmnt_ref25\">",
+        "<span class=\"c1\">": "<span class=\"c3 c2\">"
+      }
+    },
+    {
+      "old_path": [
+        222
+      ],
+      "new_path": [
+        182
+      ],
+      "opening_map": {
+        "<p class=\"c0\">": "<p class=\"c0\">",
+        "<span class=\"c1\">": "<span class=\"c3 c2\">"
+      }
+    },
+    {
+      "old_path": [
+        223
+      ],
+      "new_path": [
+        183
+      ],
+      "opening_map": {
+        "<p class=\"c0\">": "<p class=\"c0\">",
+        "<span class=\"c2\">": "<span class=\"c2\">",
+        "<sup>": "<sup>",
+        "<a href=\"#cmnt26\" id=\"cmnt_ref26\">": "<a href=\"#cmnt26\" id=\"cmnt_ref26\">",
+        "<span class=\"c1\">": "<span class=\"c3 c2\">"
+      }
+    },
+    {
+      "old_path": [
+        232
+      ],
+      "new_path": [
+        186
+      ],
+      "opening_map": {
+        "<h4 class=\"c14\">": "<h4 class=\"c17\">",
+        "<span class=\"c10 c7\">": "<span class=\"c3 c5\">"
+      }
+    },
+    {
+      "old_path": [
+        233
+      ],
+      "new_path": [
+        187
+      ],
+      "opening_map": {
+        "<p class=\"c0\">": "<p class=\"c0\">",
+        "<span class=\"c1\">": "<span class=\"c3 c2\">"
+      }
+    },
+    {
+      "old_path": [
+        234
+      ],
+      "new_path": [
+        188
+      ],
+      "opening_map": {
+        "<p class=\"c0\">": "<p class=\"c0\">",
+        "<span class=\"c1\">": "<span class=\"c3 c2\">"
+      }
+    },
+    {
+      "old_path": [
+        235
+      ],
+      "new_path": [
+        189
+      ],
+      "opening_map": {
+        "<p class=\"c0\">": "<p class=\"c0\">",
+        "<span class=\"c1\">": "<span class=\"c3 c2\">"
+      }
+    },
+    {
+      "old_path": [
+        236
+      ],
+      "new_path": [
+        190
+      ],
+      "opening_map": {
+        "<p class=\"c0\">": "<p class=\"c0\">",
+        "<span class=\"c2\">": "<span class=\"c2\">",
+        "<sup>": "<sup>",
+        "<a href=\"#cmnt28\" id=\"cmnt_ref28\">": "<a href=\"#cmnt28\" id=\"cmnt_ref28\">",
+        "<span class=\"c1\">": "<span class=\"c3 c2\">"
+      }
+    },
+    {
+      "old_path": [
+        237
+      ],
+      "new_path": [
+        191
+      ],
+      "opening_map": {
+        "<p class=\"c0\">": "<p class=\"c0\">",
+        "<span class=\"c1\">": "<span class=\"c3 c2\">"
+      }
+    },
+    {
+      "old_path": [
+        238
+      ],
+      "new_path": [
+        192
+      ],
+      "opening_map": {
+        "<p class=\"c0\">": "<p class=\"c0\">",
+        "<span class=\"c1\">": "<span class=\"c3 c2\">"
+      }
+    },
+    {
+      "old_path": [
+        239
+      ],
+      "new_path": [
+        193
+      ],
+      "opening_map": {
+        "<h4 class=\"c14\">": "<h4 class=\"c17\">",
+        "<span class=\"c10 c7\">": "<span class=\"c3 c5\">"
+      }
+    },
+    {
+      "old_path": [
+        240
+      ],
+      "new_path": [
+        194
+      ],
+      "opening_map": {
+        "<p class=\"c0\">": "<p class=\"c0\">",
+        "<span class=\"c1\">": "<span class=\"c3 c2\">"
+      }
+    },
+    {
+      "old_path": [
+        241
+      ],
+      "new_path": [
+        195
+      ],
+      "opening_map": {
+        "<p class=\"c0\">": "<p class=\"c0\">",
+        "<span class=\"c1\">": "<span class=\"c3 c2\">"
+      }
+    },
+    {
+      "old_path": [
+        242
+      ],
+      "new_path": [
+        196
+      ],
+      "opening_map": {
+        "<p class=\"c0\">": "<p class=\"c0\">",
+        "<span class=\"c1\">": "<span class=\"c3 c2\">"
+      }
+    },
+    {
+      "old_path": [
+        243
+      ],
+      "new_path": [
+        197
+      ],
+      "opening_map": {
+        "<p class=\"c0\">": "<p class=\"c0\">",
+        "<span class=\"c1\">": "<span class=\"c3 c2\">"
+      }
+    },
+    {
+      "old_path": [
+        244
+      ],
+      "new_path": [
+        198
+      ],
+      "opening_map": {
+        "<p class=\"c0\">": "<p class=\"c0\">",
+        "<span class=\"c1\">": "<span class=\"c3 c2\">"
+      }
+    },
+    {
+      "old_path": [
+        245
+      ],
+      "new_path": [
+        199
+      ],
+      "opening_map": {
+        "<p class=\"c0\">": "<p class=\"c0\">",
+        "<span class=\"c1\">": "<span class=\"c3 c2\">"
+      }
+    },
+    {
+      "old_path": [
+        246
+      ],
+      "new_path": [
+        200
+      ],
+      "opening_map": {
+        "<h4 class=\"c14\">": "<h4 class=\"c17\">",
+        "<span class=\"c10 c7\">": "<span class=\"c3 c5\">"
+      }
+    },
+    {
+      "old_path": [
+        247
+      ],
+      "new_path": [
+        201
+      ],
+      "opening_map": {
+        "<p class=\"c0\">": "<p class=\"c0\">",
+        "<span class=\"c1\">": "<span class=\"c3 c2\">"
+      }
+    },
+    {
+      "old_path": [
+        248
+      ],
+      "new_path": [
+        202
+      ],
+      "opening_map": {
+        "<p class=\"c0\">": "<p class=\"c0\">",
+        "<span class=\"c2\">": "<span class=\"c2\">",
+        "<sup>": "<sup>",
+        "<a href=\"#cmnt29\" id=\"cmnt_ref29\">": "<a href=\"#cmnt29\" id=\"cmnt_ref29\">",
+        "<span class=\"c1\">": "<span class=\"c3 c2\">"
+      }
+    },
+    {
+      "old_path": [
+        249
+      ],
+      "new_path": [
+        203
+      ],
+      "opening_map": {
+        "<p class=\"c0\">": "<p class=\"c0\">",
+        "<span class=\"c1\">": "<span class=\"c3 c2\">"
+      }
+    },
+    {
+      "old_path": [
+        250
+      ],
+      "new_path": [
+        204
+      ],
+      "opening_map": {
+        "<p class=\"c0\">": "<p class=\"c0\">",
+        "<span class=\"c1\">": "<span class=\"c3 c2\">"
+      }
+    },
+    {
+      "old_path": [
+        251
+      ],
+      "new_path": [
+        205
+      ],
+      "opening_map": {
+        "<p class=\"c0\">": "<p class=\"c0\">",
+        "<span class=\"c2\">": "<span class=\"c2\">",
+        "<sup>": "<sup>",
+        "<a href=\"#cmnt30\" id=\"cmnt_ref30\">": "<a href=\"#cmnt30\" id=\"cmnt_ref30\">",
+        "<span class=\"c1\">": "<span class=\"c3 c2\">"
+      }
+    },
+    {
+      "old_path": [
+        252
+      ],
+      "new_path": [
+        206
+      ],
+      "opening_map": {
+        "<p class=\"c0\">": "<p class=\"c0\">",
+        "<span class=\"c1\">": "<span class=\"c3 c2\">"
+      }
+    },
+    {
+      "old_path": [
+        260
+      ],
+      "new_path": [
+        208
+      ],
+      "opening_map": {
+        "<h3 class=\"c32\">": "<h3 class=\"c14\">",
+        "<span class=\"c22 c7\">": "<span class=\"c10 c5\">"
+      }
+    },
+    {
+      "old_path": [
+        261
+      ],
+      "new_path": [
+        209
+      ],
+      "opening_map": {
+        "<h4 class=\"c14\">": "<h4 class=\"c17\">",
+        "<span class=\"c10 c7\">": "<span class=\"c3 c5\">"
+      }
+    },
+    {
+      "old_path": [
+        262
+      ],
+      "new_path": [
+        210
+      ],
+      "opening_map": {
+        "<p class=\"c0\">": "<p class=\"c0\">",
+        "<span class=\"c2\">": "<span class=\"c2\">",
+        "<sup>": "<sup>",
+        "<a href=\"#cmnt31\" id=\"cmnt_ref31\">": "<a href=\"#cmnt31\" id=\"cmnt_ref31\">",
+        "<span class=\"c1\">": "<span class=\"c3 c2\">"
+      }
+    },
+    {
+      "old_path": [
+        263
+      ],
+      "new_path": [
+        211
+      ],
+      "opening_map": {
+        "<p class=\"c0\">": "<p class=\"c0\">",
+        "<span class=\"c1\">": "<span class=\"c3 c2\">"
+      }
+    },
+    {
+      "old_path": [
+        264
+      ],
+      "new_path": [
+        212
+      ],
+      "opening_map": {
+        "<p class=\"c0\">": "<p class=\"c0\">",
+        "<span class=\"c1\">": "<span class=\"c3 c2\">"
+      }
+    },
+    {
+      "old_path": [
+        265
+      ],
+      "new_path": [
+        213
+      ],
+      "opening_map": {
+        "<p class=\"c0\">": "<p class=\"c0\">",
+        "<span class=\"c1\">": "<span class=\"c3 c2\">"
+      }
+    },
+    {
+      "old_path": [
+        266
+      ],
+      "new_path": [
+        214
+      ],
+      "opening_map": {
+        "<p class=\"c0\">": "<p class=\"c0\">",
+        "<span class=\"c1\">": "<span class=\"c3 c2\">"
+      }
+    },
+    {
+      "old_path": [
+        267
+      ],
+      "new_path": [
+        215
+      ],
+      "opening_map": {
+        "<p class=\"c0\">": "<p class=\"c0\">",
+        "<span class=\"c1\">": "<span class=\"c3 c2\">"
+      }
+    },
+    {
+      "old_path": [
+        268
+      ],
+      "new_path": [
+        216
+      ],
+      "opening_map": {
+        "<h4 class=\"c32\">": "<h4 class=\"c14\">",
+        "<span class=\"c57 c7\">": "<span class=\"c21 c5\">"
+      }
+    },
+    {
+      "old_path": [
+        269
+      ],
+      "new_path": [
+        217
+      ],
+      "opening_map": {
+        "<p class=\"c0\">": "<p class=\"c0\">",
+        "<span class=\"c1\">": "<span class=\"c3 c2\">"
+      }
+    },
+    {
+      "old_path": [
+        270
+      ],
+      "new_path": [
+        218
+      ],
+      "opening_map": {
+        "<p class=\"c0\">": "<p class=\"c0\">",
+        "<span class=\"c1\">": "<span class=\"c3 c2\">"
+      }
+    },
+    {
+      "old_path": [
+        271
+      ],
+      "new_path": [
+        219
+      ],
+      "opening_map": {
+        "<p class=\"c0\">": "<p class=\"c0\">",
+        "<span class=\"c1\">": "<span class=\"c3 c2\">"
+      }
+    },
+    {
+      "old_path": [
+        272
+      ],
+      "new_path": [
+        220
+      ],
+      "opening_map": {
+        "<p class=\"c0\">": "<p class=\"c0\">",
+        "<span class=\"c1\">": "<span class=\"c3 c2\">"
+      }
+    },
+    {
+      "old_path": [
+        273
+      ],
+      "new_path": [
+        221
+      ],
+      "opening_map": {
+        "<p class=\"c0\">": "<p class=\"c0\">",
+        "<span class=\"c1\">": "<span class=\"c3 c2\">"
+      }
+    },
+    {
+      "old_path": [
+        274
+      ],
+      "new_path": [
+        222
+      ],
+      "opening_map": {
+        "<h4 class=\"c14\">": "<h4 class=\"c17\">",
+        "<span class=\"c7 c12\">": "<span class=\"c5 c65 c60\">",
+        "<sup>": "<sup>",
+        "<a href=\"#cmnt32\" id=\"cmnt_ref32\">": "<a href=\"#cmnt32\" id=\"cmnt_ref32\">"
+      }
+    },
+    {
+      "old_path": [
+        275
+      ],
+      "new_path": [
+        223
+      ],
+      "opening_map": {
+        "<p class=\"c0\">": "<p class=\"c0\">",
+        "<span class=\"c1\">": "<span class=\"c3 c2\">"
+      }
+    },
+    {
+      "old_path": [
+        276
+      ],
+      "new_path": [
+        224
+      ],
+      "opening_map": {
+        "<p class=\"c0\">": "<p class=\"c0\">",
+        "<span class=\"c1\">": "<span class=\"c3 c2\">"
+      }
+    },
+    {
+      "old_path": [
+        277
+      ],
+      "new_path": [
+        225
+      ],
+      "opening_map": {
+        "<p class=\"c0\">": "<p class=\"c0\">",
+        "<span class=\"c1\">": "<span class=\"c3 c2\">"
+      }
+    },
+    {
+      "old_path": [
+        278
+      ],
+      "new_path": [
+        226
+      ],
+      "opening_map": {
+        "<p class=\"c0\">": "<p class=\"c0\">",
+        "<span class=\"c1\">": "<span class=\"c3 c2\">"
+      }
+    },
+    {
+      "old_path": [
+        279
+      ],
+      "new_path": [
+        227
+      ],
+      "opening_map": {
+        "<p class=\"c0\">": "<p class=\"c0\">",
+        "<span class=\"c1\">": "<span class=\"c3 c2\">"
+      }
+    },
+    {
+      "old_path": [
+        280
+      ],
+      "new_path": [
+        228
+      ],
+      "opening_map": {
+        "<p class=\"c0\">": "<p class=\"c0\">",
+        "<span class=\"c1\">": "<span class=\"c3 c2\">"
+      }
+    },
+    {
+      "old_path": [
+        281
+      ],
+      "new_path": [
+        229
+      ],
+      "opening_map": {
+        "<p class=\"c0\">": "<p class=\"c0\">",
+        "<span class=\"c1\">": "<span class=\"c3 c2\">"
+      }
+    },
+    {
+      "old_path": [
+        282
+      ],
+      "new_path": [
+        230
+      ],
+      "opening_map": {
+        "<p class=\"c0\">": "<p class=\"c0\">",
+        "<span class=\"c1\">": "<span class=\"c3 c2\">"
+      }
+    },
+    {
+      "old_path": [
+        291
+      ],
+      "new_path": [
+        233
+      ],
+      "opening_map": {
+        "<h4 class=\"c14\">": "<h4 class=\"c17\">",
+        "<span class=\"c10 c7\">": "<span class=\"c3 c5\">"
+      }
+    },
+    {
+      "old_path": [
+        292
+      ],
+      "new_path": [
+        234
+      ],
+      "opening_map": {
+        "<p class=\"c0\">": "<p class=\"c0\">",
+        "<span class=\"c1\">": "<span class=\"c3 c2\">"
+      }
+    },
+    {
+      "old_path": [
+        293
+      ],
+      "new_path": [
+        235
+      ],
+      "opening_map": {
+        "<p class=\"c0\">": "<p class=\"c0\">",
+        "<span class=\"c1\">": "<span class=\"c3 c2\">"
+      }
+    },
+    {
+      "old_path": [
+        294
+      ],
+      "new_path": [
+        236
+      ],
+      "opening_map": {
+        "<p class=\"c0\">": "<p class=\"c0\">",
+        "<span class=\"c1\">": "<span class=\"c3 c2\">"
+      }
+    },
+    {
+      "old_path": [
+        295
+      ],
+      "new_path": [
+        237
+      ],
+      "opening_map": {
+        "<p class=\"c0\">": "<p class=\"c0\">",
+        "<span class=\"c1\">": "<span class=\"c3 c2\">"
+      }
+    },
+    {
+      "old_path": [
+        296
+      ],
+      "new_path": [
+        238
+      ],
+      "opening_map": {
+        "<p class=\"c0\">": "<p class=\"c0\">",
+        "<span class=\"c1\">": "<span class=\"c3 c2\">"
+      }
+    },
+    {
+      "old_path": [
+        297
+      ],
+      "new_path": [
+        239
+      ],
+      "opening_map": {
+        "<p class=\"c0\">": "<p class=\"c0\">",
+        "<span class=\"c1\">": "<span class=\"c3 c2\">"
+      }
+    },
+    {
+      "old_path": [
+        298
+      ],
+      "new_path": [
+        240
+      ],
+      "opening_map": {
+        "<p class=\"c0\">": "<p class=\"c0\">",
+        "<span class=\"c1\">": "<span class=\"c3 c2\">"
+      }
+    },
+    {
+      "old_path": [
+        299
+      ],
+      "new_path": [
+        241
+      ],
+      "opening_map": {
+        "<p class=\"c0\">": "<p class=\"c0\">",
+        "<span class=\"c1\">": "<span class=\"c3 c2\">"
+      }
+    },
+    {
+      "old_path": [
+        300
+      ],
+      "new_path": [
+        242
+      ],
+      "opening_map": {
+        "<p class=\"c0\">": "<p class=\"c0\">",
+        "<span class=\"c2\">": "<span class=\"c2\">",
+        "<sup>": "<sup>",
+        "<a href=\"#cmnt34\" id=\"cmnt_ref34\">": "<a href=\"#cmnt34\" id=\"cmnt_ref34\">",
+        "<span class=\"c1\">": "<span class=\"c3 c2\">"
+      }
+    },
+    {
+      "old_path": [
+        309
+      ],
+      "new_path": [
+        245
+      ],
+      "opening_map": {
+        "<h4 class=\"c14\">": "<h4 class=\"c17\">",
+        "<span class=\"c10 c7\">": "<span class=\"c3 c5\">"
+      }
+    },
+    {
+      "old_path": [
+        310
+      ],
+      "new_path": [
+        246
+      ],
+      "opening_map": {
+        "<p class=\"c0\">": "<p class=\"c0\">",
+        "<span class=\"c1\">": "<span class=\"c3 c2\">"
+      }
+    },
+    {
+      "old_path": [
+        311
+      ],
+      "new_path": [
+        247
+      ],
+      "opening_map": {
+        "<p class=\"c0\">": "<p class=\"c0\">",
+        "<span class=\"c1\">": "<span class=\"c3 c2\">"
+      }
+    },
+    {
+      "old_path": [
+        312
+      ],
+      "new_path": [
+        248
+      ],
+      "opening_map": {
+        "<p class=\"c0\">": "<p class=\"c0\">",
+        "<span class=\"c1\">": "<span class=\"c3 c2\">"
+      }
+    },
+    {
+      "old_path": [
+        313
+      ],
+      "new_path": [
+        249
+      ],
+      "opening_map": {
+        "<p class=\"c0\">": "<p class=\"c0\">",
+        "<span class=\"c1\">": "<span class=\"c3 c2\">"
+      }
+    },
+    {
+      "old_path": [
+        314
+      ],
+      "new_path": [
+        250
+      ],
+      "opening_map": {
+        "<p class=\"c0\">": "<p class=\"c0\">",
+        "<span class=\"c1\">": "<span class=\"c3 c2\">"
+      }
+    },
+    {
+      "old_path": [
+        315
+      ],
+      "new_path": [
+        251
+      ],
+      "opening_map": {
+        "<p class=\"c0\">": "<p class=\"c0\">",
+        "<span class=\"c1\">": "<span class=\"c3 c2\">"
+      }
+    },
+    {
+      "old_path": [
+        316
+      ],
+      "new_path": [
+        252
+      ],
+      "opening_map": {
+        "<p class=\"c0\">": "<p class=\"c0\">",
+        "<span class=\"c1\">": "<span class=\"c3 c2\">"
+      }
+    },
+    {
+      "old_path": [
+        317
+      ],
+      "new_path": [
+        253
+      ],
+      "opening_map": {
+        "<p class=\"c0\">": "<p class=\"c0\">",
+        "<span class=\"c1\">": "<span class=\"c3 c2\">"
+      }
+    },
+    {
+      "old_path": [
+        318
+      ],
+      "new_path": [
+        254
+      ],
+      "opening_map": {
+        "<p class=\"c0\">": "<p class=\"c0\">",
+        "<span class=\"c1\">": "<span class=\"c3 c2\">"
+      }
+    },
+    {
+      "old_path": [
+        319
+      ],
+      "new_path": [
+        255
+      ],
+      "opening_map": {
+        "<h4 class=\"c14\">": "<h4 class=\"c17\">",
+        "<span class=\"c10 c7\">": "<span class=\"c3 c5\">"
+      }
+    },
+    {
+      "old_path": [
+        320
+      ],
+      "new_path": [
+        256
+      ],
+      "opening_map": {
+        "<p class=\"c0\">": "<p class=\"c0\">",
+        "<span class=\"c1\">": "<span class=\"c3 c2\">"
+      }
+    },
+    {
+      "old_path": [
+        321
+      ],
+      "new_path": [
+        257
+      ],
+      "opening_map": {
+        "<p class=\"c0\">": "<p class=\"c0\">",
+        "<span class=\"c1\">": "<span class=\"c3 c2\">"
+      }
+    },
+    {
+      "old_path": [
+        322
+      ],
+      "new_path": [
+        258
+      ],
+      "opening_map": {
+        "<p class=\"c0\">": "<p class=\"c0\">",
+        "<span class=\"c1\">": "<span class=\"c3 c2\">"
+      }
+    },
+    {
+      "old_path": [
+        323
+      ],
+      "new_path": [
+        259
+      ],
+      "opening_map": {
+        "<p class=\"c0\">": "<p class=\"c0\">",
+        "<span class=\"c1\">": "<span class=\"c3 c2\">"
+      }
+    },
+    {
+      "old_path": [
+        324
+      ],
+      "new_path": [
+        260
+      ],
+      "opening_map": {
+        "<p class=\"c0\">": "<p class=\"c0\">",
+        "<span class=\"c1\">": "<span class=\"c3 c2\">"
+      }
+    },
+    {
+      "old_path": [
+        325
+      ],
+      "new_path": [
+        261
+      ],
+      "opening_map": {
+        "<p class=\"c0\">": "<p class=\"c0\">",
+        "<span class=\"c1\">": "<span class=\"c3 c2\">"
+      }
+    },
+    {
+      "old_path": [
+        326
+      ],
+      "new_path": [
+        262
+      ],
+      "opening_map": {
+        "<p class=\"c0\">": "<p class=\"c0\">",
+        "<span class=\"c1\">": "<span class=\"c3 c2\">"
+      }
+    },
+    {
+      "old_path": [
+        334
+      ],
+      "new_path": [
+        265
+      ],
+      "opening_map": {
+        "<h4 class=\"c14\">": "<h4 class=\"c17\">",
+        "<span class=\"c10 c7\">": "<span class=\"c3 c5\">"
+      }
+    },
+    {
+      "old_path": [
+        335
+      ],
+      "new_path": [
+        266
+      ],
+      "opening_map": {
+        "<p class=\"c0\">": "<p class=\"c0\">",
+        "<span class=\"c1\">": "<span class=\"c3 c2\">"
+      }
+    },
+    {
+      "old_path": [
+        336
+      ],
+      "new_path": [
+        267
+      ],
+      "opening_map": {
+        "<p class=\"c0\">": "<p class=\"c0\">",
+        "<span class=\"c1\">": "<span class=\"c3 c2\">"
+      }
+    },
+    {
+      "old_path": [
+        337
+      ],
+      "new_path": [
+        268
+      ],
+      "opening_map": {
+        "<p class=\"c0\">": "<p class=\"c0\">",
+        "<span class=\"c1\">": "<span class=\"c3 c2\">"
+      }
+    },
+    {
+      "old_path": [
+        338
+      ],
+      "new_path": [
+        269
+      ],
+      "opening_map": {
+        "<p class=\"c0\">": "<p class=\"c0\">",
+        "<span class=\"c1\">": "<span class=\"c3 c2\">"
+      }
+    },
+    {
+      "old_path": [
+        339
+      ],
+      "new_path": [
+        270
+      ],
+      "opening_map": {
+        "<p class=\"c0\">": "<p class=\"c0\">",
+        "<span class=\"c1\">": "<span class=\"c3 c2\">"
+      }
+    },
+    {
+      "old_path": [
+        340
+      ],
+      "new_path": [
+        271
+      ],
+      "opening_map": {
+        "<p class=\"c0\">": "<p class=\"c0\">",
+        "<span class=\"c1\">": "<span class=\"c3 c2\">"
+      }
+    },
+    {
+      "old_path": [
+        341
+      ],
+      "new_path": [
+        272
+      ],
+      "opening_map": {
+        "<p class=\"c0\">": "<p class=\"c0\">",
+        "<span class=\"c1\">": "<span class=\"c3 c2\">"
+      }
+    },
+    {
+      "old_path": [
+        1802
+      ],
+      "new_path": [
+        479
+      ],
+      "opening_map": {
+        "<h2 class=\"c18\">": "<h2 class=\"c49\">",
+        "<span class=\"c6\">": "<span class=\"c5 c30\">"
+      }
+    },
+    {
+      "old_path": [
+        1803
+      ],
+      "new_path": [
+        480
+      ],
+      "opening_map": {
+        "<p class=\"c0\">": "<p class=\"c0\">",
+        "<span class=\"c2\">": "<span class=\"c2\">",
+        "<span class=\"c2 c20\">": "<span class=\"c2 c8\">",
+        "<span class=\"c1\">": "<span class=\"c3 c2\">"
+      }
+    },
+    {
+      "old_path": [
+        1804
+      ],
+      "new_path": [
+        481
+      ],
+      "opening_map": {
+        "<p class=\"c0\">": "<p class=\"c0\">",
+        "<span class=\"c2\">": "<span class=\"c2\">",
+        "<span class=\"c2 c20\">": "<span class=\"c2 c8\">",
+        "<span class=\"c1\">": "<span class=\"c3 c2\">"
+      }
+    },
+    {
+      "old_path": [
+        1805
+      ],
+      "new_path": [
+        482
+      ],
+      "opening_map": {
+        "<p class=\"c0\">": "<p class=\"c0\">",
+        "<span class=\"c2\">": "<span class=\"c2\">",
+        "<span class=\"c2 c20\">": "<span class=\"c2 c8\">",
+        "<span class=\"c1\">": "<span class=\"c3 c2\">"
+      }
+    },
+    {
+      "old_path": [
+        1806
+      ],
+      "new_path": [
+        483
+      ],
+      "opening_map": {
+        "<p class=\"c0\">": "<p class=\"c0\">",
+        "<span class=\"c2\">": "<span class=\"c2\">",
+        "<span class=\"c2 c20\">": "<span class=\"c2 c8\">",
+        "<span class=\"c1\">": "<span class=\"c3 c2\">"
+      }
+    },
+    {
+      "old_path": [
+        1807
+      ],
+      "new_path": [
+        484
+      ],
+      "opening_map": {
+        "<p class=\"c0\">": "<p class=\"c0\">",
+        "<span class=\"c2\">": "<span class=\"c2\">",
+        "<span class=\"c2 c20\">": "<span class=\"c2 c8\">",
+        "<span class=\"c1\">": "<span class=\"c3 c2\">"
+      }
+    },
+    {
+      "old_path": [
+        1808
+      ],
+      "new_path": [
+        485
+      ],
+      "opening_map": {
+        "<p class=\"c0\">": "<p class=\"c0\">",
+        "<span class=\"c2\">": "<span class=\"c2\">",
+        "<span class=\"c2 c20\">": "<span class=\"c2 c8\">",
+        "<span class=\"c1\">": "<span class=\"c3 c2\">"
+      }
+    },
+    {
+      "old_path": [
+        1809
+      ],
+      "new_path": [
+        486
+      ],
+      "opening_map": {
+        "<p class=\"c0\">": "<p class=\"c0\">",
+        "<span class=\"c2\">": "<span class=\"c2\">",
+        "<span class=\"c2 c20\">": "<span class=\"c2 c8\">",
+        "<span class=\"c1\">": "<span class=\"c3 c2\">"
+      }
+    },
+    {
+      "old_path": [
+        1811
+      ],
+      "new_path": [
+        487
+      ],
+      "opening_map": {
+        "<p class=\"c0\">": "<p class=\"c0\">",
+        "<span class=\"c2\">": "<span class=\"c2\">",
+        "<span class=\"c2 c20\">": "<span class=\"c2 c8\">",
+        "<span class=\"c1\">": "<span class=\"c3 c2\">"
+      }
+    },
+    {
+      "old_path": [
+        1812
+      ],
+      "new_path": [
+        488
+      ],
+      "opening_map": {
+        "<p class=\"c0\">": "<p class=\"c0\">",
+        "<span class=\"c2\">": "<span class=\"c2\">",
+        "<span class=\"c2 c20\">": "<span class=\"c2 c8\">",
+        "<span class=\"c1\">": "<span class=\"c3 c2\">"
+      }
+    },
+    {
+      "old_path": [
+        1813
+      ],
+      "new_path": [
+        489
+      ],
+      "opening_map": {
+        "<p class=\"c0\">": "<p class=\"c0\">",
+        "<span class=\"c2\">": "<span class=\"c2\">",
+        "<span class=\"c2 c20\">": "<span class=\"c2 c8\">",
+        "<span class=\"c1\">": "<span class=\"c3 c2\">"
+      }
+    },
+    {
+      "old_path": [
+        1814
+      ],
+      "new_path": [
+        490
+      ],
+      "opening_map": {
+        "<p class=\"c0\">": "<p class=\"c0\">",
+        "<span class=\"c2\">": "<span class=\"c2\">",
+        "<span class=\"c2 c20\">": "<span class=\"c2 c8\">",
+        "<span class=\"c1\">": "<span class=\"c3 c2\">"
+      }
+    },
+    {
+      "old_path": [
+        1815
+      ],
+      "new_path": [
+        491
+      ],
+      "opening_map": {
+        "<p class=\"c0\">": "<p class=\"c0\">",
+        "<span class=\"c2\">": "<span class=\"c2\">",
+        "<span class=\"c2 c20\">": "<span class=\"c2 c8\">",
+        "<span class=\"c1\">": "<span class=\"c3 c2\">"
+      }
+    },
+    {
+      "old_path": [
+        1816
+      ],
+      "new_path": [
+        492
+      ],
+      "opening_map": {
+        "<p class=\"c0\">": "<p class=\"c0\">",
+        "<span class=\"c2\">": "<span class=\"c2\">",
+        "<span class=\"c2 c20\">": "<span class=\"c2 c8\">",
+        "<span class=\"c1\">": "<span class=\"c3 c2\">"
+      }
+    },
+    {
+      "old_path": [
+        1817
+      ],
+      "new_path": [
+        493
+      ],
+      "opening_map": {
+        "<p class=\"c0\">": "<p class=\"c0\">",
+        "<span class=\"c2\">": "<span class=\"c2\">",
+        "<span class=\"c2 c20\">": "<span class=\"c2 c8\">",
+        "<span class=\"c1\">": "<span class=\"c3 c2\">"
+      }
+    },
+    {
+      "old_path": [
+        1818
+      ],
+      "new_path": [
+        494
+      ],
+      "opening_map": {
+        "<p class=\"c0\">": "<p class=\"c0\">",
+        "<span class=\"c2\">": "<span class=\"c2\">",
+        "<span class=\"c2 c20\">": "<span class=\"c2 c8\">",
+        "<span class=\"c1\">": "<span class=\"c3 c2\">"
+      }
+    },
+    {
+      "old_path": [
+        1819
+      ],
+      "new_path": [
+        495
+      ],
+      "opening_map": {
+        "<p class=\"c0\">": "<p class=\"c0\">",
+        "<span class=\"c2\">": "<span class=\"c2\">",
+        "<span class=\"c2 c20\">": "<span class=\"c2 c8\">",
+        "<span class=\"c1\">": "<span class=\"c3 c2\">"
+      }
+    },
+    {
+      "old_path": [
+        1820
+      ],
+      "new_path": [
+        496
+      ],
+      "opening_map": {
+        "<p class=\"c0\">": "<p class=\"c0\">",
+        "<span class=\"c2\">": "<span class=\"c2\">",
+        "<span class=\"c2 c20\">": "<span class=\"c2 c8\">",
+        "<span class=\"c1\">": "<span class=\"c3 c2\">"
+      }
+    },
+    {
+      "old_path": [
+        1821
+      ],
+      "new_path": [
+        497
+      ],
+      "opening_map": {
+        "<p class=\"c0\">": "<p class=\"c0\">",
+        "<span class=\"c2\">": "<span class=\"c2\">",
+        "<span class=\"c2 c20\">": "<span class=\"c2 c8\">",
+        "<span class=\"c1\">": "<span class=\"c3 c2\">"
+      }
+    },
+    {
+      "old_path": [
+        1822
+      ],
+      "new_path": [
+        498
+      ],
+      "opening_map": {
+        "<p class=\"c0\">": "<p class=\"c0\">",
+        "<span class=\"c2\">": "<span class=\"c2\">",
+        "<span class=\"c2 c20\">": "<span class=\"c2 c8\">",
+        "<span class=\"c1\">": "<span class=\"c3 c2\">"
+      }
+    },
+    {
+      "old_path": [
+        1823
+      ],
+      "new_path": [
+        499
+      ],
+      "opening_map": {
+        "<p class=\"c0\">": "<p class=\"c0\">",
+        "<span class=\"c2\">": "<span class=\"c2\">",
+        "<span class=\"c2 c20\">": "<span class=\"c2 c8\">",
+        "<span class=\"c1\">": "<span class=\"c3 c2\">"
+      }
+    },
+    {
+      "old_path": [
+        1824
+      ],
+      "new_path": [
+        500
+      ],
+      "opening_map": {
+        "<p class=\"c0\">": "<p class=\"c0\">",
+        "<span class=\"c2\">": "<span class=\"c2\">",
+        "<span class=\"c2 c20\">": "<span class=\"c2 c8\">",
+        "<span class=\"c1\">": "<span class=\"c3 c2\">"
+      }
+    },
+    {
+      "old_path": [
+        1825
+      ],
+      "new_path": [
+        501
+      ],
+      "opening_map": {
+        "<p class=\"c0\">": "<p class=\"c0\">",
+        "<span class=\"c2\">": "<span class=\"c2\">",
+        "<span class=\"c2 c20\">": "<span class=\"c2 c8\">",
+        "<span class=\"c1\">": "<span class=\"c3 c2\">"
+      }
+    },
+    {
+      "old_path": [
+        1826
+      ],
+      "new_path": [
+        502
+      ],
+      "opening_map": {
+        "<p class=\"c0\">": "<p class=\"c0\">",
+        "<span class=\"c2\">": "<span class=\"c2\">",
+        "<span class=\"c2 c20\">": "<span class=\"c2 c8\">",
+        "<span class=\"c1\">": "<span class=\"c3 c2\">"
+      }
+    },
+    {
+      "old_path": [
+        1810
+      ],
+      "new_path": [
+        503
+      ],
+      "opening_map": {
+        "<p class=\"c0\">": "<p class=\"c0\">",
+        "<span class=\"c2\">": "<span class=\"c2\">",
+        "<span class=\"c2 c20\">": "<span class=\"c2 c8\">",
+        "<span class=\"c1\">": "<span class=\"c3 c2\">"
+      }
+    },
+    {
+      "old_path": [
+        1827
+      ],
+      "new_path": [
+        504
+      ],
+      "opening_map": {
+        "<p class=\"c0\">": "<p class=\"c0\">",
+        "<span class=\"c2\">": "<span class=\"c2\">",
+        "<span class=\"c2 c20\">": "<span class=\"c2 c8\">",
+        "<span class=\"c1\">": "<span class=\"c3 c2\">"
+      }
+    },
+    {
+      "old_path": [
+        1828
+      ],
+      "new_path": [
+        505
+      ],
+      "opening_map": {
+        "<p class=\"c0\">": "<p class=\"c0\">",
+        "<span class=\"c2\">": "<span class=\"c2\">",
+        "<span class=\"c2 c20\">": "<span class=\"c2 c8\">",
+        "<span class=\"c1\">": "<span class=\"c3 c2\">"
+      }
+    },
+    {
+      "old_path": [
+        1829
+      ],
+      "new_path": [
+        506
+      ],
+      "opening_map": {
+        "<p class=\"c0\">": "<p class=\"c0\">",
+        "<span class=\"c2\">": "<span class=\"c2\">",
+        "<span class=\"c2 c20\">": "<span class=\"c2 c8\">",
+        "<span class=\"c1\">": "<span class=\"c3 c2\">"
+      }
+    },
+    {
+      "old_path": [
+        1830
+      ],
+      "new_path": [
+        507
+      ],
+      "opening_map": {
+        "<p class=\"c0\">": "<p class=\"c0\">",
+        "<span class=\"c2\">": "<span class=\"c2\">",
+        "<span class=\"c2 c20\">": "<span class=\"c2 c8\">",
+        "<span class=\"c1\">": "<span class=\"c3 c2\">"
+      }
+    },
+    {
+      "old_path": [
+        1831
+      ],
+      "new_path": [
+        508
+      ],
+      "opening_map": {
+        "<p class=\"c0\">": "<p class=\"c0\">",
+        "<span class=\"c2\">": "<span class=\"c2\">",
+        "<span class=\"c2 c20\">": "<span class=\"c2 c8\">",
+        "<span class=\"c1\">": "<span class=\"c3 c2\">"
+      }
+    },
+    {
+      "old_path": [
+        1832
+      ],
+      "new_path": [
+        509
+      ],
+      "opening_map": {
+        "<p class=\"c0\">": "<p class=\"c0\">",
+        "<span class=\"c2\">": "<span class=\"c2\">",
+        "<span class=\"c2 c20\">": "<span class=\"c2 c8\">",
+        "<span class=\"c1\">": "<span class=\"c3 c2\">"
+      }
+    },
+    {
+      "old_path": [
+        1833
+      ],
+      "new_path": [
+        510
+      ],
+      "opening_map": {
+        "<p class=\"c0\">": "<p class=\"c0\">",
+        "<span class=\"c2\">": "<span class=\"c2\">",
+        "<span class=\"c2 c20\">": "<span class=\"c2 c8\">",
+        "<span class=\"c1\">": "<span class=\"c3 c2\">"
+      }
+    },
+    {
+      "old_path": [
+        1834
+      ],
+      "new_path": [
+        511
+      ],
+      "opening_map": {
+        "<p class=\"c0\">": "<p class=\"c0\">",
+        "<span class=\"c2\">": "<span class=\"c2\">",
+        "<span class=\"c2 c20\">": "<span class=\"c2 c8\">",
+        "<span class=\"c1\">": "<span class=\"c3 c2\">"
+      }
+    },
+    {
+      "old_path": [
+        1835
+      ],
+      "new_path": [
+        512
+      ],
+      "opening_map": {
+        "<p class=\"c0\">": "<p class=\"c0\">",
+        "<span class=\"c2\">": "<span class=\"c2\">",
+        "<span class=\"c2 c20\">": "<span class=\"c2 c8\">",
+        "<span class=\"c1\">": "<span class=\"c3 c2\">"
+      }
+    },
+    {
+      "old_path": [
+        1836
+      ],
+      "new_path": [
+        513
+      ],
+      "opening_map": {
+        "<p class=\"c0\">": "<p class=\"c0\">",
+        "<span class=\"c2\">": "<span class=\"c2\">",
+        "<span class=\"c2 c20\">": "<span class=\"c2 c8\">",
+        "<span class=\"c1\">": "<span class=\"c3 c2\">"
+      }
+    },
+    {
+      "old_path": [
+        1837
+      ],
+      "new_path": [
+        514
+      ],
+      "opening_map": {
+        "<p class=\"c0\">": "<p class=\"c0\">",
+        "<span class=\"c2\">": "<span class=\"c2\">",
+        "<span class=\"c2 c20\">": "<span class=\"c2 c8\">",
+        "<span class=\"c1\">": "<span class=\"c3 c2\">"
+      }
+    },
+    {
+      "old_path": [
+        1838
+      ],
+      "new_path": [
+        515
+      ],
+      "opening_map": {
+        "<p class=\"c0\">": "<p class=\"c0\">",
+        "<span class=\"c2\">": "<span class=\"c2\">",
+        "<span class=\"c2 c20\">": "<span class=\"c2 c8\">",
+        "<span class=\"c1\">": "<span class=\"c3 c2\">"
+      }
+    },
+    {
+      "old_path": [
+        1839
+      ],
+      "new_path": [
+        516
+      ],
+      "opening_map": {
+        "<p class=\"c0\">": "<p class=\"c0\">",
+        "<span class=\"c1\">": "<span class=\"c3 c2\">"
+      }
+    },
+    {
+      "old_path": [
+        1840
+      ],
+      "new_path": [
+        517
+      ],
+      "opening_map": {
+        "<p class=\"c0\">": "<p class=\"c0\">",
+        "<span class=\"c2\">": "<span class=\"c2\">",
+        "<span class=\"c2 c20\">": "<span class=\"c2 c8\">",
+        "<span class=\"c1\">": "<span class=\"c3 c2\">"
+      }
+    },
+    {
+      "old_path": [
+        1841
+      ],
+      "new_path": [
+        518
+      ],
+      "opening_map": {
+        "<p class=\"c0\">": "<p class=\"c0\">",
+        "<span class=\"c2\">": "<span class=\"c2\">",
+        "<span class=\"c2 c20\">": "<span class=\"c2 c8\">",
+        "<span class=\"c1\">": "<span class=\"c3 c2\">"
+      }
+    },
+    {
+      "old_path": [
+        1842
+      ],
+      "new_path": [
+        519
+      ],
+      "opening_map": {
+        "<p class=\"c0\">": "<p class=\"c0\">",
+        "<span class=\"c2\">": "<span class=\"c2\">",
+        "<span class=\"c2 c20\">": "<span class=\"c2 c8\">",
+        "<span class=\"c1\">": "<span class=\"c3 c2\">"
+      }
+    },
+    {
+      "old_path": [
+        1843
+      ],
+      "new_path": [
+        520
+      ],
+      "opening_map": {
+        "<p class=\"c0\">": "<p class=\"c0\">",
+        "<span class=\"c2\">": "<span class=\"c2\">",
+        "<span class=\"c2 c20\">": "<span class=\"c2 c8\">",
+        "<span class=\"c1\">": "<span class=\"c3 c2\">"
+      }
+    },
+    {
+      "old_path": [
+        1844
+      ],
+      "new_path": [
+        521
+      ],
+      "opening_map": {
+        "<p class=\"c0\">": "<p class=\"c0\">",
+        "<span class=\"c2\">": "<span class=\"c2\">",
+        "<span class=\"c2 c20\">": "<span class=\"c2 c8\">",
+        "<span class=\"c1\">": "<span class=\"c3 c2\">"
+      }
+    },
+    {
+      "old_path": [
+        1845
+      ],
+      "new_path": [
+        522
+      ],
+      "opening_map": {
+        "<p class=\"c0\">": "<p class=\"c0\">",
+        "<span class=\"c2\">": "<span class=\"c2\">",
+        "<span class=\"c2 c20\">": "<span class=\"c2 c8\">",
+        "<span class=\"c1\">": "<span class=\"c3 c2\">"
+      }
+    },
+    {
+      "old_path": [
+        1846
+      ],
+      "new_path": [
+        523
+      ],
+      "opening_map": {
+        "<p class=\"c0\">": "<p class=\"c0\">",
+        "<span class=\"c2\">": "<span class=\"c2\">",
+        "<span class=\"c2 c20\">": "<span class=\"c2 c8\">",
+        "<span class=\"c1\">": "<span class=\"c3 c2\">"
+      }
+    },
+    {
+      "old_path": [
+        1847
+      ],
+      "new_path": [
+        524
+      ],
+      "opening_map": {
+        "<p class=\"c0\">": "<p class=\"c0\">",
+        "<span class=\"c1\">": "<span class=\"c3 c2\">"
+      }
+    },
+    {
+      "old_path": [
+        1848
+      ],
+      "new_path": [
+        525
+      ],
+      "opening_map": {
+        "<p class=\"c0\">": "<p class=\"c0\">",
+        "<span class=\"c2\">": "<span class=\"c2\">",
+        "<span class=\"c2 c20\">": "<span class=\"c2 c8\">",
+        "<span class=\"c1\">": "<span class=\"c3 c2\">"
+      }
+    },
+    {
+      "old_path": [
+        1849
+      ],
+      "new_path": [
+        526
+      ],
+      "opening_map": {
+        "<p class=\"c0\">": "<p class=\"c0\">",
+        "<span class=\"c2\">": "<span class=\"c2\">",
+        "<span class=\"c2 c20\">": "<span class=\"c2 c8\">",
+        "<span class=\"c1\">": "<span class=\"c3 c2\">"
+      }
+    },
+    {
+      "old_path": [
+        1850
+      ],
+      "new_path": [
+        527
+      ],
+      "opening_map": {
+        "<p class=\"c0\">": "<p class=\"c0\">",
+        "<span class=\"c2\">": "<span class=\"c2\">",
+        "<span class=\"c2 c20\">": "<span class=\"c2 c8\">",
+        "<span class=\"c1\">": "<span class=\"c3 c2\">"
+      }
+    },
+    {
+      "old_path": [
+        1851
+      ],
+      "new_path": [
+        528
+      ],
+      "opening_map": {
+        "<p class=\"c0\">": "<p class=\"c0\">",
+        "<span class=\"c1\">": "<span class=\"c3 c2\">"
+      }
+    },
+    {
+      "old_path": [
+        1852
+      ],
+      "new_path": [
+        529
+      ],
+      "opening_map": {
+        "<p class=\"c0\">": "<p class=\"c0\">",
+        "<span class=\"c1\">": "<span class=\"c3 c2\">"
+      }
+    },
+    {
+      "old_path": [
+        1853
+      ],
+      "new_path": [
+        530
+      ],
+      "opening_map": {
+        "<p class=\"c0\">": "<p class=\"c0\">",
+        "<span class=\"c2\">": "<span class=\"c2\">",
+        "<span class=\"c2 c20\">": "<span class=\"c2 c8\">",
+        "<span class=\"c1\">": "<span class=\"c3 c2\">"
+      }
+    }
+  ]
+}

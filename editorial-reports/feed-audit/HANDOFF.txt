@@ -1,0 +1,35 @@
+Final Atom candidate — 22 October 2026
+
+Candidate: /tmp/raeez-feed-final-r5/feed.candidate.xml
+SHA-256: adc06ea570cc4588dd0457a08a7ef67250c79e39b7a9d2964eb60b7e704fa088
+Bytes: 74288794
+Baseline commit: 0c6e455ae59e8fd1c63be309cd073696babe18a9
+Baseline SHA-256: 01fb37224fb04c335edfe6b4095c286ab8f3148b799540d45483b3d4652f7b57
+
+The candidate carries all 11 accepted article editions. Source snapshots and hashes in ledger.json match the final root files, including the Stack's final CSS repair. All bodies have exact accepted raw text and tag structure. Eleven content digests recompute correctly. Internal links resolve without duplicate IDs.
+
+All original Atom publication/update dates, IDs, alternate links, entry order and feed envelope bytes remain intact. All 17 original image opening tags, 81 inline style attributes and 38 signed Google href tokens are byte-exact and in original occurrence order. Compared with accepted r4, only the final Monograph operating-agreement labels and the long SEZ entry change.
+
+The SEZ transfer preserves 318 original feed shells, including 293 text blocks and 25 blank/separator blocks. The 216 clean blocks are the expressly approved replacement conceptual regions. Sixteen feed/source baseline prose variants were expressly normalized before applying accepted edits. The final body includes 53 external citation anchors, 50 distinct URLs, 25 contents links and 94 unique heading IDs. Visible revision metadata, subtitle, summary and intro follow the accepted source and explicit normalization instruction.
+
+The inherited duplicate SEZ Stack / long-SEZ Atom ID and long-SEZ read-more route remain as instructed. This candidate does not reactivate or change live-fetch wrappers.
+
+Evidence:
+- ledger.json
+- baseline-manifest.json
+- candidate-manifest.json
+- fragment-link-check.json
+- final-source-and-image-check.json
+- /tmp/raeez-sez-feed-regions/ledger.json
+- /tmp/raeez-sez-occurrence-map.json
+- /tmp/raeez-sez-local-shell-map.json
+- independent-review.json (passed, no findings)
+
+Scratch reproduction helpers:
+- /tmp/raeez_feed_delta.py
+- /tmp/raeez_sez_regional_transfer.py
+- /tmp/raeez_finish_feed.py
+
+Independent review accepted the complete candidate, including 759 retained descendant style correspondences, 446 unchanged subtrees and 21 local span maps. The SEZ heading total is 95 including Contents; 94 headings carry unique IDs.
+
+Repositories and git state were not mutated. Installation, durable evidence capture, staging, commit and release remain with the accountable owner.

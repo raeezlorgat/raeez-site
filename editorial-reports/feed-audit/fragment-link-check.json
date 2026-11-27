@@ -1,0 +1,112 @@
+[
+  {
+    "ids": 0,
+    "unique_ids": 0,
+    "internal_links": 0,
+    "duplicate_ids": [],
+    "missing_targets": [],
+    "external_anchors": 0,
+    "external_urls": 0,
+    "index": 0
+  },
+  {
+    "ids": 0,
+    "unique_ids": 0,
+    "internal_links": 0,
+    "duplicate_ids": [],
+    "missing_targets": [],
+    "external_anchors": 0,
+    "external_urls": 0,
+    "index": 1
+  },
+  {
+    "ids": 32,
+    "unique_ids": 32,
+    "internal_links": 32,
+    "duplicate_ids": [],
+    "missing_targets": [],
+    "external_anchors": 0,
+    "external_urls": 0,
+    "index": 2
+  },
+  {
+    "ids": 0,
+    "unique_ids": 0,
+    "internal_links": 0,
+    "duplicate_ids": [],
+    "missing_targets": [],
+    "external_anchors": 0,
+    "external_urls": 0,
+    "index": 3
+  },
+  {
+    "ids": 257,
+    "unique_ids": 257,
+    "internal_links": 257,
+    "duplicate_ids": [],
+    "missing_targets": [],
+    "external_anchors": 2,
+    "external_urls": 2,
+    "index": 4
+  },
+  {
+    "ids": 94,
+    "unique_ids": 94,
+    "internal_links": 25,
+    "duplicate_ids": [],
+    "missing_targets": [],
+    "external_anchors": 53,
+    "external_urls": 50,
+    "index": 5
+  },
+  {
+    "ids": 4,
+    "unique_ids": 4,
+    "internal_links": 4,
+    "duplicate_ids": [],
+    "missing_targets": [],
+    "external_anchors": 2,
+    "external_urls": 2,
+    "index": 6
+  },
+  {
+    "ids": 215,
+    "unique_ids": 215,
+    "internal_links": 215,
+    "duplicate_ids": [],
+    "missing_targets": [],
+    "external_anchors": 25,
+    "external_urls": 25,
+    "index": 7
+  },
+  {
+    "ids": 27,
+    "unique_ids": 27,
+    "internal_links": 28,
+    "duplicate_ids": [],
+    "missing_targets": [],
+    "external_anchors": 8,
+    "external_urls": 8,
+    "index": 8
+  },
+  {
+    "ids": 65,
+    "unique_ids": 65,
+    "internal_links": 65,
+    "duplicate_ids": [],
+    "missing_targets": [],
+    "external_anchors": 0,
+    "external_urls": 0,
+    "index": 9
+  },
+  {
+    "ids": 9,
+    "unique_ids": 9,
+    "internal_links": 8,
+    "duplicate_ids": [],
+    "missing_targets": [],
+    "external_anchors": 1,
+    "external_urls": 1,
+    "index": 10
+  }
+]
