@@ -1,0 +1,10 @@
+--- a/archai.html
++++ b/archai.html
+@@ -250,6 +250,7 @@
+             margin-bottom: var(--space-3);
+             max-width: var(--measure);
+             line-height: var(--leading-loose);
++            overflow-wrap: anywhere;
+             hyphens: auto;
+             hyphenate-limit-chars: 6 3 2;
+             hyphenate-limit-lines: 2;
