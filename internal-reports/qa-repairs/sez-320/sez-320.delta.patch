@@ -1,0 +1,10 @@
+--- a/sez-stack.html
++++ b/sez-stack.html
+@@ -525,6 +525,7 @@
+         @media (max-width: 400px) {
+             :root { --text-base: 16px; }
+             .container { padding: var(--space-5) var(--space-2) var(--space-4); }
++            .article-body li { overflow-wrap: anywhere; }
+         }
+ 
+         @media (min-width: 1200px) {

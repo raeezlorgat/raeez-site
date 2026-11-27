@@ -1,0 +1,15 @@
+--- a/sez-stack.html
++++ b/sez-stack.html
+@@ -502,6 +502,12 @@
+             .article-body h2 { font-size: calc(var(--text-base) * 1.1); }
+ 
+             .toc { padding: var(--space-3); }
++
++            .article-body table {
++                display: block;
++                max-width: 100%;
++                overflow-x: auto;
++            }
+ 
+             .article-footer {
+                 flex-direction: column;

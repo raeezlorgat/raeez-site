@@ -1,0 +1,22 @@
+{
+  "320": {
+    "byte_identical": false,
+    "before_sha256": "3c56fb9a6d14c8ba06cb9aeb2591057f2034495d475cb9489e0a49e8ed8e62bf",
+    "after_sha256": "aefe43668140776136676933f878dc395a8ce8ebbd10ffb67452472c998a8f38"
+  },
+  "375": {
+    "byte_identical": true,
+    "before_sha256": "c90bb496b7741258f3110bfa7ab26fe568ec41db83ca483a37c4262bc7ea0ec7",
+    "after_sha256": "c90bb496b7741258f3110bfa7ab26fe568ec41db83ca483a37c4262bc7ea0ec7"
+  },
+  "390": {
+    "byte_identical": true,
+    "before_sha256": "c6571bd46c0599a754ed76894be66888136886cbb240a4b9a835fa36157c8dac",
+    "after_sha256": "c6571bd46c0599a754ed76894be66888136886cbb240a4b9a835fa36157c8dac"
+  },
+  "1440": {
+    "byte_identical": true,
+    "before_sha256": "7baed81e53c9d0f1728451e83aab5ad8348e284ea9d7110f132ca02a103ff191",
+    "after_sha256": "7baed81e53c9d0f1728451e83aab5ad8348e284ea9d7110f132ca02a103ff191"
+  }
+}
