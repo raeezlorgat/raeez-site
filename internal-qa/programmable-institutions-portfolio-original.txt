@@ -1,0 +1,93 @@
+Programmable Institutions Portfolio — Momentum
+
+← Home
+
+Momentum Programmable Institutions Portfolio
+
+A comprehensive overview of all projects building the future of programmable economic infrastructure
+
+Core Infrastructure Layer
+
+Project Type Description Status Key Innovation Mass Jurisdictional OS AI-powered platform providing five programmable primitives (Entities, Ownership, Financial Instruments, Identity, Consent) enabling Smart Assets to carry compliance across jurisdictions Active: UAE (27 zones), Kazakhstan, China discussions Assets migrate between jurisdictions autonomously, creating jurisdictional competition at software speed Smart Assets Fundamental Primitive Assets embedding compliance, identity, and operational intelligence, enabling autonomous cross-jurisdictional operations Foundational architecture Continuous compliance via attestation streams vs. episodic audits Open Source SEZ Stack Legal/Regulatory Infrastructure Modular, forkable legal framework enabling rapid SEZ deployment with programmable compliance Production deployments in progress First open-source legislative framework using Akoma Ntoso XML for machine-readable law
+
+IP & Brand Monetization
+
+Moxie Protocol
+
+Type: IP & Brand Operating System and Liquidity Exchange
+
+Status: UFC $FIGHT token launch Nov 15, 2025 (300M+ fans), partnerships with FIFA, Universal Music, Warner Music
+
+Innovation: Solves whale dominance via provably fair randomness + liquidity fragmentation via dominant exchange model
+
+Bitcoin & DeFi Infrastructure
+
+BTCY (Bitcoin Yield Labs)
+
+NASDAQ-listed Bitcoin treasury combining mining + Lombard staking yielding aggressive APY
+
+$250M+ anchor capital commitments
+
+Lombard Finance
+
+Market leader in global Bitcoin staking, $1.2B+ TVL
+
+Liquid staked Bitcoin (LBTC) with native, programmable on-chain yield
+
+Yield Basis
+
+EquilibriumAMM technology eliminating impermanent loss
+
+Built Environment & Physical Infrastructure
+
+HomeOS
+
+Smart Buildings Operating System with five-layer architecture
+
+Solves construction industry ontology problem via standardized modules
+
+Archai
+
+Property development deploying Smart Buildings infrastructure
+
+Broad Group Partnership
+
+37 years manufacturing excellence: 30-story buildings in 15 days
+
+UAE manufacturing facility site selection underway (50,000+ sqm target)
+
+Research & Governance
+
+LICC (Laboratory for Incentivization, Coordination and Cooperation)
+
+Developing Coordination Science as unified discipline
+
+Combines dynamical systems, network theory, mechanism design, statistical mechanics
+
+Sensoria Research
+
+Decentralized network for consciousness state engineering practitioners
+
+Data DAO with cryptographically protected research data
+
+Key Metrics
+
+Total Addressable Markets: $280T+ (Real estate) + $165-200B (IP) + $100T+ (Financial services)
+
+Current Capital: $250M+ raised (first tranche), targeting $1B total AUM
+
+Government Partnerships: UAE (27+ zones, $880B+ AUM), Kazakhstan (Alatau City), Honduras (Prospera ZEDE), China/Bhutan discussions
+
+Portfolio Companies: 20+ active entities across 4 core ecosystems
+
+Geographic Footprint: Active: UAE, Switzerland, Malta, ADGM | Pipeline: 15+ jurisdictions
+
+Strategic Positioning
+
+Unlike traditional VC firms betting on individual companies, Momentum incubates entire ecosystems of interconnected companies spanning financial infrastructure, regulatory primitives, and jurisdictional services. Every portfolio company reinforces every other company, with $MASS token aligning incentives across the entire decentralized jurisdictional network.
+
+The flywheel: Mass provides infrastructure → portfolio companies adopt and validate it → success attracts jurisdictions → jurisdictions deploy Mass → more Smart Assets flow through network → ecosystem compounds.
+
+Raeez Lorgat, Managing Partner at Momentum ← Home
+
+raeez@momentum.inc
