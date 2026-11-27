@@ -1,0 +1,23 @@
+{
+  "file": "smart-assets.html",
+  "delta_base": "accepted staged candidate plus parent settlement-delay precision",
+  "base_sha256": "98fc7173c7be2aa6bfe8a60a3e31b34807a2baf6027e36901444d62245ca0422",
+  "sha256": "a232c8174392ae440a8ba35b30a819cd2c2035021108d149a68da4d79ab79645",
+  "words_before": 3198,
+  "words_after": 3197,
+  "urls_preserved": 44,
+  "toc_links_resolve": 32,
+  "quotes_preserved": true,
+  "number_tokens_removed": [
+    "0.4.38",
+    "0.3",
+    "90",
+    "1/10"
+  ],
+  "number_tokens_added": [],
+  "unrelated_historical_numbers_and_dates_preserved": true,
+  "styles_svgs_analytics_footer_unchanged": true,
+  "jsonld_description_only": true,
+  "private_source_hits": 0,
+  "removed_structure": "exact internal version paragraph"
+}
