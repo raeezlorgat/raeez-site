@@ -1,0 +1,20 @@
+ archai.html                              |   3 +-
+ beauty.html                              |   6 +-
+ competitive-topologies.html              | 143 +++++-----
+ devfinance.html                          |  10 +-
+ feed.xml                                 | 454 +++++++++++++++++++++++--------
+ index.html                               |   2 +-
+ licc-blueprint.html                      |  22 +-
+ licc.html                                |   4 +-
+ mass.html                                |  40 ++-
+ momentum-monograph.html                  |  10 +-
+ moxie.html                               |   6 +-
+ prefabricated-construction.html          |  12 +-
+ programmable-institutions-portfolio.html |  38 +--
+ programmable-institutions.html           |  84 +++---
+ sensoria.html                            |  92 +++----
+ sez-stack.html                           |  11 +-
+ smart-assets.html                        |  10 +-
+ smart-buildings.html                     |   4 +-
+ writing.html                             |  21 +-
+ 19 files changed, 628 insertions(+), 344 deletions(-)

@@ -1,0 +1,88 @@
+{
+  "archai.html": {
+    "article_parse": "pass",
+    "json_ld": "pass",
+    "private_path_hits": []
+  },
+  "beauty.html": {
+    "json_ld": "pass",
+    "private_path_hits": []
+  },
+  "competitive-topologies.html": {
+    "article_parse": "pass",
+    "json_ld": "pass",
+    "private_path_hits": []
+  },
+  "devfinance.html": {
+    "article_parse": "substring not found",
+    "json_ld": "pass",
+    "private_path_hits": []
+  },
+  "licc.html": {
+    "article_parse": "pass",
+    "json_ld": "pass",
+    "private_path_hits": []
+  },
+  "licc-blueprint.html": {
+    "article_parse": "pass",
+    "json_ld": "pass",
+    "private_path_hits": []
+  },
+  "mass.html": {
+    "json_ld": "pass",
+    "private_path_hits": []
+  },
+  "momentum-monograph.html": {
+    "article_parse": "pass",
+    "json_ld": "pass",
+    "private_path_hits": []
+  },
+  "moxie.html": {
+    "article_parse": "pass",
+    "json_ld": "pass",
+    "private_path_hits": []
+  },
+  "prefabricated-construction.html": {
+    "article_parse": "pass",
+    "json_ld": "pass",
+    "private_path_hits": []
+  },
+  "programmable-institutions.html": {
+    "article_parse": "pass",
+    "json_ld": "pass",
+    "private_path_hits": []
+  },
+  "programmable-institutions-portfolio.html": {
+    "article_parse": "HTML comments inside an article body require explicit review",
+    "json_ld": "pass",
+    "private_path_hits": []
+  },
+  "sensoria.html": {
+    "article_parse": "pass",
+    "json_ld": "pass",
+    "private_path_hits": []
+  },
+  "sez-stack.html": {
+    "article_parse": "pass",
+    "json_ld": "pass",
+    "private_path_hits": []
+  },
+  "smart-assets.html": {
+    "article_parse": "pass",
+    "json_ld": "pass",
+    "private_path_hits": []
+  },
+  "smart-buildings.html": {
+    "article_parse": "pass",
+    "json_ld": "pass",
+    "private_path_hits": []
+  },
+  "writing.html": {
+    "json_ld": "pass",
+    "private_path_hits": []
+  },
+  "index.html": {
+    "json_ld": "pass",
+    "private_path_hits": []
+  }
+}

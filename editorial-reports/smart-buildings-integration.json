@@ -1,0 +1,42 @@
+{
+  "baseline_differences": [
+    [
+      "replace",
+      41,
+      42,
+      41,
+      42
+    ],
+    [
+      "replace",
+      118,
+      119,
+      118,
+      119
+    ],
+    [
+      "replace",
+      134,
+      135,
+      134,
+      135
+    ],
+    [
+      "replace",
+      275,
+      276,
+      275,
+      276
+    ],
+    [
+      "replace",
+      286,
+      287,
+      286,
+      287
+    ]
+  ],
+  "decision": "Five semantically equivalent style differences superseded by reviewed revised paragraphs; source-local chrome retained",
+  "source_sha": "3828ebfa9145c91f23a96cfc4be9bb40e9d20f6fc922f46822ed1fb54d458f6f",
+  "integrated_sha": "0bf4fdeae156c726203868a280c45dc1ced5ba7ae9ba27ae13b8139b2657d329"
+}

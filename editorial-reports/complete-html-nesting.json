@@ -1,0 +1,86 @@
+{
+  "archai.html": {
+    "baseline": [],
+    "revised": []
+  },
+  "beauty.html": {
+    "baseline": [],
+    "revised": []
+  },
+  "competitive-topologies.html": {
+    "baseline": [],
+    "revised": []
+  },
+  "devfinance.html": {
+    "baseline": [],
+    "revised": []
+  },
+  "index.html": {
+    "baseline": [
+      "expected:p got:main"
+    ],
+    "revised": [
+      "expected:p got:main"
+    ]
+  },
+  "licc.html": {
+    "baseline": [],
+    "revised": []
+  },
+  "licc-blueprint.html": {
+    "baseline": [],
+    "revised": []
+  },
+  "mass.html": {
+    "baseline": [],
+    "revised": []
+  },
+  "momentum-monograph.html": {
+    "baseline": [],
+    "revised": []
+  },
+  "moxie.html": {
+    "baseline": [],
+    "revised": []
+  },
+  "prefabricated-construction.html": {
+    "baseline": [],
+    "revised": []
+  },
+  "programmable-institutions.html": {
+    "baseline": [],
+    "revised": []
+  },
+  "programmable-institutions-portfolio.html": {
+    "baseline": [],
+    "revised": []
+  },
+  "sensoria.html": {
+    "baseline": [],
+    "revised": []
+  },
+  "sez-stack.html": {
+    "baseline": [],
+    "revised": []
+  },
+  "smart-assets.html": {
+    "baseline": [],
+    "revised": []
+  },
+  "smart-buildings.html": {
+    "baseline": [],
+    "revised": []
+  },
+  "writing.html": {
+    "baseline": [
+      "unclosed:html",
+      "unclosed:body",
+      "unclosed:div",
+      "unclosed:footer",
+      "unclosed:nav",
+      "unclosed:a",
+      "unclosed:svg"
+    ],
+    "revised": []
+  }
+}

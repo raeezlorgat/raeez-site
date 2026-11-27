@@ -1,0 +1,18 @@
+{
+  "date": "2026-10-22",
+  "baseline": "0c6e455ae59e8fd1c63be309cd073696babe18a9",
+  "source_checkout_unchanged": "git status --short at /Users/raeez/raeez-site returned no changes; HEAD unchanged",
+  "portfolio": {
+    "source_family": "12 June 2026 SEZ-in-a-Box WIP0.06 ingest and referee critique, W3; same automatic migration family as approved Institutions/SmartAssets corrections",
+    "before": "Assets migrate between jurisdictions autonomously, creating jurisdictional competition at software speed",
+    "after": "Recognition agreements let companies reuse verified records across jurisdictions, reducing repeated checks while each jurisdiction retains authority",
+    "canonical_repair": "https:/momentum.inc/programmable-institutions-portfolio.html \u2192 https://momentum.inc/programmable-institutions-portfolio.html"
+  },
+  "syntax_limits": {
+    "index.html": "Two optional closing p tags are omitted in baseline and candidate; browsers close them at the following p start. Strict-stack check reports expected:p got:main; no introduced nesting defect.",
+    "devfinance.html": "Generic feed-body extraction assumes article-footer class, absent here; full-file nesting check passes.",
+    "programmable-institutions-portfolio.html": "Feed helper refuses body comments by design; full-file nesting check passes."
+  },
+  "public_source_scan": "Exact detailed policy regex applied to all18 changedHTML, zero hits (rg exit1).",
+  "long_sez_baseline_divergence": "All19word-diff records across16textnodes read. They are prior style variants, not unique substantive additions. Explicit normalization for mapping to accepted wwwbody authorized to feed owner; date and payload invariants retained."
+}

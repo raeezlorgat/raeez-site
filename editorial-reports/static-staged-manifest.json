@@ -1,0 +1,95 @@
+{
+  "baseline": "0c6e455ae59e8fd1c63be309cd073696babe18a9",
+  "files": [
+    {
+      "path": "archai.html",
+      "bytes": 86929,
+      "sha256": "82ddbf2846b3ce1d47ba3d900530fbd337566a92452308cb30baf04e8833f0ae"
+    },
+    {
+      "path": "beauty.html",
+      "bytes": 20657,
+      "sha256": "8aa4edda7d68a11911047f9868164882f84385917f90b7a504f376ad51b35fa6"
+    },
+    {
+      "path": "competitive-topologies.html",
+      "bytes": 63623,
+      "sha256": "a11a6a57316ef6a3be3088bd3676c5692c68fba7f4603269e856ce23baade81a"
+    },
+    {
+      "path": "devfinance.html",
+      "bytes": 21285,
+      "sha256": "d5e932af2e59fce98ba77a13e888bdb03a21e4677e2493e4ed680277419ed49e"
+    },
+    {
+      "path": "index.html",
+      "bytes": 14905,
+      "sha256": "e8757e41fbefe25d3d27e6b1221db1d9e8b7f45cb5cb0efe1061684a7b910669"
+    },
+    {
+      "path": "licc-blueprint.html",
+      "bytes": 123196,
+      "sha256": "71aeff84cd0892fda16a7260418179c23d2d5da2cb3d00067856da6a3a5180d8"
+    },
+    {
+      "path": "licc.html",
+      "bytes": 45031,
+      "sha256": "4f3e4cafdbaad86e15f6eb7e48543c07d5d772f601c86ddefb6c554e74b55f77"
+    },
+    {
+      "path": "mass.html",
+      "bytes": 19981,
+      "sha256": "70e0b2bf3f3a45a8021d96b810212ebff541b0c4840a6b11e7e23ff67d01cdc3"
+    },
+    {
+      "path": "momentum-monograph.html",
+      "bytes": 771310,
+      "sha256": "246eb5cfefde7740fd5ba78f02ab65542cbfb1c25aa8b37a36d9a3e3391d17fd"
+    },
+    {
+      "path": "moxie.html",
+      "bytes": 48346,
+      "sha256": "7bf3aa7527769fd04c340f38ac1b45647229c35fdd62dfcda0943e0ec1c600fb"
+    },
+    {
+      "path": "prefabricated-construction.html",
+      "bytes": 72716782,
+      "sha256": "7a35fd5c73af327ded31ff350cce04b05281b73d8c1543fba7d51a4208d88d9e"
+    },
+    {
+      "path": "programmable-institutions-portfolio.html",
+      "bytes": 27364,
+      "sha256": "05a87b88cbef68636ec6d371743076b44805f18fb75674fe08451c75909cdd7d"
+    },
+    {
+      "path": "programmable-institutions.html",
+      "bytes": 35733,
+      "sha256": "7fed4b84057a47eabfc14b7ae5fb44c8b60de870e2bed569a3c9b286dd2acfdf"
+    },
+    {
+      "path": "sensoria.html",
+      "bytes": 33496,
+      "sha256": "4248f26df35db9dc5a5b06952870cfec83230f99bbf03af20bae820e5d69537d"
+    },
+    {
+      "path": "sez-stack.html",
+      "bytes": 296205,
+      "sha256": "8aeb4bcdb92760cb32c4fb37c45d40052d9fc57a24b4f88076da402d5e6e28b6"
+    },
+    {
+      "path": "smart-assets.html",
+      "bytes": 68898,
+      "sha256": "a232c8174392ae440a8ba35b30a819cd2c2035021108d149a68da4d79ab79645"
+    },
+    {
+      "path": "smart-buildings.html",
+      "bytes": 136685,
+      "sha256": "0bf4fdeae156c726203868a280c45dc1ced5ba7ae9ba27ae13b8139b2657d329"
+    },
+    {
+      "path": "writing.html",
+      "bytes": 22750,
+      "sha256": "b3a5a644cf683c40ed91539748511ec0fbcc8f4e06611504d531418396efafff"
+    }
+  ]
+}
