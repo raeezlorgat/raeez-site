@@ -1,0 +1,126 @@
+{
+  "file": "smart-assets.html",
+  "startedAt": "2026-10-21T20:06:36.470Z",
+  "sourceSha256Before": "a232c8174392ae440a8ba35b30a819cd2c2035021108d149a68da4d79ab79645",
+  "samples": [
+    {
+      "viewport": "desktop",
+      "kind": "title",
+      "selector": "body > div:nth-of-type(1) > article:nth-of-type(1) > header:nth-of-type(1) > h1:nth-of-type(1)",
+      "text": "Smart Assets",
+      "tag": "H1",
+      "computedFontFamily": "garamond-premier-pro-display, garamond-premier-pro, \"EB Garamond\", \"Hoefler Text\", Baskerville, Garamond, serif",
+      "computedFontSize": "49.7405px",
+      "computedFontStyle": "normal",
+      "computedFontWeight": "400",
+      "rect": {
+        "x": 378.828125,
+        "y": 201.96875,
+        "width": 680.859375,
+        "height": 59.671875
+      },
+      "inViewport": true,
+      "textVisible": true,
+      "nodeId": 13,
+      "platformFonts": [
+        {
+          "familyName": "Garamond Premr Pro Disp",
+          "postScriptName": "GaramondPremrPro-Disp",
+          "isCustomFont": true,
+          "glyphCount": 12
+        }
+      ]
+    },
+    {
+      "viewport": "desktop",
+      "kind": "body",
+      "selector": "body > div:nth-of-type(1) > article:nth-of-type(1) > div:nth-of-type(1) > p:nth-of-type(6)",
+      "text": "Smart Assets change how financial assets exist, behave, and interact by embedding compliance, identity, and operational intelligence directly into them. The design addresses the primary bottleneck to financial innovation and throughput at s",
+      "tag": "P",
+      "computedFontFamily": "garamond-premier-pro, \"EB Garamond\", \"Hoefler Text\", Baskerville, Garamond, serif",
+      "computedFontSize": "21px",
+      "computedFontStyle": "normal",
+      "computedFontWeight": "400",
+      "rect": {
+        "x": 380.3125,
+        "y": 424.390625,
+        "width": 663.375,
+        "height": 151.1875
+      },
+      "inViewport": true,
+      "textVisible": true,
+      "nodeId": 25,
+      "platformFonts": [
+        {
+          "familyName": "Garamond Premr Pro",
+          "postScriptName": "GaramondPremrPro",
+          "isCustomFont": true,
+          "glyphCount": 311
+        }
+      ]
+    },
+    {
+      "viewport": "narrow",
+      "kind": "title",
+      "selector": "body > div:nth-of-type(1) > article:nth-of-type(1) > header:nth-of-type(1) > h1:nth-of-type(1)",
+      "text": "Smart Assets",
+      "tag": "H1",
+      "computedFontFamily": "garamond-premier-pro-display, garamond-premier-pro, \"EB Garamond\", \"Hoefler Text\", Baskerville, Garamond, serif",
+      "computedFontSize": "28.4302px",
+      "computedFontStyle": "normal",
+      "computedFontWeight": "400",
+      "rect": {
+        "x": 15.15625,
+        "y": 129.875,
+        "width": 358.84375,
+        "height": 34.125
+      },
+      "inViewport": true,
+      "textVisible": true,
+      "nodeId": 13,
+      "platformFonts": [
+        {
+          "familyName": "Garamond Premr Pro Disp",
+          "postScriptName": "GaramondPremrPro-Disp",
+          "isCustomFont": true,
+          "glyphCount": 12
+        }
+      ]
+    },
+    {
+      "viewport": "narrow",
+      "kind": "body",
+      "selector": "body > div:nth-of-type(1) > article:nth-of-type(1) > div:nth-of-type(1) > p:nth-of-type(6)",
+      "text": "Smart Assets change how financial assets exist, behave, and interact by embedding compliance, identity, and operational intelligence directly into them. The design addresses the primary bottleneck to financial innovation and throughput at s",
+      "tag": "P",
+      "computedFontFamily": "garamond-premier-pro, \"EB Garamond\", \"Hoefler Text\", Baskerville, Garamond, serif",
+      "computedFontSize": "16px",
+      "computedFontStyle": "normal",
+      "computedFontWeight": "400",
+      "rect": {
+        "x": 16,
+        "y": 336.078125,
+        "width": 358,
+        "height": 172.78125
+      },
+      "inViewport": true,
+      "textVisible": true,
+      "nodeId": 25,
+      "platformFonts": [
+        {
+          "familyName": "Garamond Premr Pro",
+          "postScriptName": "GaramondPremrPro",
+          "isCustomFont": true,
+          "glyphCount": 311
+        }
+      ]
+    }
+  ],
+  "errors": [],
+  "failedRequests": [],
+  "contentAssertion": true,
+  "fontStatus": "loaded",
+  "sourceSha256After": "a232c8174392ae440a8ba35b30a819cd2c2035021108d149a68da4d79ab79645",
+  "sourceStable": true,
+  "completedAt": "2026-10-21T20:06:43.093Z"
+}

@@ -1,0 +1,138 @@
+{
+  "file": "programmable-institutions-portfolio.html",
+  "startedAt": "2026-10-21T20:06:22.398Z",
+  "sourceSha256Before": "05a87b88cbef68636ec6d371743076b44805f18fb75674fe08451c75909cdd7d",
+  "samples": [
+    {
+      "viewport": "desktop",
+      "kind": "title",
+      "selector": "body > div:nth-of-type(1) > article:nth-of-type(1) > header:nth-of-type(1) > h1:nth-of-type(1)",
+      "text": "Momentum Programmable Institutions Portfolio",
+      "tag": "H1",
+      "computedFontFamily": "garamond-premier-pro-display, garamond-premier-pro, \"EB Garamond\", \"Hoefler Text\", Baskerville, Garamond, serif",
+      "computedFontSize": "49.7405px",
+      "computedFontStyle": "normal",
+      "computedFontWeight": "400",
+      "rect": {
+        "x": 276.765625,
+        "y": 201.96875,
+        "width": 884.984375,
+        "height": 67.140625
+      },
+      "inViewport": true,
+      "textVisible": true,
+      "nodeId": 13,
+      "platformFonts": [
+        {
+          "familyName": "Garamond Premr Pro Disp",
+          "postScriptName": "GaramondPremrPro-Disp",
+          "isCustomFont": true,
+          "glyphCount": 43
+        }
+      ]
+    },
+    {
+      "viewport": "desktop",
+      "kind": "body",
+      "selector": "body > div:nth-of-type(1) > article:nth-of-type(1) > div:nth-of-type(1) > p:nth-of-type(1)",
+      "text": "Traditional VC firms invest in individual companies. Momentum incubates entire ecosystems of interconnected companies spanning financial infrastructure, regulatory primitives, and jurisdictional services. Every portfolio company reinforces ",
+      "tag": "P",
+      "computedFontFamily": "garamond-premier-pro, \"EB Garamond\", \"Hoefler Text\", Baskerville, Garamond, serif",
+      "computedFontSize": "21px",
+      "computedFontStyle": "normal",
+      "computedFontWeight": "400",
+      "rect": {
+        "x": 278.25,
+        "y": 415.359375,
+        "width": 663.375,
+        "height": 169.84375
+      },
+      "inViewport": true,
+      "textVisible": true,
+      "nodeId": 60,
+      "platformFonts": [
+        {
+          "familyName": "Garamond Premr Pro",
+          "postScriptName": "GaramondPremrPro",
+          "isCustomFont": true,
+          "glyphCount": 328
+        },
+        {
+          "familyName": "Garamond Premr Pro Smbd",
+          "postScriptName": "GaramondPremrPro-Smbd",
+          "isCustomFont": true,
+          "glyphCount": 15
+        }
+      ]
+    },
+    {
+      "viewport": "narrow",
+      "kind": "title",
+      "selector": "body > div:nth-of-type(1) > article:nth-of-type(1) > header:nth-of-type(1) > h1:nth-of-type(1)",
+      "text": "Momentum Programmable Institutions Portfolio",
+      "tag": "H1",
+      "computedFontFamily": "garamond-premier-pro-display, garamond-premier-pro, \"EB Garamond\", \"Hoefler Text\", Baskerville, Garamond, serif",
+      "computedFontSize": "28.4302px",
+      "computedFontStyle": "normal",
+      "computedFontWeight": "400",
+      "rect": {
+        "x": 15.15625,
+        "y": 129.875,
+        "width": 358.84375,
+        "height": 76.78125
+      },
+      "inViewport": true,
+      "textVisible": true,
+      "nodeId": 13,
+      "platformFonts": [
+        {
+          "familyName": "Garamond Premr Pro Disp",
+          "postScriptName": "GaramondPremrPro-Disp",
+          "isCustomFont": true,
+          "glyphCount": 42
+        }
+      ]
+    },
+    {
+      "viewport": "narrow",
+      "kind": "body",
+      "selector": "body > div:nth-of-type(1) > article:nth-of-type(1) > div:nth-of-type(1) > p:nth-of-type(1)",
+      "text": "Traditional VC firms invest in individual companies. Momentum incubates entire ecosystems of interconnected companies spanning financial infrastructure, regulatory primitives, and jurisdictional services. Every portfolio company reinforces ",
+      "tag": "P",
+      "computedFontFamily": "garamond-premier-pro, \"EB Garamond\", \"Hoefler Text\", Baskerville, Garamond, serif",
+      "computedFontSize": "16px",
+      "computedFontStyle": "normal",
+      "computedFontWeight": "400",
+      "rect": {
+        "x": 16,
+        "y": 331.40625,
+        "width": 358,
+        "height": 181.125
+      },
+      "inViewport": true,
+      "textVisible": true,
+      "nodeId": 60,
+      "platformFonts": [
+        {
+          "familyName": "Garamond Premr Pro",
+          "postScriptName": "GaramondPremrPro",
+          "isCustomFont": true,
+          "glyphCount": 325
+        },
+        {
+          "familyName": "Garamond Premr Pro Smbd",
+          "postScriptName": "GaramondPremrPro-Smbd",
+          "isCustomFont": true,
+          "glyphCount": 16
+        }
+      ]
+    }
+  ],
+  "errors": [],
+  "failedRequests": [],
+  "contentAssertion": true,
+  "fontStatus": "loaded",
+  "sourceSha256After": "05a87b88cbef68636ec6d371743076b44805f18fb75674fe08451c75909cdd7d",
+  "sourceStable": true,
+  "completedAt": "2026-10-21T20:06:29.112Z"
+}

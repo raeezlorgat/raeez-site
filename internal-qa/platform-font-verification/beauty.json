@@ -1,0 +1,138 @@
+{
+  "file": "beauty.html",
+  "startedAt": "2026-10-21T20:06:04.652Z",
+  "sourceSha256Before": "8aa4edda7d68a11911047f9868164882f84385917f90b7a504f376ad51b35fa6",
+  "samples": [
+    {
+      "viewport": "desktop",
+      "kind": "title",
+      "selector": "body > div:nth-of-type(1) > h1:nth-of-type(1)",
+      "text": "Beauty",
+      "tag": "H1",
+      "computedFontFamily": "garamond-premier-pro, \"EB Garamond\", \"Hoefler Text\", Baskerville, Garamond, serif",
+      "computedFontSize": "21px",
+      "computedFontStyle": "normal",
+      "computedFontWeight": "400",
+      "rect": {
+        "x": 379.6875,
+        "y": 169.46875,
+        "width": 680,
+        "height": 33.96875
+      },
+      "inViewport": true,
+      "textVisible": true,
+      "nodeId": 8,
+      "platformFonts": [
+        {
+          "familyName": "Garamond Premr Pro",
+          "postScriptName": "GaramondPremrPro",
+          "isCustomFont": true,
+          "glyphCount": 6
+        }
+      ]
+    },
+    {
+      "viewport": "desktop",
+      "kind": "body",
+      "selector": "body > div:nth-of-type(1) > article:nth-of-type(1) > p:nth-of-type(1)",
+      "text": "I started programming at eleven. Not because I cared about corporations, or money, or career—I wanted to build worlds. Visual stories with their own lore, their own languages, their own fashion, their own color palettes. Virtually none were",
+      "tag": "P",
+      "computedFontFamily": "garamond-premier-pro, \"EB Garamond\", \"Hoefler Text\", Baskerville, Garamond, serif",
+      "computedFontSize": "21px",
+      "computedFontStyle": "normal",
+      "computedFontWeight": "400",
+      "rect": {
+        "x": 380.3125,
+        "y": 251.4375,
+        "width": 561.328125,
+        "height": 138.609375
+      },
+      "inViewport": true,
+      "textVisible": true,
+      "nodeId": 12,
+      "platformFonts": [
+        {
+          "familyName": "Garamond Premr Pro",
+          "postScriptName": "GaramondPremrPro",
+          "isCustomFont": true,
+          "glyphCount": 265
+        },
+        {
+          "familyName": "Garamond Premr Pro Med",
+          "postScriptName": "GaramondPremrPro-Med",
+          "isCustomFont": true,
+          "glyphCount": 1
+        }
+      ]
+    },
+    {
+      "viewport": "narrow",
+      "kind": "title",
+      "selector": "body > div:nth-of-type(1) > h1:nth-of-type(1)",
+      "text": "Beauty",
+      "tag": "H1",
+      "computedFontFamily": "garamond-premier-pro, \"EB Garamond\", \"Hoefler Text\", Baskerville, Garamond, serif",
+      "computedFontSize": "16px",
+      "computedFontStyle": "normal",
+      "computedFontWeight": "400",
+      "rect": {
+        "x": 15.53125,
+        "y": 94.8125,
+        "width": 358.46875,
+        "height": 25.875
+      },
+      "inViewport": true,
+      "textVisible": true,
+      "nodeId": 8,
+      "platformFonts": [
+        {
+          "familyName": "Garamond Premr Pro",
+          "postScriptName": "GaramondPremrPro",
+          "isCustomFont": true,
+          "glyphCount": 6
+        }
+      ]
+    },
+    {
+      "viewport": "narrow",
+      "kind": "body",
+      "selector": "body > div:nth-of-type(1) > article:nth-of-type(1) > p:nth-of-type(1)",
+      "text": "I started programming at eleven. Not because I cared about corporations, or money, or career—I wanted to build worlds. Visual stories with their own lore, their own languages, their own fashion, their own color palettes. Virtually none were",
+      "tag": "P",
+      "computedFontFamily": "garamond-premier-pro, \"EB Garamond\", \"Hoefler Text\", Baskerville, Garamond, serif",
+      "computedFontSize": "16px",
+      "computedFontStyle": "normal",
+      "computedFontWeight": "400",
+      "rect": {
+        "x": 16,
+        "y": 168.6875,
+        "width": 358,
+        "height": 131.453125
+      },
+      "inViewport": true,
+      "textVisible": true,
+      "nodeId": 12,
+      "platformFonts": [
+        {
+          "familyName": "Garamond Premr Pro",
+          "postScriptName": "GaramondPremrPro",
+          "isCustomFont": true,
+          "glyphCount": 264
+        },
+        {
+          "familyName": "Garamond Premr Pro Med",
+          "postScriptName": "GaramondPremrPro-Med",
+          "isCustomFont": true,
+          "glyphCount": 1
+        }
+      ]
+    }
+  ],
+  "errors": [],
+  "failedRequests": [],
+  "contentAssertion": true,
+  "fontStatus": "loaded",
+  "sourceSha256After": "8aa4edda7d68a11911047f9868164882f84385917f90b7a504f376ad51b35fa6",
+  "sourceStable": true,
+  "completedAt": "2026-10-21T20:06:13.836Z"
+}

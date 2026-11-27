@@ -1,0 +1,126 @@
+{
+  "file": "sensoria.html",
+  "startedAt": "2026-10-21T20:06:13.339Z",
+  "sourceSha256Before": "4248f26df35db9dc5a5b06952870cfec83230f99bbf03af20bae820e5d69537d",
+  "samples": [
+    {
+      "viewport": "desktop",
+      "kind": "title",
+      "selector": "body > div:nth-of-type(1) > article:nth-of-type(1) > header:nth-of-type(1) > h1:nth-of-type(1)",
+      "text": "Sensoria: Decentralized Consciousness Architecture",
+      "tag": "H1",
+      "computedFontFamily": "garamond-premier-pro-display, garamond-premier-pro, \"EB Garamond\", \"Hoefler Text\", Baskerville, Garamond, serif",
+      "computedFontSize": "49.7405px",
+      "computedFontStyle": "normal",
+      "computedFontWeight": "400",
+      "rect": {
+        "x": 378.828125,
+        "y": 201.96875,
+        "width": 680.859375,
+        "height": 134.28125
+      },
+      "inViewport": true,
+      "textVisible": true,
+      "nodeId": 13,
+      "platformFonts": [
+        {
+          "familyName": "Garamond Premr Pro Disp",
+          "postScriptName": "GaramondPremrPro-Disp",
+          "isCustomFont": true,
+          "glyphCount": 48
+        }
+      ]
+    },
+    {
+      "viewport": "desktop",
+      "kind": "body",
+      "selector": "body > div:nth-of-type(1) > article:nth-of-type(1) > div:nth-of-type(1) > p:nth-of-type(1)",
+      "text": "A meditation practitioner sits for ten years, accumulating thousands of hours of practice. They report profound shifts in well-being, focus, and emotional regulation. Yet they cannot demonstrate these changes objectively, share their method",
+      "tag": "P",
+      "computedFontFamily": "garamond-premier-pro, \"EB Garamond\", \"Hoefler Text\", Baskerville, Garamond, serif",
+      "computedFontSize": "21px",
+      "computedFontStyle": "normal",
+      "computedFontWeight": "400",
+      "rect": {
+        "x": 380.3125,
+        "y": 574.078125,
+        "width": 663.375,
+        "height": 169.84375
+      },
+      "inViewport": true,
+      "textVisible": true,
+      "nodeId": 21,
+      "platformFonts": [
+        {
+          "familyName": "Garamond Premr Pro",
+          "postScriptName": "GaramondPremrPro",
+          "isCustomFont": true,
+          "glyphCount": 369
+        }
+      ]
+    },
+    {
+      "viewport": "narrow",
+      "kind": "title",
+      "selector": "body > div:nth-of-type(1) > article:nth-of-type(1) > header:nth-of-type(1) > h1:nth-of-type(1)",
+      "text": "Sensoria: Decentralized Consciousness Architecture",
+      "tag": "H1",
+      "computedFontFamily": "garamond-premier-pro-display, garamond-premier-pro, \"EB Garamond\", \"Hoefler Text\", Baskerville, Garamond, serif",
+      "computedFontSize": "28.4302px",
+      "computedFontStyle": "normal",
+      "computedFontWeight": "400",
+      "rect": {
+        "x": 15.15625,
+        "y": 129.875,
+        "width": 358.84375,
+        "height": 76.78125
+      },
+      "inViewport": true,
+      "textVisible": true,
+      "nodeId": 13,
+      "platformFonts": [
+        {
+          "familyName": "Garamond Premr Pro Disp",
+          "postScriptName": "GaramondPremrPro-Disp",
+          "isCustomFont": true,
+          "glyphCount": 48
+        }
+      ]
+    },
+    {
+      "viewport": "narrow",
+      "kind": "body",
+      "selector": "body > div:nth-of-type(1) > article:nth-of-type(1) > div:nth-of-type(1) > p:nth-of-type(1)",
+      "text": "A meditation practitioner sits for ten years, accumulating thousands of hours of practice. They report profound shifts in well-being, focus, and emotional regulation. Yet they cannot demonstrate these changes objectively, share their method",
+      "tag": "P",
+      "computedFontFamily": "garamond-premier-pro, \"EB Garamond\", \"Hoefler Text\", Baskerville, Garamond, serif",
+      "computedFontSize": "16px",
+      "computedFontStyle": "normal",
+      "computedFontWeight": "400",
+      "rect": {
+        "x": 16,
+        "y": 398.84375,
+        "width": 358,
+        "height": 181.125
+      },
+      "inViewport": true,
+      "textVisible": true,
+      "nodeId": 21,
+      "platformFonts": [
+        {
+          "familyName": "Garamond Premr Pro",
+          "postScriptName": "GaramondPremrPro",
+          "isCustomFont": true,
+          "glyphCount": 367
+        }
+      ]
+    }
+  ],
+  "errors": [],
+  "failedRequests": [],
+  "contentAssertion": true,
+  "fontStatus": "loaded",
+  "sourceSha256After": "4248f26df35db9dc5a5b06952870cfec83230f99bbf03af20bae820e5d69537d",
+  "sourceStable": true,
+  "completedAt": "2026-10-21T20:06:21.632Z"
+}

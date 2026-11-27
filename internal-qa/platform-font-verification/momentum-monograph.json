@@ -1,0 +1,126 @@
+{
+  "file": "momentum-monograph.html",
+  "startedAt": "2026-10-21T20:09:01.012Z",
+  "sourceSha256Before": "246eb5cfefde7740fd5ba78f02ab65542cbfb1c25aa8b37a36d9a3e3391d17fd",
+  "samples": [
+    {
+      "viewport": "desktop",
+      "kind": "title",
+      "selector": "body > div:nth-of-type(1) > article:nth-of-type(1) > header:nth-of-type(1) > h1:nth-of-type(1)",
+      "text": "Momentum: Incubating Ecosystems",
+      "tag": "H1",
+      "computedFontFamily": "garamond-premier-pro-display, garamond-premier-pro, \"EB Garamond\", \"Hoefler Text\", Baskerville, Garamond, serif",
+      "computedFontSize": "49.7405px",
+      "computedFontStyle": "normal",
+      "computedFontWeight": "400",
+      "rect": {
+        "x": 378.828125,
+        "y": 201.96875,
+        "width": 680.859375,
+        "height": 59.671875
+      },
+      "inViewport": true,
+      "textVisible": true,
+      "nodeId": 13,
+      "platformFonts": [
+        {
+          "familyName": "Garamond Premr Pro Disp",
+          "postScriptName": "GaramondPremrPro-Disp",
+          "isCustomFont": true,
+          "glyphCount": 30
+        }
+      ]
+    },
+    {
+      "viewport": "desktop",
+      "kind": "body",
+      "selector": "body > div:nth-of-type(1) > article:nth-of-type(1) > div:nth-of-type(1) > p:nth-of-type(5)",
+      "text": "Cryptographic primitives in finance, compliance, and regulation have converged with shifts in culture and law to create programmable institutions. They operate across networks, continents, and markets, with properties and behaviors not yet ",
+      "tag": "P",
+      "computedFontFamily": "garamond-premier-pro, \"EB Garamond\", \"Hoefler Text\", Baskerville, Garamond, serif",
+      "computedFontSize": "21px",
+      "computedFontStyle": "normal",
+      "computedFontWeight": "400",
+      "rect": {
+        "x": 380.3125,
+        "y": 424.515625,
+        "width": 663.375,
+        "height": 151.1875
+      },
+      "inViewport": true,
+      "textVisible": true,
+      "nodeId": 25,
+      "platformFonts": [
+        {
+          "familyName": "Garamond Premr Pro",
+          "postScriptName": "GaramondPremrPro",
+          "isCustomFont": true,
+          "glyphCount": 248
+        }
+      ]
+    },
+    {
+      "viewport": "narrow",
+      "kind": "title",
+      "selector": "body > div:nth-of-type(1) > article:nth-of-type(1) > header:nth-of-type(1) > h1:nth-of-type(1)",
+      "text": "Momentum: Incubating Ecosystems",
+      "tag": "H1",
+      "computedFontFamily": "garamond-premier-pro-display, garamond-premier-pro, \"EB Garamond\", \"Hoefler Text\", Baskerville, Garamond, serif",
+      "computedFontSize": "28.4302px",
+      "computedFontStyle": "normal",
+      "computedFontWeight": "400",
+      "rect": {
+        "x": 15.15625,
+        "y": 129.875,
+        "width": 358.84375,
+        "height": 34.125
+      },
+      "inViewport": true,
+      "textVisible": true,
+      "nodeId": 13,
+      "platformFonts": [
+        {
+          "familyName": "Garamond Premr Pro Disp",
+          "postScriptName": "GaramondPremrPro-Disp",
+          "isCustomFont": true,
+          "glyphCount": 30
+        }
+      ]
+    },
+    {
+      "viewport": "narrow",
+      "kind": "body",
+      "selector": "body > div:nth-of-type(1) > article:nth-of-type(1) > div:nth-of-type(1) > p:nth-of-type(5)",
+      "text": "Cryptographic primitives in finance, compliance, and regulation have converged with shifts in culture and law to create programmable institutions. They operate across networks, continents, and markets, with properties and behaviors not yet ",
+      "tag": "P",
+      "computedFontFamily": "garamond-premier-pro, \"EB Garamond\", \"Hoefler Text\", Baskerville, Garamond, serif",
+      "computedFontSize": "16px",
+      "computedFontStyle": "normal",
+      "computedFontWeight": "400",
+      "rect": {
+        "x": 16,
+        "y": 350.34375,
+        "width": 358,
+        "height": 143.984375
+      },
+      "inViewport": true,
+      "textVisible": true,
+      "nodeId": 25,
+      "platformFonts": [
+        {
+          "familyName": "Garamond Premr Pro",
+          "postScriptName": "GaramondPremrPro",
+          "isCustomFont": true,
+          "glyphCount": 255
+        }
+      ]
+    }
+  ],
+  "errors": [],
+  "failedRequests": [],
+  "contentAssertion": true,
+  "fontStatus": "loaded",
+  "sourceSha256After": "246eb5cfefde7740fd5ba78f02ab65542cbfb1c25aa8b37a36d9a3e3391d17fd",
+  "sourceStable": true,
+  "completedAt": "2026-10-21T20:09:07.848Z"
+}

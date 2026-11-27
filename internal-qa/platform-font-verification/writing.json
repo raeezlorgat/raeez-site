@@ -1,0 +1,126 @@
+{
+  "file": "writing.html",
+  "startedAt": "2026-10-21T20:07:51.142Z",
+  "sourceSha256Before": "b3a5a644cf683c40ed91539748511ec0fbcc8f4e06611504d531418396efafff",
+  "samples": [
+    {
+      "viewport": "desktop",
+      "kind": "title",
+      "selector": "body > div:nth-of-type(1) > h1:nth-of-type(1)",
+      "text": "Writing",
+      "tag": "H1",
+      "computedFontFamily": "garamond-premier-pro, \"EB Garamond\", \"Hoefler Text\", Baskerville, Garamond, serif",
+      "computedFontSize": "21px",
+      "computedFontStyle": "normal",
+      "computedFontWeight": "400",
+      "rect": {
+        "x": 379.6875,
+        "y": 169.46875,
+        "width": 680,
+        "height": 33.96875
+      },
+      "inViewport": true,
+      "textVisible": true,
+      "nodeId": 8,
+      "platformFonts": [
+        {
+          "familyName": "Garamond Premr Pro",
+          "postScriptName": "GaramondPremrPro",
+          "isCustomFont": true,
+          "glyphCount": 7
+        }
+      ]
+    },
+    {
+      "viewport": "desktop",
+      "kind": "body",
+      "selector": "body > div:nth-of-type(1) > ul:nth-of-type(1) > li:nth-of-type(1) > span:nth-of-type(2) > span:nth-of-type(1)",
+      "text": "From subjective experience to programmable protocol: building the data infrastructure for consciousness state engineering",
+      "tag": "SPAN",
+      "computedFontFamily": "garamond-premier-pro, \"EB Garamond\", \"Hoefler Text\", Baskerville, Garamond, serif",
+      "computedFontSize": "15.7539px",
+      "computedFontStyle": "italic",
+      "computedFontWeight": "400",
+      "rect": {
+        "x": 451.5625,
+        "y": 338.890625,
+        "width": 592.125,
+        "height": 42.5
+      },
+      "inViewport": true,
+      "textVisible": true,
+      "nodeId": 35,
+      "platformFonts": [
+        {
+          "familyName": "Garamond Premr Pro",
+          "postScriptName": "GaramondPremrPro-It",
+          "isCustomFont": true,
+          "glyphCount": 111
+        }
+      ]
+    },
+    {
+      "viewport": "narrow",
+      "kind": "title",
+      "selector": "body > div:nth-of-type(1) > h1:nth-of-type(1)",
+      "text": "Writing",
+      "tag": "H1",
+      "computedFontFamily": "garamond-premier-pro, \"EB Garamond\", \"Hoefler Text\", Baskerville, Garamond, serif",
+      "computedFontSize": "16px",
+      "computedFontStyle": "normal",
+      "computedFontWeight": "400",
+      "rect": {
+        "x": 15.53125,
+        "y": 94.8125,
+        "width": 358.46875,
+        "height": 25.875
+      },
+      "inViewport": true,
+      "textVisible": true,
+      "nodeId": 8,
+      "platformFonts": [
+        {
+          "familyName": "Garamond Premr Pro",
+          "postScriptName": "GaramondPremrPro",
+          "isCustomFont": true,
+          "glyphCount": 7
+        }
+      ]
+    },
+    {
+      "viewport": "narrow",
+      "kind": "body",
+      "selector": "body > div:nth-of-type(1) > ul:nth-of-type(1) > li:nth-of-type(1) > span:nth-of-type(2) > span:nth-of-type(1)",
+      "text": "From subjective experience to programmable protocol: building the data infrastructure for consciousness state engineering",
+      "tag": "SPAN",
+      "computedFontFamily": "garamond-premier-pro, \"EB Garamond\", \"Hoefler Text\", Baskerville, Garamond, serif",
+      "computedFontSize": "12.003px",
+      "computedFontStyle": "italic",
+      "computedFontWeight": "400",
+      "rect": {
+        "x": 16,
+        "y": 269.015625,
+        "width": 358,
+        "height": 32.375
+      },
+      "inViewport": true,
+      "textVisible": true,
+      "nodeId": 35,
+      "platformFonts": [
+        {
+          "familyName": "Garamond Premr Pro",
+          "postScriptName": "GaramondPremrPro-It",
+          "isCustomFont": true,
+          "glyphCount": 111
+        }
+      ]
+    }
+  ],
+  "errors": [],
+  "failedRequests": [],
+  "contentAssertion": true,
+  "fontStatus": "loaded",
+  "sourceSha256After": "b3a5a644cf683c40ed91539748511ec0fbcc8f4e06611504d531418396efafff",
+  "sourceStable": true,
+  "completedAt": "2026-10-21T20:08:00.722Z"
+}

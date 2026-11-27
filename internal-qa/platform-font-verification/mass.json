@@ -1,0 +1,126 @@
+{
+  "file": "mass.html",
+  "startedAt": "2026-10-21T20:07:51.142Z",
+  "sourceSha256Before": "70e0b2bf3f3a45a8021d96b810212ebff541b0c4840a6b11e7e23ff67d01cdc3",
+  "samples": [
+    {
+      "viewport": "desktop",
+      "kind": "title",
+      "selector": "body > div:nth-of-type(1) > h1:nth-of-type(1)",
+      "text": "Mass",
+      "tag": "H1",
+      "computedFontFamily": "garamond-premier-pro, \"EB Garamond\", \"Hoefler Text\", Baskerville, Garamond, serif",
+      "computedFontSize": "21px",
+      "computedFontStyle": "normal",
+      "computedFontWeight": "400",
+      "rect": {
+        "x": 379.6875,
+        "y": 169.46875,
+        "width": 680,
+        "height": 33.96875
+      },
+      "inViewport": true,
+      "textVisible": true,
+      "nodeId": 8,
+      "platformFonts": [
+        {
+          "familyName": "Garamond Premr Pro",
+          "postScriptName": "GaramondPremrPro",
+          "isCustomFont": true,
+          "glyphCount": 4
+        }
+      ]
+    },
+    {
+      "viewport": "desktop",
+      "kind": "body",
+      "selector": "body > div:nth-of-type(1) > article:nth-of-type(1) > p:nth-of-type(1)",
+      "text": "Blockchains decentralized the ledger. Mass decentralizes the asset itself: programmable entities carry compliance, identity, and operational intelligence between competing sovereigns.",
+      "tag": "P",
+      "computedFontFamily": "garamond-premier-pro, \"EB Garamond\", \"Hoefler Text\", Baskerville, Garamond, serif",
+      "computedFontSize": "21px",
+      "computedFontStyle": "normal",
+      "computedFontWeight": "400",
+      "rect": {
+        "x": 380.3125,
+        "y": 301.40625,
+        "width": 561.328125,
+        "height": 113.390625
+      },
+      "inViewport": true,
+      "textVisible": true,
+      "nodeId": 14,
+      "platformFonts": [
+        {
+          "familyName": "Garamond Premr Pro",
+          "postScriptName": "GaramondPremrPro",
+          "isCustomFont": true,
+          "glyphCount": 181
+        }
+      ]
+    },
+    {
+      "viewport": "narrow",
+      "kind": "title",
+      "selector": "body > div:nth-of-type(1) > h1:nth-of-type(1)",
+      "text": "Mass",
+      "tag": "H1",
+      "computedFontFamily": "garamond-premier-pro, \"EB Garamond\", \"Hoefler Text\", Baskerville, Garamond, serif",
+      "computedFontSize": "16px",
+      "computedFontStyle": "normal",
+      "computedFontWeight": "400",
+      "rect": {
+        "x": 15.53125,
+        "y": 94.8125,
+        "width": 358.46875,
+        "height": 25.875
+      },
+      "inViewport": true,
+      "textVisible": true,
+      "nodeId": 8,
+      "platformFonts": [
+        {
+          "familyName": "Garamond Premr Pro",
+          "postScriptName": "GaramondPremrPro",
+          "isCustomFont": true,
+          "glyphCount": 4
+        }
+      ]
+    },
+    {
+      "viewport": "narrow",
+      "kind": "body",
+      "selector": "body > div:nth-of-type(1) > article:nth-of-type(1) > p:nth-of-type(1)",
+      "text": "Blockchains decentralized the ledger. Mass decentralizes the asset itself: programmable entities carry compliance, identity, and operational intelligence between competing sovereigns.",
+      "tag": "P",
+      "computedFontFamily": "garamond-premier-pro, \"EB Garamond\", \"Hoefler Text\", Baskerville, Garamond, serif",
+      "computedFontSize": "16px",
+      "computedFontStyle": "normal",
+      "computedFontWeight": "400",
+      "rect": {
+        "x": 16,
+        "y": 210.5625,
+        "width": 358,
+        "height": 115.1875
+      },
+      "inViewport": true,
+      "textVisible": true,
+      "nodeId": 14,
+      "platformFonts": [
+        {
+          "familyName": "Garamond Premr Pro",
+          "postScriptName": "GaramondPremrPro",
+          "isCustomFont": true,
+          "glyphCount": 180
+        }
+      ]
+    }
+  ],
+  "errors": [],
+  "failedRequests": [],
+  "contentAssertion": true,
+  "fontStatus": "loaded",
+  "sourceSha256After": "70e0b2bf3f3a45a8021d96b810212ebff541b0c4840a6b11e7e23ff67d01cdc3",
+  "sourceStable": true,
+  "completedAt": "2026-10-21T20:08:00.482Z"
+}

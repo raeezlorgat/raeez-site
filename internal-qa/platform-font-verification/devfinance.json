@@ -1,0 +1,126 @@
+{
+  "file": "devfinance.html",
+  "startedAt": "2026-10-21T20:06:04.650Z",
+  "sourceSha256Before": "d5e932af2e59fce98ba77a13e888bdb03a21e4677e2493e4ed680277419ed49e",
+  "samples": [
+    {
+      "viewport": "desktop",
+      "kind": "title",
+      "selector": "body > div:nth-of-type(1) > article:nth-of-type(1) > header:nth-of-type(1) > h1:nth-of-type(1)",
+      "text": "/dev/finance inc.",
+      "tag": "H1",
+      "computedFontFamily": "garamond-premier-pro-display, garamond-premier-pro, \"EB Garamond\", \"Hoefler Text\", Garamond, serif",
+      "computedFontSize": "37.1014px",
+      "computedFontStyle": "normal",
+      "computedFontWeight": "400",
+      "rect": {
+        "x": 398.453125,
+        "y": 153.328125,
+        "width": 641.96875,
+        "height": 44.5
+      },
+      "inViewport": true,
+      "textVisible": true,
+      "nodeId": 12,
+      "platformFonts": [
+        {
+          "familyName": "Garamond Premr Pro Disp",
+          "postScriptName": "GaramondPremrPro-Disp",
+          "isCustomFont": true,
+          "glyphCount": 16
+        }
+      ]
+    },
+    {
+      "viewport": "desktop",
+      "kind": "body",
+      "selector": "body > div:nth-of-type(1) > article:nth-of-type(1) > div:nth-of-type(1) > p:nth-of-type(1)",
+      "text": "An MIT upperclassman introduced me to Patrick Collison during my freshman year (the 2008-2009 academic year). We hit it off immediately—both interested in developer tools, APIs, economics and programmable money. Patrick invited me to join h",
+      "tag": "P",
+      "computedFontFamily": "garamond-premier-pro, \"EB Garamond\", \"Hoefler Text\", Garamond, serif",
+      "computedFontSize": "20.88px",
+      "computedFontStyle": "normal",
+      "computedFontWeight": "400",
+      "rect": {
+        "x": 399.5625,
+        "y": 271.59375,
+        "width": 608.859375,
+        "height": 219.1875
+      },
+      "inViewport": true,
+      "textVisible": true,
+      "nodeId": 16,
+      "platformFonts": [
+        {
+          "familyName": "Garamond Premr Pro",
+          "postScriptName": "GaramondPremrPro",
+          "isCustomFont": true,
+          "glyphCount": 368
+        }
+      ]
+    },
+    {
+      "viewport": "narrow",
+      "kind": "title",
+      "selector": "body > div:nth-of-type(1) > article:nth-of-type(1) > header:nth-of-type(1) > h1:nth-of-type(1)",
+      "text": "/dev/finance inc.",
+      "tag": "H1",
+      "computedFontFamily": "garamond-premier-pro-display, garamond-premier-pro, \"EB Garamond\", \"Hoefler Text\", Garamond, serif",
+      "computedFontSize": "28.4302px",
+      "computedFontStyle": "normal",
+      "computedFontWeight": "400",
+      "rect": {
+        "x": 15.15625,
+        "y": 142.8125,
+        "width": 358.84375,
+        "height": 34.125
+      },
+      "inViewport": true,
+      "textVisible": true,
+      "nodeId": 12,
+      "platformFonts": [
+        {
+          "familyName": "Garamond Premr Pro Disp",
+          "postScriptName": "GaramondPremrPro-Disp",
+          "isCustomFont": true,
+          "glyphCount": 16
+        }
+      ]
+    },
+    {
+      "viewport": "narrow",
+      "kind": "body",
+      "selector": "body > div:nth-of-type(1) > article:nth-of-type(1) > div:nth-of-type(1) > p:nth-of-type(1)",
+      "text": "An MIT upperclassman introduced me to Patrick Collison during my freshman year (the 2008-2009 academic year). We hit it off immediately—both interested in developer tools, APIs, economics and programmable money. Patrick invited me to join h",
+      "tag": "P",
+      "computedFontFamily": "garamond-premier-pro, \"EB Garamond\", \"Hoefler Text\", Garamond, serif",
+      "computedFontSize": "16px",
+      "computedFontStyle": "normal",
+      "computedFontWeight": "400",
+      "rect": {
+        "x": 16,
+        "y": 242.8125,
+        "width": 358,
+        "height": 196
+      },
+      "inViewport": true,
+      "textVisible": true,
+      "nodeId": 16,
+      "platformFonts": [
+        {
+          "familyName": "Garamond Premr Pro",
+          "postScriptName": "GaramondPremrPro",
+          "isCustomFont": true,
+          "glyphCount": 365
+        }
+      ]
+    }
+  ],
+  "errors": [],
+  "failedRequests": [],
+  "contentAssertion": true,
+  "fontStatus": "loaded",
+  "sourceSha256After": "d5e932af2e59fce98ba77a13e888bdb03a21e4677e2493e4ed680277419ed49e",
+  "sourceStable": true,
+  "completedAt": "2026-10-21T20:06:12.782Z"
+}

@@ -1,0 +1,126 @@
+{
+  "file": "index.html",
+  "startedAt": "2026-10-21T20:07:51.140Z",
+  "sourceSha256Before": "e8757e41fbefe25d3d27e6b1221db1d9e8b7f45cb5cb0efe1061684a7b910669",
+  "samples": [
+    {
+      "viewport": "desktop",
+      "kind": "title",
+      "selector": "body > div:nth-of-type(1) > header:nth-of-type(1) > div:nth-of-type(1) > h1:nth-of-type(1)",
+      "text": "Raeez Lorgat",
+      "tag": "H1",
+      "computedFontFamily": "garamond-premier-pro, \"EB Garamond\", \"Hoefler Text\", Garamond, serif",
+      "computedFontSize": "20.88px",
+      "computedFontStyle": "normal",
+      "computedFontWeight": "400",
+      "rect": {
+        "x": 485.578125,
+        "y": 110.453125,
+        "width": 459.140625,
+        "height": 33.765625
+      },
+      "inViewport": true,
+      "textVisible": true,
+      "nodeId": 14,
+      "platformFonts": [
+        {
+          "familyName": "Garamond Premr Pro",
+          "postScriptName": "GaramondPremrPro",
+          "isCustomFont": true,
+          "glyphCount": 12
+        }
+      ]
+    },
+    {
+      "viewport": "desktop",
+      "kind": "body",
+      "selector": "body > div:nth-of-type(1) > main:nth-of-type(1) > p:nth-of-type(1)",
+      "text": "In 1994, apartheid fell. My family left South Africa and I learned early: institutions are just agreements—and agreements can be rewritten.",
+      "tag": "P",
+      "computedFontFamily": "garamond-premier-pro, \"EB Garamond\", \"Hoefler Text\", Garamond, serif",
+      "computedFontSize": "20.88px",
+      "computedFontStyle": "normal",
+      "computedFontWeight": "400",
+      "rect": {
+        "x": 382.203125,
+        "y": 305.765625,
+        "width": 659.59375,
+        "height": 79.3125
+      },
+      "inViewport": true,
+      "textVisible": true,
+      "nodeId": 17,
+      "platformFonts": [
+        {
+          "familyName": "Garamond Premr Pro",
+          "postScriptName": "GaramondPremrPro",
+          "isCustomFont": true,
+          "glyphCount": 135
+        }
+      ]
+    },
+    {
+      "viewport": "narrow",
+      "kind": "title",
+      "selector": "body > div:nth-of-type(1) > header:nth-of-type(1) > div:nth-of-type(1) > h1:nth-of-type(1)",
+      "text": "Raeez Lorgat",
+      "tag": "H1",
+      "computedFontFamily": "garamond-premier-pro, \"EB Garamond\", \"Hoefler Text\", Garamond, serif",
+      "computedFontSize": "16px",
+      "computedFontStyle": "normal",
+      "computedFontWeight": "400",
+      "rect": {
+        "x": 15.53125,
+        "y": 88,
+        "width": 358.46875,
+        "height": 25.875
+      },
+      "inViewport": true,
+      "textVisible": true,
+      "nodeId": 14,
+      "platformFonts": [
+        {
+          "familyName": "Garamond Premr Pro",
+          "postScriptName": "GaramondPremrPro",
+          "isCustomFont": true,
+          "glyphCount": 12
+        }
+      ]
+    },
+    {
+      "viewport": "narrow",
+      "kind": "body",
+      "selector": "body > div:nth-of-type(1) > main:nth-of-type(1) > p:nth-of-type(1)",
+      "text": "In 1994, apartheid fell. My family left South Africa and I learned early: institutions are just agreements—and agreements can be rewritten.",
+      "tag": "P",
+      "computedFontFamily": "garamond-premier-pro, \"EB Garamond\", \"Hoefler Text\", Garamond, serif",
+      "computedFontSize": "16px",
+      "computedFontStyle": "normal",
+      "computedFontWeight": "400",
+      "rect": {
+        "x": 16,
+        "y": 250.5625,
+        "width": 358,
+        "height": 91.171875
+      },
+      "inViewport": true,
+      "textVisible": true,
+      "nodeId": 17,
+      "platformFonts": [
+        {
+          "familyName": "Garamond Premr Pro",
+          "postScriptName": "GaramondPremrPro",
+          "isCustomFont": true,
+          "glyphCount": 134
+        }
+      ]
+    }
+  ],
+  "errors": [],
+  "failedRequests": [],
+  "contentAssertion": true,
+  "fontStatus": "loaded",
+  "sourceSha256After": "e8757e41fbefe25d3d27e6b1221db1d9e8b7f45cb5cb0efe1061684a7b910669",
+  "sourceStable": true,
+  "completedAt": "2026-10-21T20:07:58.755Z"
+}

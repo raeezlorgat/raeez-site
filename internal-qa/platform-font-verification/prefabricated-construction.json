@@ -1,0 +1,126 @@
+{
+  "file": "prefabricated-construction.html",
+  "startedAt": "2026-10-21T20:07:59.289Z",
+  "sourceSha256Before": "7a35fd5c73af327ded31ff350cce04b05281b73d8c1543fba7d51a4208d88d9e",
+  "samples": [
+    {
+      "viewport": "desktop",
+      "kind": "title",
+      "selector": "body > div:nth-of-type(1) > article:nth-of-type(1) > header:nth-of-type(1) > h1:nth-of-type(1)",
+      "text": "Prefabricated Construction Methodologies",
+      "tag": "H1",
+      "computedFontFamily": "garamond-premier-pro-display, garamond-premier-pro, \"EB Garamond\", \"Hoefler Text\", Baskerville, Garamond, serif",
+      "computedFontSize": "49.7405px",
+      "computedFontStyle": "normal",
+      "computedFontWeight": "400",
+      "rect": {
+        "x": 378.828125,
+        "y": 201.96875,
+        "width": 680.859375,
+        "height": 59.671875
+      },
+      "inViewport": true,
+      "textVisible": true,
+      "nodeId": 13,
+      "platformFonts": [
+        {
+          "familyName": "Garamond Premr Pro Disp",
+          "postScriptName": "GaramondPremrPro-Disp",
+          "isCustomFont": true,
+          "glyphCount": 38
+        }
+      ]
+    },
+    {
+      "viewport": "desktop",
+      "kind": "body",
+      "selector": "body > div:nth-of-type(1) > article:nth-of-type(1) > div:nth-of-type(1) > p:nth-of-type(4)",
+      "text": "The Middle East’s conventional construction projects routinely face delays, cost inflation, labor shortages, design changes, and harsh weather. This paper proposes two complementary prefabrication systems for the UAE and wider region: Preca",
+      "tag": "P",
+      "computedFontFamily": "garamond-premier-pro, \"EB Garamond\", \"Hoefler Text\", Baskerville, Garamond, serif",
+      "computedFontSize": "21px",
+      "computedFontStyle": "normal",
+      "computedFontWeight": "400",
+      "rect": {
+        "x": 380.3125,
+        "y": 523.703125,
+        "width": 663.375,
+        "height": 188.984375
+      },
+      "inViewport": true,
+      "textVisible": true,
+      "nodeId": 22,
+      "platformFonts": [
+        {
+          "familyName": "Garamond Premr Pro",
+          "postScriptName": "GaramondPremrPro",
+          "isCustomFont": true,
+          "glyphCount": 339
+        }
+      ]
+    },
+    {
+      "viewport": "narrow",
+      "kind": "title",
+      "selector": "body > div:nth-of-type(1) > article:nth-of-type(1) > header:nth-of-type(1) > h1:nth-of-type(1)",
+      "text": "Prefabricated Construction Methodologies",
+      "tag": "H1",
+      "computedFontFamily": "garamond-premier-pro-display, garamond-premier-pro, \"EB Garamond\", \"Hoefler Text\", Baskerville, Garamond, serif",
+      "computedFontSize": "28.4302px",
+      "computedFontStyle": "normal",
+      "computedFontWeight": "400",
+      "rect": {
+        "x": 15.15625,
+        "y": 129.875,
+        "width": 358.84375,
+        "height": 68.25
+      },
+      "inViewport": true,
+      "textVisible": true,
+      "nodeId": 13,
+      "platformFonts": [
+        {
+          "familyName": "Garamond Premr Pro Disp",
+          "postScriptName": "GaramondPremrPro-Disp",
+          "isCustomFont": true,
+          "glyphCount": 37
+        }
+      ]
+    },
+    {
+      "viewport": "narrow",
+      "kind": "body",
+      "selector": "body > div:nth-of-type(1) > article:nth-of-type(1) > div:nth-of-type(1) > p:nth-of-type(4)",
+      "text": "The Middle East’s conventional construction projects routinely face delays, cost inflation, labor shortages, design changes, and harsh weather. This paper proposes two complementary prefabrication systems for the UAE and wider region: Preca",
+      "tag": "P",
+      "computedFontFamily": "garamond-premier-pro, \"EB Garamond\", \"Hoefler Text\", Baskerville, Garamond, serif",
+      "computedFontSize": "16px",
+      "computedFontStyle": "normal",
+      "computedFontWeight": "400",
+      "rect": {
+        "x": 16,
+        "y": 428.921875,
+        "width": 358,
+        "height": 201.578125
+      },
+      "inViewport": true,
+      "textVisible": true,
+      "nodeId": 22,
+      "platformFonts": [
+        {
+          "familyName": "Garamond Premr Pro",
+          "postScriptName": "GaramondPremrPro",
+          "isCustomFont": true,
+          "glyphCount": 341
+        }
+      ]
+    }
+  ],
+  "errors": [],
+  "failedRequests": [],
+  "contentAssertion": true,
+  "fontStatus": "loaded",
+  "sourceSha256After": "7a35fd5c73af327ded31ff350cce04b05281b73d8c1543fba7d51a4208d88d9e",
+  "sourceStable": true,
+  "completedAt": "2026-10-21T20:08:05.773Z"
+}
