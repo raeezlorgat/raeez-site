@@ -1,0 +1,28 @@
+--- a/programmable-institutions-portfolio.html
++++ b/programmable-institutions-portfolio.html
+@@ -405,6 +405,10 @@
+             .article-body h2 { font-size: calc(var(--text-base) * 1.1); }
+ 
+             /* Stack table on mobile */
++            .article-body table {
++                font-size: var(--text-base);
++            }
++
+             .article-body table,
+             .article-body thead,
+             .article-body tbody,
+@@ -435,12 +439,12 @@
+ 
+             .article-body td:before {
+                 position: absolute;
+-                top: var(--space-2);
++                top: var(--space-1);
+                 left: var(--space-2);
+                 width: 35%;
+                 padding-right: var(--space-1);
+                 font-weight: 600;
+-                font-size: var(--text-xs);
++                font-size: 0.875em;
+                 color: var(--ink-muted);
+                 content: attr(data-label);
+                 text-align: left;
