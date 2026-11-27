@@ -1,0 +1,441 @@
+Moxie IP Operating System — Raeez Lorgat
+
+← Writing
+
+Moxie IP Operating System
+
+Programmable Loyalty and Rewards for Large-Distribution Brands
+
+April 2025 — Draft View on Google Docs
+
+Abstract. Recent advances in tokenomic incentive coordination let holders monetize intellectual property (IP) through experiences that extend traditional loyalty programs. The new tools described here let IP holders build for-profit finite-support[1] analogues of hyperstructures[2].
+
+Who is the user? Moxie IPOS serves IP holders, from premium brands to underground artists, who manage the monetization of an IP property. The primary user is always the original IP owner, a lessee or a sublessee who wants to monetize it through experiences for its fanbase. The generic user knows their audience deeply and understands the emotional characteristics and vibe of their IP, along with the memetics of its subculture. They have no understanding of web3, crypto, or technology in general, but are ready to manage a growing community of participants. Their goal is to monetize direct ownership of the IP or a lease or sublease of some aspect of it.
+
+Moxie provides an operating suite and admin dashboard for registering IP, launching experiences that monetize it, and building fan engagement through a dedicated loyalty program. Registered IP holders can detect infringements, visualize engagement, use community controls, and manage deployed experiences and their parameters. The loyalty program uses points or tokens to encourage community behavior and grow fandom and engagement.
+
+IP Holders. Moxie ships a Shopify “merchant builder” for IP monetization: holders launch complete end-user experiences powered by one or more tokens, without writing code. Through the dashboard, holders onboard an IP property onto Moxie IPOS, potentially launching or managing two general kinds of loyalty points or tokens:
+
+security points/tokens (RWA), potentially bringing the IP on-chain for direct B2B monetization. Businesses extend the fandom through experiences and services, subleasing the IP and/or sharing revenue with the IP holder.
+
+utility points/tokens for launching and sustaining an ecosystem or utility token, typically for direct B2C monetization through retail experiences. This does not necessarily bring the IP itself on-chain as an asset.
+
+Points, Tokens & Experiences. Alongside securitized points/tokens and utility points/tokens, the platform provides a basic (non-tradable) “fandom” (i.e. social) loyalty score[4]. Each category supports experiences mediated by token holders. IP holders may launch experiences directly (B2C). Businesses may also launch them by contracting with the IP holder through the acquisition of a securitized token (B2B2C).
+
+Once IP holders launch registered IP on Moxie IPOS, they receive 24/7 automated AI-driven infringement detection and legal protection services. These automatically issue DMCA takedown notices to online and offline infringers detected through social media, web search, and other sources.
+
+The dashboard tracks and visualizes community engagement across experiences and identifies whale holders of the underlying points or tokens. Holders can list and act on IP infringements and track revenue shares from experiences mediated by utility and security tokens.
+
+End Users. Businesses and consumers are clients of the IP holder’s launch and interact with a hybrid of offline and online experiences. In most cases, they actively participate in the fandom as direct fans (consumers) or through revenue-sharing from the IP’s growth (businesses). All end-users consume Moxie outputs, extending, enriching and participating in the fandom and loyalty experiences launched by the IP holder.
+
+[ R: We need a diagram here showing how value flows between IP holders ←→ businesses ←→ retail (B2B2C), or directly from IP holders to retail to (B2C) ]
+
+Businesses typically participate by providing privately rendered retail experiences that use the IP and can generate revenue. For example, an ice cream store can sell Pikachu-branded ice cream. Businesses may also speculate on the token and/or share revenue with the IP holder.
+
+Consumers typically participate to form a deeper emotional connection with the IP universe and other fans. They may also speculate on growth in the IP’s engagement and popularity. Direct financial and emotional engagement turns passive consumption into active participation and deepens the IP–fan connection.
+
+End-users who extend or consume experiences around a Moxie launch generally earn points or tokens in its native fandom loyalty program.
+
+For example, we can treat the UFC as a pilot user of the Moxie OS. The innovation lab / incubator (Concept Labs) could register UFC IP on Moxie and deploy these experiences for purchase or as rewards:
+
+Sale of UFC fight Tickets
+
+Merchandise and Experience Redemption Store, with timed drops that encourage UFC fans to queue for limited releases of rare experiences. These include the chance to meet celebrity fighters or step into the Octagon post-fight and take selfies
+
+Prediction markets for upcoming UFC fights, furnishing ongoing behind the scenes season-by-season predictions
+
+These experiences interact with the upcoming on-chain UFC loyalty program through the $FIGHT token. The program is designed to drive buy and hold pressure for the UFC token. Timed drops for merchandise and custom experience redemption are a central mechanic.[3]
+
+The platform offers these basic B2C experiences by default:
+
+(Core Mechanic) Experience & Merch Redemption Drop Store
+
+Unique merch and boutique experiences are revealed and dropped to the community on a schedule announced ahead of time. Participation requires staking the base token during a window before the drop, with minimum staking rates communicated before the reveal. A staker may receive an experience at random, including the opportunity to buy an item with additional base token. A global countdown on the drop store builds anticipation, while the redeemable experiences remain hidden until the reveal. Example: redeem a universal pass to skip all queues at the FIFA 2026 World Cup. For this mechanic to work, the experiences or merch randomly revealed must in principle attain arbitrarily high monetary value over the lifecycle of all drops.
+
+(Onboarding) Ticketing Engine. Users can buy event tickets with usual payment methods (credit/debit card). Event management supports creating events with specified ticket supply, ticket engagement rules, and rewards. Users may earn base-token rewards and fandom score.
+
+(Gambling/Gaming) Prediction Market. Fans can trade shares in a prediction liquidity pool in return for fiat or the base token.
+
+(Social Fandom) Leaderboard. Fans can view community leaders in terms of fandom score, token holdings/staking rates and redemptions.
+
+Meanwhile, in the B2B2C category, the following securities are available by default:
+
+Likeness reproduction
+
+Audio/Video Content Lease
+
+(Crowd) Fundraising
+
+…
+
+Moxie Dashboard Flows. IP Holders can use the Moxie no-code dashboard to:
+
+Register IP on the Moxie Platform
+
+Fair Launch Points/Tokens
+
+Securitized Points/Tokens which grant revenue-sharing and IP sublease rights
+
+Utility (Application) Points/tokens
+
+Persona-driven Secondary Points/Tokens
+
+Direct launch and manage utility experiences
+
+Whitelabeled Prediction Market
+
+Merchandise/Experience Redemption Storefront
+
+Ticket Onramp
+
+Gated Content Unlock
+
+Fantasy League
+
+Community Leaderboard
+
+Direct launch and manage security experiences
+
+Enable businesses to reproduce likeness of characters and logos, with ongoing licensing fees payable by the token holder
+
+Enable businesses to reproduce content (e.g. audio or video) in a limited format, with ongoing licensing fees payable by the token holder
+
+Crowd fundraise in return for fractional ownership of the underlying IP (in either lease format or direct ownership)
+
+Track, Monitor and Manage IP Infringements
+
+Default Experience Specs.
+
+Experience & Merch Redemption Drop
+
+Calendar input allows the scheduling of Drops
+
+Participation in any given drop requires staking a base utility token
+
+Staking minimum for participation is communicated ahead of time, before staking period commences
+
+After staking starts, a publicly available timer counts down the period when fans can stake any quantity of the base token above the minimum.
+
+The bonding curve (how early the user stakes) and the amount staked determine the probability that the user receives an interesting reward
+
+Rewards may be an item received for no further contribution, an opportunity to buy rare items or experiences from a limited release storefront, or both. Items can include special event tickets, meeting and hanging out with a celebrity, private-party access, a public shoutout, or custom limited release merchandise.
+
+Multiple drops may take place simultaneously
+
+Drops can be scoped to secondary personas or occur at the top-level
+
+Arbitrarily high monetary value experiences, merchandise and items can be redeemed via this drop mechanic
+
+The Moxie dashboard allows the full customization and configuration of drops, including inventory and supply management, branding, theming and communications with the fanbase.
+
+Ticketing Engine
+
+Event management supports creating multiple events, each with a date, location, and specified parameters
+
+ticket supply & ticket categories, with distinct purchase prices
+
+ticket engagement rules, disclaimers
+
+Rewards & perks for particular ticket types
+
+Events display relevant meta-data
+
+date/start time/end time
+
+Event map
+
+public/private toggled guest list, number of guests
+
+public/private toggled comments, with emoji reactions
+
+Ticket supply controls include
+
+Enable/Disable sharing/secondary sale of tickets
+
+Shareable QR codes
+
+Enable/Disable Promo codes for discounts on tickets
+
+Limits on the number of tickets an identity can purchase/redeem
+
+Users may earn base-token rewards and fandom score.
+
+Prediction Market
+
+Fans can trade shares in prediction liquidity pools in return for fiat or base utility token participation
+
+Permissioned creation of betting markets split into three categories
+
+Binary option primary scenarios (UFC fights, Fifa football matches, Tokyo Street drift races)
+
+Secondary Scenarios extend the base binary options with Categorical, Scalar, Combinatorial or Parameterized markets, optionally sub-scoped to particular Primary Scenarios
+
+Real-time scenarios include blow-by-blow scenarios created in-game or mid-match
+
+Scenario Resolution is controlled from the admin dashboard
+
+The above design specifically allows for:
+
+"Hype Feed" Embedded Markets
+
+Live Twitter/X feeds + predictive overlays during fight week
+
+Real-time market creation based on interviews, weigh-ins, press conferences
+
+Markets like: “Will McGregor trash-talk Chandler’s mom?”
+
+Narrative/Meta Prediction Layer
+
+Long-tail bets on UFC culture, rumors, and narratives
+
+“Will Khamzat miss weight?”
+
+“Will Dana White announce new weight class in Q3?”
+
+“Will Rogan say ‘world-class striker’ in first 5 mins?”
+
+Leaderboard. The leaderboard aggregates a composite score across the following weighted dimensions:
+
+Token Metrics
+
+base token holdings
+
+Time-weighted staking duration
+
+Participation in secondary persona tokens
+
+Experience Engagement
+
+Redemption of merch/experiences via drop store
+
+Attendance at ticketed events
+
+Win/loss record in prediction markets
+
+Prediction Accuracy
+
+ROI on trades in prediction markets
+
+Bonus points for early/contrarian correct positions
+
+Cultural Engagement
+
+Participation in narrative/meta layer markets (e.g., “Will Khamzat miss weight?”)
+
+Interactions with real-time “Hype Feed” overlays (weigh-in reactions, press conf bets)
+
+Meme curation: verified submissions used in official UFC social or Moxie embeds
+
+Community Recognition
+
+Received community badges
+
+Upvoted fan content (clips, reactions, tweets)
+
+Featured in weekly "Top 10 Fan Moments"
+
+Let users opt in to connecting their X/Twitter handles with community profiles, linking leaderboard positions to real-world identities and boosting social clout.
+
+🥇 Overall Leaders
+
+🔮 Prediction Kings — top ROI + accuracy across all markets
+
+🎟️ Event Streakers — most consecutive IRL/URL ticketed events attended
+
+🔥 Drop Hunters — most rare drop redemptions
+
+🧠 Lore Masters — active in narrative/meta markets + content submission
+
+💬 Social Stars — most fan upvotes, content impressions
+
+Secondary Persona Utility Tokens. In most competitive sports scenarios, and in many creator-driven economies, it is natural to launch a secondary set of tokens, one for each Persona:
+
+Individual persona tokens allow for speculation and support for the brand of celebrity participants (e.g. UFC fighters, Ronaldo and Messi as football players)
+
+Secondary persona tokens can be staked alongside the base utility token in Merch & Experience redemption drops. This enables redemption of merchandise and experiences tailored to the persona
+
+…
+
+Open Source, extensible experiences. All experiences on the platform can be extended through Moxie APIs. IP holders can employ experience developers to extend Moxie’s basic offerings. By default, experiences are open-source applications listed on GitHub and built using published Moxie APIs. They ship with detailed documentation and tutorials for extending or specializing existing experiences and building new ones.
+
+Prospective Launch Clients. The founders developed relationships with the following pilot IP brands:
+
+UFC
+
+Token
+
+Prediction market
+
+Ticketing
+
+Merch/Experience redemption
+
+Doge Only Fans
+
+Merch/Experience redemption
+
+Gated Content Unlock
+
+Tokyo Street Drifting Community
+
+Token(s)
+
+Rider backing
+
+Prediction Market
+
+Merch/Experience Redemption
+
+Fifa (ongoing)
+
+Token
+
+Prediction Market
+
+Ticketing
+
+Merch/Experience redemption
+
+Fifa World Cup 2026, with streaming rights
+
+Token
+
+Prediction Market
+
+Ticketing
+
+Merch/Experience redemption
+
+Streaming rights
+
+Universal Music Catalogue
+
+Universal Token
+
+Merch
+
+Artist Ticketing
+
+Promoter Incentivization
+
+Custom Ronaldo vs. Messi end of 2025/beginning 2026 game
+
+Prediction market
+
+Ticketing
+
+Merch/Redemption Market
+
+Warner Music Catalogue
+
+Warner Token
+
+Merch
+
+Artist Ticketing
+
+Promoter Incentivization
+
+Tier 3 metal bands
+
+E.g. Megadeth
+
+Agnez Mo Music
+
+SHE Shorts
+
+Appendix: Cindy Wu & Jordan Friedman’s Notes, mixed in with comments on a discussion With James Lucas. Feature Spec follows.
+
+Token Creation and Feature management of tokens
+
+Multiple floor-preserving fair launch mechanisms (e.g. Nirvana Model)
+
+Tokenomics
+
+Premade tokenomics models to follow
+
+Private launches and public launches
+
+These serve different purposes
+
+IP marketplace so that people who want to use the IP to launch something publicly can discover IP’s on the marketplace that are open to collaboration
+
+Type of IP being used matters
+
+need some proof that the user owns the IP
+
+Need to add art
+
+Need ability to set raise amounts before IP Launchers can collect money for certain types of projects
+
+Ability to make landing page website for the launch
+
+Need to handle legal (copyright etc)
+
+Infringement monitoring[a]
+
+Potentially need to upsell foundation or other entity
+
+Launch Ecosystem
+
+Marketing agencies
+
+Dex’s (listing partners… Moonshot)
+
+Dropship branded product connection (printify)
+
+Helps people sell IP branded things with built in royalties
+
+Launchpad hub for end user (token buyer): Premium Pump.fun
+
+See new tokens
+
+make trades
+
+engage in community
+
+AI Remixing
+
+Remixing videos and music from the IP
+
+Dashboard
+
+Community management?
+
+Traditional RWA through Reg A/Reg D/ Form C
+
+Use Mass
+
+Types of IP
+
+Major brands
+
+UFC
+
+Fifa
+
+Music
+
+Art
+
+Whiteglove service:
+
+I think most initial clients are going to need a lot of hand holding from a design and development standpoint. We will need a number of solid launches before
+
+Fight – Prediction Market
+
+Dogely Fans – onlyfans doge edition
+
+[1] finite-support qualifies the observation that these analogues are not hyperstructures in the sense of the original definition: they are neither free, unstoppable, credibly neutral, or permissionless. The relaxing of these public good characteristics of a hyperstructure results in incentives that obstruct the “hyperstructure” from existing indefinitely without the IP holder’s consent and participation. For a concrete example, Moxie enables the deployment of experiences for a limited time only, e.g. in the case of a time-bounded IP lease.
+
+[2] https://nicogs.medium.com/hyperstructures-5e6f36c2c82b
+
+[3] See later section Default Experience Lightweight Specs.
+
+[4] Leaderboards will always, for example, show the social (user lifetime) score alongside more fungible loyalty scores.
+
+[a]this is actually huge
+
+Raeez Lorgat, Managing Partner at Momentum ← All Writing
+
+raeez@momentum.inc
