@@ -1,0 +1,104 @@
+[
+  {
+    "file": "competitive-topologies.html",
+    "viewport": "desktop",
+    "heights": [
+      21115,
+      21115,
+      21115
+    ],
+    "width": 1440,
+    "scrollWidth": 1440,
+    "textLength": 34407,
+    "fontStatus": "loaded",
+    "images": [],
+    "titles": 1,
+    "annotation": false,
+    "firstCellSize": null
+  },
+  {
+    "file": "competitive-topologies.html",
+    "viewport": "narrow",
+    "heights": [
+      21625,
+      21625,
+      21625
+    ],
+    "width": 390,
+    "scrollWidth": 390,
+    "textLength": 34407,
+    "fontStatus": "loaded",
+    "images": [],
+    "titles": 1,
+    "annotation": false,
+    "firstCellSize": null
+  },
+  {
+    "file": "programmable-institutions-portfolio.html",
+    "viewport": "desktop",
+    "heights": [
+      4389,
+      4389,
+      4389
+    ],
+    "width": 1440,
+    "scrollWidth": 1440,
+    "textLength": 3719,
+    "fontStatus": "loaded",
+    "images": [],
+    "titles": 8,
+    "annotation": false,
+    "firstCellSize": "15.7539px"
+  },
+  {
+    "file": "programmable-institutions-portfolio.html",
+    "viewport": "narrow",
+    "heights": [
+      5144,
+      5144,
+      5144
+    ],
+    "width": 390,
+    "scrollWidth": 390,
+    "textLength": 3719,
+    "fontStatus": "loaded",
+    "images": [],
+    "titles": 8,
+    "annotation": false,
+    "firstCellSize": "16px"
+  },
+  {
+    "file": "moxie.html",
+    "viewport": "desktop",
+    "heights": [
+      16396,
+      16396,
+      16396
+    ],
+    "width": 1440,
+    "scrollWidth": 1440,
+    "textLength": 16595,
+    "fontStatus": "loaded",
+    "images": [],
+    "titles": 1,
+    "annotation": false,
+    "firstCellSize": null
+  },
+  {
+    "file": "moxie.html",
+    "viewport": "narrow",
+    "heights": [
+      15966,
+      15966,
+      15966
+    ],
+    "width": 390,
+    "scrollWidth": 390,
+    "textLength": 16595,
+    "fontStatus": "loaded",
+    "images": [],
+    "titles": 1,
+    "annotation": false,
+    "firstCellSize": null
+  }
+]
