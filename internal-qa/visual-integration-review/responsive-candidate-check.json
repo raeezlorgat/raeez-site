@@ -1,0 +1,36 @@
+{
+  "css": "@media (max-width: 680px) { .article-body a { overflow-wrap: anywhere; } .article-body span:has(> img) { max-width: 100%; height: auto !important; } .article-body img { max-width: 100%; height: auto !important; } }",
+  "scope": "In-memory CSS experiment only; no integration file mutation",
+  "reports": [
+    {
+      "width": 390,
+      "before": {
+        "clientWidth": 390,
+        "scrollWidth": 575,
+        "imageWidth": 462.359375,
+        "imageHeight": 333.65625
+      },
+      "after": {
+        "clientWidth": 390,
+        "scrollWidth": 390,
+        "imageWidth": 358.515625,
+        "imageHeight": 257.671875
+      }
+    },
+    {
+      "width": 1440,
+      "before": {
+        "clientWidth": 1440,
+        "scrollWidth": 1440,
+        "imageWidth": 462.359375,
+        "imageHeight": 333.65625
+      },
+      "after": {
+        "clientWidth": 1440,
+        "scrollWidth": 1440,
+        "imageWidth": 462.359375,
+        "imageHeight": 333.65625
+      }
+    }
+  ]
+}
