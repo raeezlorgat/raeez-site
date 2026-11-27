@@ -32,3 +32,7 @@ Do not expose private repository structure in public page content.
 For page changes, inspect affected local links, document structure, and rendered desktop and narrow layouts.
 Check page titles and metadata against visible content.
 For instruction-only changes, review the diff and referenced paths. Do not claim deployment from a local preview.
+
+## British English
+
+Use British English for all new writing and for every passage you rewrite or patch. This applies across all works for Luke Pearson and Raeez Lorgat, including papers, books, notes, correspondence and website copy. Preserve quotations, published titles, code identifiers and historical originals verbatim.
