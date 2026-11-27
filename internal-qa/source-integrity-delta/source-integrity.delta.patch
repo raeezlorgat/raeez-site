@@ -1,0 +1,97 @@
+--- accepted/moxie.html
++++ corrected/moxie.html
+@@ -557,7 +557,7 @@
+             <header class="article-header">
+                 <h1 class="article-title">Moxie IP Operating System</h1>
+                 <p class="article-subtitle">Programmable Loyalty and Rewards for Large-Distribution Brands</p>
+-                <p class="article-meta">April 2025 — WIP v0.4 <a href="https://docs.google.com/document/d/1c5iKhtAs03-KnmoRyF45xjePOszGIeMRUe642dpWTEQ" target="_blank" rel="noopener">View on Google Docs</a></p>
++                <p class="article-meta">April 2025 — Draft <a href="https://docs.google.com/document/d/1c5iKhtAs03-KnmoRyF45xjePOszGIeMRUe642dpWTEQ" target="_blank" rel="noopener">View on Google Docs</a></p>
+             </header>
+ 
+             <div class="article-body">
+--- accepted/programmable-institutions.html
++++ corrected/programmable-institutions.html
+@@ -391,7 +391,7 @@
+             <header class="article-header">
+                 <h1 class="article-title">Programmable Institutions</h1>
+                 <p class="article-subtitle">The transition from passive infrastructure to active primitives</p>
+-                <p class="article-meta">Raeez Lorgat • January 2026 • version 1.0</p>
++                <p class="article-meta">Raeez Lorgat • January 2026</p>
+             </header>
+ 
+             <div class="article-body">
+@@ -399,9 +399,9 @@
+ 
+                 <p>Every economic transaction depends on institutions. A share purchase requires functioning equity markets, enforceable property rights, identity verification systems, regulatory compliance, dispute resolution mechanisms, and banking infrastructure. Courts, regulators, exchanges, clearinghouses, and registries provide these services.</p>
+ 
+-                <p>Traditional institutions operate through fixed procedures, manual verification, periodic audits, and human intermediaries. These institutions fragment across jurisdictional boundaries, causing compliance costs to grow exponentially as transactions cross borders. Friction and switching costs lock participants into specific jurisdictions, reducing pressure to compete on service quality.</p>
+-
+-                <p>This rigidity creates the defining constraint on 21st century economic growth: <strong>compliance costs scale faster than transaction volumes.</strong> A company operating in one jurisdiction might spend 2% of revenue on compliance. In ten jurisdictions, the same company spends 40-60%, rather than the 20% an additive calculation would suggest, because regulatory requirements compound multiplicatively. Cross-border finance, international trade, and global capital deployment all face this exponential growth in costs.</p>
++                <p>Traditional institutions operate through fixed procedures, manual verification, periodic audits, and human intermediaries. They fragment across jurisdictional boundaries, requiring repeated checks as transactions cross borders. Friction and switching costs lock participants into specific jurisdictions, reducing pressure to compete on service quality.</p>
++
++                <p>This rigidity can constrain 21st century economic growth when <strong>compliance costs grow faster than transaction volumes.</strong> Consider an illustrative company spending 2% of revenue on compliance in one jurisdiction. If its cost reaches 40-60% in ten jurisdictions, it exceeds the 20% suggested by simple addition. The comparison illustrates how overlapping requirements can compound costs in cross-border finance, international trade, and global capital deployment.</p>
+ 
+                 <p>Economic activity therefore concentrates in established financial centers because they offer lower switching costs, rather than superior services. Jurisdictions compete through coercive lock-in, and innovation stalls because new institutional infrastructure costs more to build than most startups can capture in value.</p>
+ 
+@@ -411,11 +411,11 @@
+ 
+                 <p>Traditional institutions are passive infrastructure: a court is a building with judges, a registry a database with clerks. They operate through episodic interactions such as periodic filings, scheduled audits, and manual verification, and remain dormant between those interactions.</p>
+ 
+-                <p>Programmable institutions are active primitives embedded in the assets and entities they govern. They operate continuously, carry their compliance context with them, and migrate across jurisdictions while maintaining regulatory integrity. This removes the need for external verification at each transaction.</p>
++                <p>Programmable institutions are designed as active primitives embedded in the assets and entities they govern. They maintain compliance records continuously so participating jurisdictions can reuse accepted verifications. Cross-border use depends on recognition agreements and each jurisdiction’s current requirements.</p>
+ 
+                 <p>This transition mirrors the shift from mainframe computing to distributed systems. Mainframes centralized computation in large facilities requiring specialized expertise. Personal computers and cloud infrastructure distributed computational capacity to edge devices and application layers. The intelligence moved from the infrastructure to the endpoints.</p>
+ 
+-                <p>Similarly, programmable institutions move intelligence from regulatory bodies to regulated entities. A <strong>Smart Asset</strong> carries its ownership history, compliance attestations, transfer restrictions, and regulatory context as intrinsic properties rather than external annotations. When the asset crosses jurisdictions, cryptographically unforgeable attestations prove its legitimacy without manual verification at each border.</p>
++                <p>Similarly, the design moves routine verification into the regulated entity’s records. A <strong>Smart Asset</strong> carries its ownership history, compliance attestations, transfer restrictions, and regulatory context as intrinsic properties rather than external annotations. Cryptographic attestations let a receiving authority verify a record’s source and integrity. Recognition of the asset and permission to transact depend on applicable law.</p>
+ 
+                 <h1>The Five Primitives</h1>
+ 
+@@ -441,35 +441,35 @@
+ 
+                 <p><strong>Layer 2: Identity and Attestation</strong> — Progressive identity verification through cryptographic attestations enables participants to prove necessary attributes without revealing complete information. Commercial transactions might require proof of accredited investor status without revealing net worth. International transfers might require proof of sanctions screening without revealing transaction history.</p>
+ 
+-                <p><strong>Layer 3: Smart Asset Architecture</strong> — Assets embed their compliance context, operational logic, and regulatory intelligence directly. A tokenized security contains its transfer restrictions, ownership history, governance rights, and regulatory classifications as intrinsic properties. Migration between jurisdictions requires recomputing compliance against new regulatory code but maintains asset identity and history.</p>
+-
+-                <p>These layers integrate through standardized APIs and protocols. Jurisdictions implementing the SEZ Stack gain automatic interoperability with Smart Assets using primitives from Mass Protocol, the jurisdictional operating system. Assets issued on Mass gain automatic access to any jurisdiction running compatible infrastructure. The network effect comes from standardization rather than centralization.</p>
++                <p><strong>Layer 3: Smart Asset Architecture</strong> — Assets embed their compliance context, operational logic, and regulatory intelligence directly. A tokenized security contains its transfer restrictions, ownership history, governance rights, and regulatory classifications as intrinsic properties. Cross-border use requires checking compliance against the receiving jurisdiction’s rules and obtaining the required recognition and permissions. The record preserves the asset’s identity and history.</p>
++
++                <p>These layers integrate through standardized APIs and protocols. Jurisdictions implementing the SEZ Stack can exchange records with Smart Assets using primitives from Mass Protocol, the jurisdictional operating system. Recognition agreements specify which verifications each jurisdiction accepts and for which purposes. Access also depends on required permissions and the actions of authorized providers. Standardization supports these connections under the agreed terms.</p>
+ 
+                 <h1>Jurisdictional Decentralization</h1>
+ 
+-                <p>Programmable institutions enable <strong>jurisdictional decentralization</strong>: the transition from geographic monopolies to competitive regulatory markets.</p>
++                <p>Programmable institutions are designed to support <strong>jurisdictional decentralization</strong>: access to competing regulatory environments under recognition agreements.</p>
+ 
+                 <p>Traditional jurisdictions exercise monopoly power over economic activity within their territory. A company incorporated in Delaware must comply with Delaware law regardless of service quality. Moving to a better jurisdiction requires expensive restructuring and often triggers significant tax events. This creates lock-in effects that reduce competitive pressure on jurisdictions to improve.</p>
+ 
+-                <p>Programmable institutions enable assets to migrate between jurisdictions automatically based on service quality. A Smart Asset can re-domicile from Jurisdiction A to Jurisdiction B in hours rather than months, provided both jurisdictions run compatible infrastructure. Transfer restrictions, ownership records, and compliance attestations migrate with the asset. The asset's identity remains stable even as its regulatory environment changes.</p>
+-
+-                <p>This mobility creates competitive pressure: good service attracts assets, while poor service triggers outflows. Jurisdictions must compete on regulatory clarity, dispute resolution efficiency, banking infrastructure, and tax treatment rather than coercive lock-in.</p>
++                <p>Under this design, a Smart Asset can present transfer restrictions, ownership records, and compliance attestations from Jurisdiction A to Jurisdiction B. Re-domiciliation depends on the receiving jurisdiction’s recognition, required permissions, and the actions of relevant authorities and providers. Compatible infrastructure supports exchange of the records, preserving the asset’s identity and history. Money and assets move through lawful channels under each jurisdiction’s authority.</p>
++
++                <p>Where recognition arrangements permit reuse of verified records, companies can compare jurisdictions on service quality with less repeated verification. Regulatory clarity, dispute resolution efficiency, banking infrastructure, and tax treatment can then help jurisdictions attract and retain companies.</p>
+ 
+                 <p><strong>Ledger decentralization</strong> and <strong>jurisdictional decentralization</strong> address different forms of control. Blockchain technology achieves ledger decentralization: no single party controls the record of transactions. But blockchain-based assets typically remain subject to single-jurisdiction regulation. An ERC-20 token might exist on a decentralized ledger while its issuer remains fully subject to SEC jurisdiction.</p>
+ 
+-                <p>Smart Assets achieve jurisdictional decentralization. The asset itself is sovereign and can select among competing regulatory environments based on encoded preferences. It remains regulated, with jurisdictions competing to earn its domicile through service quality.</p>
++                <p>Asset owners can seek recognized standing in more than one jurisdiction under the applicable agreements and laws. Encoded preferences may guide where they apply, while each jurisdiction retains authority over recognition and access.</p>
+ 
+                 <h1>Continuous Compliance</h1>
+ 
+                 <p>Traditional compliance operates through <strong>fragmented verification.</strong> Each institution the asset touches performs independent compliance checks using incomplete information. Banks verify customer identity, brokers verify securities ownership, exchanges verify trading eligibility, and custodians verify transfer authority. These checks are expensive, duplicative, and potentially contradictory.</p>
+ 
+-                <p>This fragmentation compounds costs. Each additional jurisdiction multiplies the compliance burden, while each intermediary adds verification overhead. New regulations require updates to multiple disconnected systems, producing an exponential cost curve.</p>
++                <p>This fragmentation adds costs. Each additional jurisdiction brings applicable requirements, while each intermediary adds verification work. New regulations require updates to multiple disconnected systems.</p>
+ 
+                 <p>Programmable institutions enable <strong>continuous compliance</strong> through attestation streams. Smart Assets maintain compliance records that update in real time. An ownership transfer records who the new owner is and that their identity has been verified to the required standards. It also records compliance with applicable securities laws and completion of all required regulatory notifications.</p>
+ 
+-                <p>The information resides in the asset itself as unforgeable digital attestations rather than in external databases that might be incomplete or outdated. Any party interacting with it can verify compliance status cryptographically without accessing separate systems or manual documentation.</p>
+-
+-                <p>The compliance cost curve changes from exponential to logarithmic. Initial setup costs are higher because the programmable infrastructure requires sophisticated engineering, but marginal compliance costs approach zero. Additional transactions use existing attestations, jurisdictions integrate programmatically, and regulations update through code rather than manual processes.</p>
++                <p>The asset carries this information as digital attestations whose source and integrity can be checked cryptographically. Each receiving party determines which records its rules accept and which additional checks it requires.</p>
++
++                <p>Shared attestations can reduce duplicate verification where jurisdictions agree to recognize them. Building programmable infrastructure requires substantial initial engineering. The cost of another transaction depends on applicable requirements, recognition terms, and provider work. New jurisdictions require recognition arrangements as well as compatible software, and regulatory changes require updates to the applicable rules and records.</p>
+ 
+                 <h1>From Proof of Scale to Proof of Network</h1>
+ 

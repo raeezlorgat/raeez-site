@@ -1,0 +1,42 @@
+[
+  {
+    "path": "moxie.html",
+    "sha256": "120b07fa245dfbdbb77738f138683f3535799b0c5220155cd411082af97085b6",
+    "structure_errors": [],
+    "unclosed_tags": [],
+    "head_styles_scripts_svg_assets": "byte-identical",
+    "fragments_and_local_links": "all resolve",
+    "link_destinations": "unchanged",
+    "numeric_tokens_curly_quotations_tickers": "identical multisets after authorized internal version-label removals",
+    "appendix_and_notes": "byte-identical except added anchor IDs",
+    "public_source_scan": "zero hits",
+    "words_before": 2770,
+    "words_after": 2387
+  },
+  {
+    "path": "programmable-institutions.html",
+    "sha256": "7fed4b84057a47eabfc14b7ae5fb44c8b60de870e2bed569a3c9b286dd2acfdf",
+    "structure_errors": [],
+    "unclosed_tags": [],
+    "head_styles_scripts_svg_assets": "byte-identical",
+    "fragments_and_local_links": "all resolve",
+    "link_destinations": "unchanged",
+    "numeric_tokens_curly_quotations_tickers": "identical multisets after authorized internal version-label removals",
+    "public_source_scan": "zero hits",
+    "words_before": 2101,
+    "words_after": 2034
+  },
+  {
+    "path": "programmable-institutions-portfolio.html",
+    "sha256": "211521776f03244cbf9436fddadbd15ffb6876d44bedd1f0fba4a97df8b8ad66",
+    "structure_errors": [],
+    "unclosed_tags": [],
+    "head_styles_scripts_svg_assets": "byte-identical",
+    "fragments_and_local_links": "all resolve",
+    "link_destinations": "unchanged except corrected portfolio Home href",
+    "numeric_tokens_curly_quotations_tickers": "identical multisets after authorized internal version-label removals",
+    "public_source_scan": "zero hits",
+    "words_before": 459,
+    "words_after": 459
+  }
+]
