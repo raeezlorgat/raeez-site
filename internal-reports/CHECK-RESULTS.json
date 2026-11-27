@@ -1,0 +1,34 @@
+{
+  "competitive-topologies.html": {
+    "words_before": 4942,
+    "words_after": 4378,
+    "links_preserved": 13,
+    "resolved_fragments": 0,
+    "style_script_svg_blocks_preserved": {
+      "style": 1,
+      "script": 3,
+      "svg": 3
+    },
+    "numeric_tokens_preserved": 3,
+    "quoted_strings_preserved": 3,
+    "head_and_footer_byte_identical": true,
+    "private_source_hits": 0,
+    "sha256": "f1bfae1950c88e8964c57057e4d1a8a14d2348d571dc639b2d7d07bf608adc83"
+  },
+  "smart-assets.html": {
+    "words_before": 3525,
+    "words_after": 3197,
+    "links_preserved": 44,
+    "resolved_fragments": 32,
+    "style_script_svg_blocks_preserved": {
+      "style": 1,
+      "script": 3,
+      "svg": 3
+    },
+    "numeric_tokens_preserved": 65,
+    "quoted_strings_preserved": 3,
+    "head_and_footer_byte_identical": true,
+    "private_source_hits": 0,
+    "sha256": "7814104d5b5ffa758dd0b2825e6be0bdb83ea9595ae61e4bb957613a29e166db"
+  }
+}

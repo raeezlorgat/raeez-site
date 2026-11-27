@@ -1,0 +1,31 @@
+Visual QA — 22 October 2026
+
+Scope: 18 supplied screenshots, desktop and narrow top/middle/end for Moxie, Programmable Institutions, and Programmable Institutions Portfolio. Every listed image was visually inspected at native screenshot proportions through the image viewer. No source files or git state changed.
+
+Findings:
+1. Required readability correction: programmable-institutions-portfolio-narrow-top.png. Responsive table cards fit the 390-pixel viewport, but their labels and values are markedly smaller than the surrounding body text and difficult to read. This is card typography, not horizontal overflow or viewport cropping. Desktop table text is readable.
+2. Visible content artifact: moxie-desktop-end.png and moxie-narrow-end.png contain the dangling annotation [a]this is actually huge before the footer. No layout defect accompanies it. Header Draft status is visible and was not treated as a layout failure.
+
+Other observations: All six Programmable Institutions views are readable. Moxie body, lists, footnotes, footer and long Medium URL fit the sampled desktop/narrow views; the URL wraps on narrow. Portfolio middle/end body and footer fit both viewports. No missing image/icon asset, overlap, or horizontal clipping is visible in the sampled views. Partial lines at the top/bottom of middle and end screenshots are viewport crops, not document clipping.
+
+Limit: top/middle/end samples do not certify unsampled scroll positions or live link behavior. This report does not assess historical factual claims.
+
+Coverage (18 of 18, exact screenshot names and SHA-256):
+moxie-desktop-top.png  17f901f1ef13d1782d2a31009b609d686a61b5197646dee509422ef6192d3c68
+moxie-desktop-middle.png  01abf908dbeb5863b5e157c351e43d9eb4f079575b4e6483d518790429861fc9
+moxie-desktop-end.png  ec1972e2cd8306f1edc41c2b0d0980e757c98e7dae8e0cc1a342e841816ed395
+moxie-narrow-top.png  a941ba2b1bbbbbc248d863aa1e6d5249a69c301b247ff6af0c1d48db9a0c2fcf
+moxie-narrow-middle.png  25a86e3cca833295a8d1e85c7c428bb93e384efa362d6b75f77aa877b901b236
+moxie-narrow-end.png  341baa23b3a57f8aa41b02d8b1b6e964bdceb12ad60a46d1e84829bfb4a9da1e
+programmable-institutions-desktop-top.png  1107634c79bc49bbfc3dadc4e98860535940266420df9f42f83a2042968436bc
+programmable-institutions-desktop-middle.png  b750630e072b71a0ec39682e7d010f0e63c83aad95d93a4c3f6291861b7e1920
+programmable-institutions-desktop-end.png  85810acdb94ece82d9ab4e74b14ad91f4ffdb595e5ad47e5910182cace6ab6c5
+programmable-institutions-narrow-top.png  489eb607a3aa00d6f8918b6eb48a30ae84b34d10c444e422432fc40023a3f52a
+programmable-institutions-narrow-middle.png  bb41bf2d00989636b21ccbd3296206a6cd00b1871ceb6be74450b581557361f5
+programmable-institutions-narrow-end.png  d7f80e209886a78f4491d2f3ff6b0d5585354b26e22c7b79572207a13fb7c948
+programmable-institutions-portfolio-desktop-top.png  4aa139b101126ec5ea2a044c1e1ea100542865c9c41cf22a5c7a9e7d8bf9aa3f
+programmable-institutions-portfolio-desktop-middle.png  3b7b6359dedefd659d54e4e3247f9b9eb340a98c45d544121b9e3d98172a41b6
+programmable-institutions-portfolio-desktop-end.png  9fbaccdca6c2d4d28165b125810c05592ec3d0f71850cbd4ad9919d5e63eb4ff
+programmable-institutions-portfolio-narrow-top.png  2fd6a5751752fddd05c252cec55d8ae1722494537894b33e52e3a6ef21764369
+programmable-institutions-portfolio-narrow-middle.png  acfc0dd831609899f88178c81e00498d64ac7af0d29fc59b6da3b0be94ff52f9
+programmable-institutions-portfolio-narrow-end.png  e0c41316f4ac5f793461c89086272e19f55a7a5444d6d7d33a288735c23ff560

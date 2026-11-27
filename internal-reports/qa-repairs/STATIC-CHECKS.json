@@ -1,0 +1,30 @@
+{
+  "competitive-topologies.html": {
+    "before_sha256": "f1bfae1950c88e8964c57057e4d1a8a14d2348d571dc639b2d7d07bf608adc83",
+    "after_sha256": "a11a6a57316ef6a3be3088bd3676c5692c68fba7f4603269e856ce23baade81a",
+    "only_authorized_changes": true,
+    "scripts_svgs_metadata_preserved": true,
+    "external_and_retained_internal_links_preserved": true
+  },
+  "programmable-institutions-portfolio.html": {
+    "before_sha256": "211521776f03244cbf9436fddadbd15ffb6876d44bedd1f0fba4a97df8b8ad66",
+    "after_sha256": "341a426b3cc90b8036470dc28d6898f72c80642dcaac45a45d61b74147860a49",
+    "only_authorized_changes": true,
+    "scripts_svgs_metadata_preserved": true,
+    "external_and_retained_internal_links_preserved": true
+  },
+  "moxie.html": {
+    "before_sha256": "120b07fa245dfbdbb77738f138683f3535799b0c5220155cd411082af97085b6",
+    "after_sha256": "7bf3aa7527769fd04c340f38ac1b45647229c35fdd62dfcda0943e0ec1c600fb",
+    "only_authorized_changes": true,
+    "scripts_svgs_metadata_preserved": true,
+    "external_and_retained_internal_links_preserved": true
+  },
+  "sez-stack.html": {
+    "before_sha256": "0239c03a1a975d14fe8a8ae29f4744e0a7cf57ac00ea1340352522dec7ef5721",
+    "after_sha256": "34619a651ece4eaeeeb33da3fd737c6c602f55c8042751c916fdc642c4380d2b",
+    "only_authorized_changes": true,
+    "scripts_svgs_metadata_preserved": true,
+    "external_and_retained_internal_links_preserved": true
+  }
+}
