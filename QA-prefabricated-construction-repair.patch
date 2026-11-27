@@ -1,0 +1,19 @@
+--- a/prefabricated-construction.html
++++ b/prefabricated-construction.html
+@@ -514,6 +514,16 @@
+                 gap: var(--space-3);
+                 text-align: center;
+             }
++        }
++
++        @media screen and (max-width: 680px) {
++            .article-body span:has(> img),
++            .article-body img {
++                max-width: 100%;
++                height: auto !important;
++            }
++
++            .article-body img { display: block; }
+         }
+ 
+         @media (max-width: 400px) {
