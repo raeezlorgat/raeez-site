@@ -1,0 +1,20 @@
+{
+  "acceptedSha256": "75e47f426301d02d18f4f7704d633d7f075c37b284a3def3b188557fea95da0c",
+  "finalSha256": "246eb5cfefde7740fd5ba78f02ab65542cbfb1c25aa8b37a36d9a3e3391d17fd",
+  "exactAllowedDiffOnly": true,
+  "all246HrefsIdentical": true,
+  "all3ImageElementsIdentical": true,
+  "allScriptBytesIdentical": true,
+  "cssMedia": "max-width: 680px",
+  "imageScope": "one image and containing span in article h2",
+  "labelChanges": [
+    [
+      "Operating Agreement for GP Entity",
+      "Operating Agreement for GP Entity: "
+    ],
+    [
+      "Momentum_Venture_Studio_General_Partners,_LLC_member_managed2713617.doc",
+      "Momentum Venture Studio General Partners, LLC (member-managed)"
+    ]
+  ]
+}

@@ -1,0 +1,17 @@
+--- a/momentum-monograph.html
++++ b/momentum-monograph.html
+@@ -500,6 +500,14 @@
+             .article-subtitle { font-size: var(--text-base); }
+             .article-body h1 { font-size: var(--text-lg); }
+             .article-body h2 { font-size: calc(var(--text-base) * 1.1); }
++
++            .article-body h2 span:has(> img),
++            .article-body h2 img {
++                max-width: 100%;
++                height: auto !important;
++            }
++
++            .article-body a { overflow-wrap: anywhere; }
+ 
+             .toc { padding: var(--space-3); }
+ 
